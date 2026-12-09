@@ -1,0 +1,51 @@
+﻿Use the provided image as the exact starting frame.
+Cinematic video, single continuous shot, duration 5–7 seconds.
+Single take. No cuts. No transitions.
+
+CAMERA & ACTION (CONTINUOUS MOTION)
+The camera starts static, framing a turntable in warm analog studio light.
+A human hand lowers the tonearm onto a spinning vinyl record.
+The record begins rotating smoothly.
+Immediately after contact, the camera accelerates forward in one continuous movement,
+a fast, rigid robot-bolt push-in directly toward the stylus needle.
+No easing. No cinematic zoom.
+Pure mechanical forward motion.
+As the camera reaches extreme macro distance, it locks onto the needle tip,
+as if physically bolted to it, without any cut.
+From this moment on, the camera moves together with the needle, perfectly synchronized.
+
+MACRO DETAIL (SAME SHOT)
+Extreme macro view shows:
+Stylus tip vibrating microscopically
+Vinyl grooves flowing beneath
+Dust particles, micro scratches, groove texture
+Subtle vertical and lateral needle movement, physically accurate
+The camera remains rigidly attached, only tiny micro-vibrations from groove friction.
+
+SOUND DESIGN (DOMINANT, CONTINUOUS)
+Sound is uninterrupted and dominant:
+Needle drop click
+Loud, authentic vinyl crackle and hiss
+Stylus-on-groove friction
+Low mechanical hum of the turntable
+No music clarity at first — raw analog texture only.
+No score. No digital effects.
+
+VISUAL STYLE
+Extreme macro cinematography
+Ultra-shallow depth of field
+Warm analog color grading
+Natural reflections on vinyl
+Subtle film grain
+
+CAMERA RULES
+One continuous take
+No cuts, no edits, no montage
+No handheld shake
+No floating camera
+Robo-cam, bolt-mounted feel only
+
+END FRAME
+Camera stays locked to the needle,
+vinyl spinning endlessly beneath it,
+hypnotic, mechanical, intimate.
