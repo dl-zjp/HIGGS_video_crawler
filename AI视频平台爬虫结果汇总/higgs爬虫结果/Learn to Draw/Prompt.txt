@@ -1,0 +1,1 @@
+﻿Learning to draw from a reference photo using a grid, shapes, and tonal values.
