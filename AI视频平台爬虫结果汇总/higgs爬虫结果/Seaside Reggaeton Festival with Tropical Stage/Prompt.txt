@@ -1,0 +1,38 @@
+﻿Scene: Massive seaside Latin music festival, sunny summer afternoon — azure sky, turquoise sea, palm silhouettes on the horizon, 100,000+ spectators in bright colors stretching to the coastline. A male and female reggaeton singer perform on a giant tropical main stage. Multi-shot, fast-paced, hard-cut sequence emphasizing epic scale and summer heat.
+
+Reference Locks:
+
+Female singer (@image_2): Long sun-lit deep caramel curls, bronze skin, large gold hoops, bright orange satin halter top, white low-waist cargo pants with gold chain belt, layered gold coin-pendant necklace, gold bracelets/waist chain, black wired mic. 100% match to reference.
+Male singer (@image_1): Short dark hair, faded sideburns, trimmed beard, open turquoise tropical-print silk shirt over white vest, beige linen wide-leg trousers with woven belt, matching gold coin necklace, gold watch/ring, amber sunglasses, black mic. 100% match to reference.
+
+Location: Multi-layered steel tower stage with tropical foliage, reflective steel frame. Central LED screen (~30m) shows bright abstract tropical colors (orange/turquoise/sunset pink); two secondary LED towers flank it. Extended platform runs into the crowd. Foreground: platform, CO2 jets, ribbon cannons. Midground: performers. Background: LED wall, blue sky, distant sea/palms. Fan-shaped crowd in bright summer clothing waving hats, towels, flags.
+
+First Frame: High-speed FPV shot skimming over the crowd toward the stage — no static or slow-motion buildup. Female singer stage-left, male stage-right, both at the platform's end, facing the crowd, moving to the reggae beat.
+
+Format: Hard cuts only, no fades/dissolves, real-time speed throughout.
+
+Shot 1 — Explosive Opening: FPV (107°) rockets over the crowd's heads toward the stage, passing hats and towels, sun flaring on the lens. As it reaches the singers, CO2 jets erupt in white plumes and orange/turquoise smoke grenades burst simultaneously.
+Hard Cut
+Shot 2 — Female Close-up: 29° portrait — she sings into the mic, fierce gaze at camera, curls whipping in the sea breeze, jewelry glinting, hips swaying against a soft-focus crowd and smoke backdrop.
+Hard Cut
+Shot 3 — Epic Reverse: 84° wide, high angle from behind both singers — arms raised, backs to camera, facing the endless crowd, flags waving, blue sky, shimmering sea beyond.
+Hard Cut
+Shot 4 — Male Close-up: 29° — he sings one-handed on the mic, shirt fluttering with highlights, other hand waving confidently to the crowd, relaxed smile.
+Hard Cut
+Shot 5 — Duet Dance: 47° medium shot from the platform front — the two face each other, dancing in sync, sharp sunlit shadows, camera panning gently with the beat.
+Hard Cut
+Shot 6 — Aerial Surround: Drone (107°) arcs around the full stage tower — sunlight, vapor columns, colored smoke, the crowd, and the turquoise sea beyond.
+Hard Cut
+Shot 7 — Crowd Interlude: Handheld 47° through the audience — people singing, jumping, riding shoulders with flags; water-spray guns catch golden light with slight flare.
+Hard Cut
+Shot 8 — Climax: 107° frontal wide — singers back-to-back center-stage, arms raised, as golden ribbon cannons fire CO2 columns skyward; gold/orange confetti fills the frame against blue sky, drifting down over the crowd.
+Hard Cut
+Shot 9 — Closing: Rapid pull-back to super-high aerial view — full stage, falling confetti, the colorful crowd to the coastline, turquoise sea, swaying palms.
+
+Physics: Realistic weight in all movement — heel strikes, weight shifts, hip inertia in dance; delayed inertial swing in hair and chains; silk sways with wind/motion; flags and towels flutter; confetti falls under gravity, dispersed by breeze; CO2 disperses quickly; water follows parabolic arcs; mic cables drag with movement. No floating or teleporting figures.
+
+Lighting: Intense late-midday tropical sun from upper right, sharp defined shadows. LED screen adds orange-cyan ambient glow against sunlight. CO2/confetti catch bright highlights; sea shimmers; sky is deep clear blue. Exposure keyed to sunlight — bright, not blown out; bronzed skin glowing. Saturated, vibrant color, sharp subjects, creamy blurred backgrounds — top-tier daytime festival look.
+
+Audio: High-energy reggae — dembow beat, heavy bass, Latin percussion syncopation, 100,000-person cheers/sing-along, CO2 hiss, confetti cannon bursts. Singers perform in sync with the music; no dialogue, no subtitles.
+
+Positive Lock: Only the two named singers appear on stage — no other performers or dancers. Faces, hair, clothing, and accessories 100% locked to reference images throughout, no drift. No brand logos, printed text, or cross ornaments. No on-screen text, logos, watermarks, or UI elements.
