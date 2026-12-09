@@ -1,0 +1,58 @@
+{
+  "record": {
+    "id": "ac15e1e6-f5c0-4410-af4b-2179ef19849b",
+    "publication_id": "ac4cd909-4360-4260-8cdf-092880c504c5",
+    "title": "Matcha Ordering App Review at a Cafe",
+    "title_source": "generated_description_from_prompt",
+    "kind": "video",
+    "prompt": "11-sec TikTok UGC, 9:16, iPhone\n0:00–0:03 | Selfie close-up, front camera, young woman mid-twenties named Margot with long dark brown wavy hair parted in the middle falling past her shoulders, thin straight eyebrows, minimal makeup with a soft pink lip, large white drop earrings, wearing a buttoned pale yellow cropped cardigan over a lilac square-neck top, standing just inside the entrance of a modern minimalist coffee shop. Behind her out of focus: an illuminated glass-brick counter glowing warm from within, a linear pendant light, a barista in black moving behind a La Marzocco espresso machine. She shakes her hair back, raises her eyebrows into the lens with a knowing little smile. Playful \"you need to know about this\" energy.\n0:03–0:08 | Camera flips to iPhone screen showing <<<image_1>>>, static, no scrolling. Her finger with short almond-shaped nude nails taps the \"Oat milk\" add-on, then \"Raw honey,\" then slides to the 350 ml size, then taps the green \"$4.20\" button. \"Okay I am OBSESSED — I used to stand in line here for like fifteen minutes every morning. Now I just open the app on my walk over, customize everything — oat milk, raw honey, size, done. Pay in-app and it's waiting for me by the time I get here.\"\n0:08–0:11 | Camera flips back, handheld, now standing at the glowing glass-brick counter — Margot holds up a tall ribbed glass of matcha latte with thick foam and a dusting of bright green matcha powder on top, light catching the ombré green through the glass. She tilts it toward the camera, takes a small sip, closes her eyes for a second and does a tiny happy shoulder shimmy. The warm pendant light glows behind her, espresso machine hissing softly in the background. \"No line. No waiting. Just this.\" She raises the glass like a toast. End.\nOne take, soft ambient-lit café setup — warm overhead track lighting, cool daylight spilling from the entrance, muted chatter and milk-steaming sounds in the background. No text overlays, no TikTok UI, raw footage. Chic playful it-girl tone that builds into pure drink-in-hand satisfaction. <<<web_product:789bd5a1-7440-4477-b283-3cff496629a2>>>",
+    "prompt_source": "params.prompt",
+    "enhanced_prompt": "Use Image 1 as the visual reference for the character, location, drink, and on-screen UI.\n\nShot vertically, handheld, as if filmed on an iPhone held in portrait for TikTok-style UGC. Natural café ambient audio underneath (soft chatter, espresso machine hiss, milk steaming). No text overlays, no TikTok UI, no captions.\n\nCast: Margot (mid-20s woman, long dark-brown wavy hair with center part, thin straight brows, minimal makeup with soft pink lip, large white drop earrings; pale yellow buttoned cropped cardigan over a lilac square-neck top). Vibe/archetype: chic playful it-girl with “I’m letting you in on a secret” confidence—warm, teasing voice; expressive brows; quick knowing smirk; animated one-hand gestures in selfie shots.\n\nThe character performs as a confident, convinced advocate for the service—she already uses it and is actively recommending it. No first-time-discovery reactions, no surprise or confusion aimed at the product, no hesitation, no skepticism. Any hype is aimed at the problem (waiting in line) and the outcome (drink ready), never at “discovering” the app.\n\nThe video opens on an unexpected hook in the very first moment—Margot pops into extreme close selfie framing already mid-hair-flip, leans into the lens with a sharp eyebrow pop and a conspiratorial “you need this” look. No slow intro, no calm establishing shot, no fade-in.\n\nUI surface: The service’s UI is shown on a smartphone held in Margot’s hand.\n\nSelfie-framing invisibility: In selfie shots, the filming phone and Margot’s arm holding it are not visible inside the frame, matching how real TikTok/Reels selfie videos look. The camera is implied but off-screen; only Margot’s face, body, and free hand are on camera.\n\nThe video is made up of 3 distinct shots with varied camera angles and distances; cuts between shots are snappy and instant.\n\nShot 1 (selfie close-up at café entrance): Margot stands just inside a modern minimalist coffee shop entrance; background softly out of focus with a warm glowing glass-brick counter and a linear pendant light; a barista in black moves behind an espresso machine. Margot does a quick hair shake back, chin tilt, and a knowing half-smile; her free hand does a small “come here” beckon toward the lens. She begins speaking with playful conviction.\n\nShot 2 (tight phone-screen POV): Close-up of Margot’s hands holding the phone so the UI fills the frame, matching Image 1: a “matcha latte” screen with a drink image, add-on tiles (including “Oat milk,” “Raw honey,” “Vanilla”), size options (250 / 350 / 450 ml) with 350 selected, and a large green “$4.20” button with a plus. The UI stays completely static—no scrolling, no animations, no loading spinners, no notifications, no screen transitions, no text changing, no cursor blinking.\n\nShot 3 (back to selfie at the counter with drink): Hard cut back to Margot at the glowing glass-brick counter. She holds up a tall ribbed glass of matcha latte with thick foam and bright green matcha dusting, tilting it so the ombré green catches the warm light. She takes a small sip, closes her eyes briefly, then does a tiny happy shoulder shimmy and raises the glass like a toast.\n\nSpoken dialogue must be delivered exactly as written below in double quotes—verbatim, word-for-word, with no paraphrasing, rewording, shortening, expanding, or substitution.\nMargot says: \"Okay I am OBSESSED — I used to stand in line here for like fifteen minutes every morning. Now I just open the app on my walk over, customize everything — oat milk, raw honey, size, done. Pay in-app and it's waiting for me by the time I get here.\"\nMargot says: \"No line. No waiting. Just this.\"\n\nEnergy & pacing: Visually fast-paced and continuously active with real UGC energy—animated facial shifts, expressive brows, playful smirks, and constant micro-gestures layered with the dialogue. Margot speaks at a natural, unhurried conversational pace (not rushed), while the visual performance stays lively. No slow motion, no fades, no dramatic pauses, no dead air, no lingering frames, no slow transitions. No standing still or blankly presenting the device, no deadpan stares, no idle presenter posture. No repeated actions, gestures, angles, or lines—each beat is new.\n\nDevice physicality: The phone is held naturally as a real physical object with correct proportions, weight, and perspective—no floating, no warping, no impossible angles, no melting/deforming surfaces; the screen stays flat and rectangular in the device frame.\n\nScreen glare: At least once during the phone-screen shot, a subtle realistic light reflection drifts across the phone’s glass screen as it tilts—small highlight on the surface that does not obscure the UI and reads as reflection, not UI animation.\n\nUI interaction rules: No character taps, swipes, scrolls, pinches, types, or interacts with the interface—only holds the phone and shows the static screen while continuing to actively perform around it.\n\n(Only one exception, because it is explicitly requested.) At the very end of the phone-screen shot, Margot taps the large \"$4.20\" button once; the button shows a quick press animation with a subtle scale/glow on press, nothing else on the screen changes, then an instant hard cut to the final no-UI shot at the counter with the drink. The UI does not appear again after that cut.\n\nStyle: Raw, ambient-lit café look—warm overhead lighting with cooler daylight spill near the entrance; handheld imperfections; no studio lighting, no tripod-stable polish, no cinematic grading.",
+    "input_references": [
+      {
+        "url": "https://cdn.higgsfield.ai/marketing_studio_avatar/31dbdd31-65ad-495f-af81-a252fafe3e62.webp",
+        "role": "avatar:1da384ed-3856-45e4-bf4c-a496c7aa95ff",
+        "evidence_field": "params.avatars[0].url"
+      },
+      {
+        "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3Cfdr00kbZ1hJCLpPQkaicInqxv/0266003a-d7ab-41e8-8aa3-46660f58da69.png",
+        "role": "product:789bd5a1-7440-4477-b283-3cff496629a2",
+        "evidence_field": "params.products[0].images[0]"
+      }
+    ],
+    "input_reference_status": "public_input_assets_downloaded",
+    "output_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3Cfdr00kbZ1hJCLpPQkaicInqxv/hf_20260422_003529_ac15e1e6-f5c0-4410-af4b-2179ef19849b.mp4",
+    "source_url": "https://higgsfield.ai/publications/ac4cd909-4360-4260-8cdf-092880c504c5",
+    "source_api": "https://fnf-api-gw.higgsfield.ai/fnf/publications/community/approved",
+    "job_set_type": "marketing_studio_video",
+    "likes": 182,
+    "views": 25593,
+    "metric_scope": "Higgsfield generated video publication",
+    "popularity_rank_in_video_pool": 77,
+    "original_prompt_excerpt": "11-sec TikTok UGC, 9:16, iPhone 0:00–0:03 | Selfie close-up, front camera, young woman mid-twenties "
+  },
+  "folder": "C:\\Users\\张锦鹏\\Desktop\\AI视频平台爬虫结果汇总\\higgs爬虫结果\\Matcha Ordering App Review at a Cafe",
+  "downloads": [
+    {
+      "file": "C:\\Users\\张锦鹏\\Desktop\\AI视频平台爬虫结果汇总\\higgs爬虫结果\\Matcha Ordering App Review at a Cafe\\生成视频成品.mp4",
+      "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3Cfdr00kbZ1hJCLpPQkaicInqxv/hf_20260422_003529_ac15e1e6-f5c0-4410-af4b-2179ef19849b.mp4",
+      "bytes": 7817999,
+      "sha256": "c3267ed5f1f171148cc6da860e06b0f115bffe04d0d2e1a1b8cb6fcc6a19a923",
+      "kind": "video"
+    },
+    {
+      "file": "C:\\Users\\张锦鹏\\Desktop\\AI视频平台爬虫结果汇总\\higgs爬虫结果\\Matcha Ordering App Review at a Cafe\\Input reference\\01_avatar.webp",
+      "url": "https://cdn.higgsfield.ai/marketing_studio_avatar/31dbdd31-65ad-495f-af81-a252fafe3e62.webp",
+      "bytes": 390580,
+      "sha256": "b78d429503aba552aac66dbc2bcdda69a10119399af8dc98c91c47a3b29036bd",
+      "kind": "image"
+    },
+    {
+      "file": "C:\\Users\\张锦鹏\\Desktop\\AI视频平台爬虫结果汇总\\higgs爬虫结果\\Matcha Ordering App Review at a Cafe\\Input reference\\02_product.png",
+      "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3Cfdr00kbZ1hJCLpPQkaicInqxv/0266003a-d7ab-41e8-8aa3-46660f58da69.png",
+      "bytes": 6772084,
+      "sha256": "b68a13bcec77e0c0ef26e2f9d4cb275940ea23ba411a1fcb866b0b12754632cc",
+      "kind": "image"
+    }
+  ]
+}

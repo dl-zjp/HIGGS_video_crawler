@@ -1,0 +1,46 @@
+{
+  "record": {
+    "id": "5c824011-a435-4a1a-a4b7-8cb52a53de71",
+    "publication_id": "44b208c3-baf5-4b16-a590-4769a86aa644",
+    "title": "Baseball Bat Fight in a Neon Hotel Corridor",
+    "title_source": "generated_description_from_prompt",
+    "kind": "video",
+    "prompt": "A gritty, cinematic fight scene in a modern, dimly lit hotel corridor with grey concrete walls and dark wooden doors. The scene is illuminated by glowing red vertical neon lights.\nA man in a white dress shirt and black trousers is in a defensive stance over a person lying on the floor. Suddenly, an attacker enters from the right, swinging a wooden baseball bat. The man in the white shirt quickly blocks the strike, grabs the attacker, and delivers a powerful knee strike to the midsection before pushing him back against the wall. The camera follows the movement with a steady, high-tension tracking motion.",
+    "prompt_source": "params.prompt",
+    "enhanced_prompt": null,
+    "input_references": [
+      {
+        "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3709hEjL37V5u3gPiUc1pSGtMwx/ba7c3b83-574f-40f1-bff8-2b811ede497e.jpg",
+        "role": "start_image"
+      }
+    ],
+    "input_reference_status": "published",
+    "input_note": null,
+    "output_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3709hEjL37V5u3gPiUc1pSGtMwx/hf_20260204_182720_5c824011-a435-4a1a-a4b7-8cb52a53de71.mp4",
+    "source_url": "https://higgsfield.ai/publications/44b208c3-baf5-4b16-a590-4769a86aa644",
+    "source_api": "https://fnf-api-gw.higgsfield.ai/fnf/publications/community/approved",
+    "job_set_type": "kling3_0",
+    "likes": 291,
+    "views": 61868,
+    "metric_scope": "Higgsfield generated video publication",
+    "popularity_rank_in_video_pool": 40,
+    "original_prompt_excerpt": "A gritty, cinematic fight scene in a modern, dimly lit hotel corridor with grey concrete walls and d"
+  },
+  "folder": "C:\\Users\\张锦鹏\\Desktop\\AI视频平台爬虫结果汇总\\higgs爬虫结果\\Baseball Bat Fight in a Neon Hotel Corridor",
+  "downloads": [
+    {
+      "file": "C:\\Users\\张锦鹏\\Desktop\\AI视频平台爬虫结果汇总\\higgs爬虫结果\\Baseball Bat Fight in a Neon Hotel Corridor\\Input reference\\01_start_image.jpg",
+      "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3709hEjL37V5u3gPiUc1pSGtMwx/ba7c3b83-574f-40f1-bff8-2b811ede497e.jpg",
+      "bytes": 199872,
+      "sha256": "bd3f312c8756099187cbed4d87456866bada9b5bbc7658601e4f14d6074b6ba3",
+      "kind": "image"
+    },
+    {
+      "file": "C:\\Users\\张锦鹏\\Desktop\\AI视频平台爬虫结果汇总\\higgs爬虫结果\\Baseball Bat Fight in a Neon Hotel Corridor\\生成视频成品.mp4",
+      "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3709hEjL37V5u3gPiUc1pSGtMwx/hf_20260204_182720_5c824011-a435-4a1a-a4b7-8cb52a53de71.mp4",
+      "bytes": 9535187,
+      "sha256": "3ab9151cdafe10963e7293cd2d98b7380dc7c2dc01631c7de2913bc4eb30f7f0",
+      "kind": "video"
+    }
+  ]
+}

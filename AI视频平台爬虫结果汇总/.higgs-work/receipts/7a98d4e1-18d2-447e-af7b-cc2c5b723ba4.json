@@ -1,0 +1,58 @@
+{
+  "record": {
+    "id": "7a98d4e1-18d2-447e-af7b-cc2c5b723ba4",
+    "publication_id": "fbff75f4-c320-4d11-b706-18569dcffd63",
+    "title": "Glitter Liquid Phone Case Selfie Review",
+    "title_source": "generated_description_from_prompt",
+    "kind": "video",
+    "prompt": "Vertical 9:16 selfie-style UGC phone case review, shot on iPhone front and back camera mix, warm natural indoor light, soft cozy energy, casual \"showing a friend my new case\" vibe, real skin tones, no filters, intimate low-key mood\nA bright casual room — warm natural light from the side, a clean surface or bed behind her, soft and cozy atmosphere. The young woman holds the clear glitter liquid phone case — a transparent hard shell case with a rainbow iridescent border trim, filled with liquid glitter and confetti stars in pastel and holographic colors, and a collection of tiny 3D charms resting at the bottom: two yellow smiley face emojis, a white unicorn, a blue car, a pink car, a purple car, a yellow rubber duck, a green cactus, a blue dinosaur — all floating and shifting when the case moves.\nAction and dialogue sequence:\nShe holds the case up to the front camera with both hands, the clear front facing the lens, the rainbow border catching the warm room light: she says nothing for a beat — just slowly tilts the case left, and all the tiny charms and glitter drift together to the side in the liquid. She tilts it right, they drift back. She looks at the camera with wide eyes: \"Wait. Wait look at this.\"\nShe tilts the case again slowly, the camera close on the front face, the charms tumbling through the glitter liquid in slow motion — the smiley faces, the unicorn, the rubber duck all visible shifting through the holographic confetti stars. She brings it even closer to the front lens so the charms fill the frame: \"There is a dinosaur in here. And a duck. WHY is there a duck.\"\nShe switches to the back camera, holds the case flat and then tips it vertically — the charms and glitter cascade downward through the liquid in a slow satisfying drift, the rainbow border glowing in the warm light, the holographic stars catching every shift of light. She tilts it back the other way, the whole contents drifting again: \"I cannot stop doing this.\"\nShe props the phone and holds the case up with both hands, shaking it gently — the glitter and charms swirl in all directions, the liquid catching the light in shifting rainbow patches, the tiny 3D charms tumbling through. She looks at the camera, shakes it once more slowly: \"This is genuinely the most satisfying thing I own right now.\" She holds it still beside her face on the front camera, the rainbow border glowing, smiles directly into the lens: \"That's it. That's the review.\" <<<avatar:bcd9e6ee-c000-48e6-9f4b-a20fc2a674f7>>> <<<product:f9db0bce-3d5d-49ed-b091-6cc923ef52d8>>>",
+    "prompt_source": "params.prompt",
+    "enhanced_prompt": "@Image1 is the product reference. ANGLE LOCK: the product shows ONLY its front-facing clear window side with floating glitter and charms as visible in @Image1 — this is the locked angle. The person interacts with it without rotating it to reveal unseen sides. No exceptions. @Image2 is the person/creator reference. <<<product:f9db0bce-3d5d-49ed-b091-6cc923ef52d8>>> is the clear glitter liquid phone case. <<<avatar:bcd9e6ee-c000-48e6-9f4b-a20fc2a674f7>>> is the creator. Style & Mood: Vertical 9:16 UGC selfie aesthetic, iPhone front camera feel with occasional hard cuts to back camera close-up, warm natural indoor light from the side, cozy intimate low-key “showing a friend my new case” vibe, real skin tones, no filters. Narrative Summary: In a bright cozy room, the creator excitedly shows a clear liquid glitter phone case and makes the floating charms drift for a satisfying shaker effect while delivering a quick candid review. Dynamic Description: Shot 1 (front camera selfie, medium close-up): The creator stands in a bright casual room with warm side light, shoulders relaxed; she lightly cradles the clear glitter liquid phone case with both hands at chest height, keeping the clear face square to the lens, pauses silently for a beat, then raises her eyebrows and gently sways it side-to-side so the glitter and tiny charms drift together; she leans in slightly with wide eyes, a quick glance down at the case then back to camera. Shot 2 (front camera, tighter close-up): Without changing the case’s visible face, she brings it closer so the charms fill more of the frame; she tilts her head a touch, tucks a strand of hair behind her ear, and does a slow, controlled left-right sway so the smileys, unicorn, duck, cars, cactus, and dinosaur slide through the holographic stars. Shot 3 (hard cut to back camera close-up, same room/light): Crisp close-up on the same front face of the case; she holds it steady, then gently moves it upward and settles it down so the floating glitter and charms cascade and drift downward in the liquid; she exhales a small amused breath, eyes widening at the shimmer. Shot 4 (hard cut back to front camera selfie, medium close-up): She props her posture a bit straighter and gives the case one gentle shake (single shake only), then holds it still beside her face, soft satisfied expression and a small confident nod as the last glitter pieces slowly settle. Static Description: Real apartment/home interior, warm natural light from the side, a clean bed or surface behind her; casual cozy atmosphere; keep any mirror out of frame to avoid reflections; no extra people, no extra props. Audio: She speaks to camera, iPhone microphone audio with natural room tone: \"Wait. Wait look at this. There is a dinosaur in here. And a duck. WHY is there a duck. I cannot stop doing this. That's it. That's the review.\" Facial features clear and undistorted, consistent clothing throughout. Shot on iPhone, natural lighting, social media aesthetic, slight natural handheld micro-shake. No on-screen text, no subtitles, no captions, no watermarks.",
+    "input_references": [
+      {
+        "url": "https://cdn.higgsfield.ai/marketing_studio_avatar/eadd09d6-7b7f-4bed-9196-b2142d1e1527.webp",
+        "role": "avatar:bcd9e6ee-c000-48e6-9f4b-a20fc2a674f7",
+        "evidence_field": "params.avatars[0].url"
+      },
+      {
+        "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3CIezRC2bfkh5fn1Cl8MjaHdSlp/86c47910-6555-47a2-87a9-8fd60119bf0d.png",
+        "role": "product:f642d430-5035-4295-9f84-65865d000ac8",
+        "evidence_field": "params.products[0].images[0]"
+      }
+    ],
+    "input_reference_status": "public_input_assets_downloaded",
+    "output_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3CIezRC2bfkh5fn1Cl8MjaHdSlp/hf_20260415_010440_d4caf4cb-a3f5-422c-9d22-72446a1b6775.mp4",
+    "source_url": "https://higgsfield.ai/publications/fbff75f4-c320-4d11-b706-18569dcffd63",
+    "source_api": "https://fnf-api-gw.higgsfield.ai/fnf/publications/community/approved",
+    "job_set_type": "marketing_studio_video",
+    "likes": 118,
+    "views": 17619,
+    "metric_scope": "Higgsfield generated video publication",
+    "popularity_rank_in_video_pool": 107,
+    "original_prompt_excerpt": "Vertical 9:16 selfie-style UGC phone case review, shot on iPhone front and back camera mix, warm nat"
+  },
+  "folder": "C:\\Users\\张锦鹏\\Desktop\\AI视频平台爬虫结果汇总\\higgs爬虫结果\\Glitter Liquid Phone Case Selfie Review",
+  "downloads": [
+    {
+      "file": "C:\\Users\\张锦鹏\\Desktop\\AI视频平台爬虫结果汇总\\higgs爬虫结果\\Glitter Liquid Phone Case Selfie Review\\生成视频成品.mp4",
+      "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3CIezRC2bfkh5fn1Cl8MjaHdSlp/hf_20260415_010440_d4caf4cb-a3f5-422c-9d22-72446a1b6775.mp4",
+      "bytes": 10645683,
+      "sha256": "1ccd0028c1d6629d45a90837ba209de2e1be366cd5e7f576876ef5d2ed236664",
+      "kind": "video"
+    },
+    {
+      "file": "C:\\Users\\张锦鹏\\Desktop\\AI视频平台爬虫结果汇总\\higgs爬虫结果\\Glitter Liquid Phone Case Selfie Review\\Input reference\\01_avatar.webp",
+      "url": "https://cdn.higgsfield.ai/marketing_studio_avatar/eadd09d6-7b7f-4bed-9196-b2142d1e1527.webp",
+      "bytes": 499228,
+      "sha256": "fdece97bda7ab837a218500734cd82ab4f7f9bcac7e9aad19204e5e9aef225d2",
+      "kind": "image"
+    },
+    {
+      "file": "C:\\Users\\张锦鹏\\Desktop\\AI视频平台爬虫结果汇总\\higgs爬虫结果\\Glitter Liquid Phone Case Selfie Review\\Input reference\\02_product.png",
+      "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3CIezRC2bfkh5fn1Cl8MjaHdSlp/86c47910-6555-47a2-87a9-8fd60119bf0d.png",
+      "bytes": 8140380,
+      "sha256": "3fe16bb72d3b151a62dd65bf81efd7c812cd73dcbd850a42437bcfac263a58f6",
+      "kind": "image"
+    }
+  ]
+}

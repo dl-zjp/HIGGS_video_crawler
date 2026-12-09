@@ -1,0 +1,51 @@
+{
+  "record": {
+    "id": "0569e61d-ae45-48b9-8f60-67c06757a3ea",
+    "title": "Chase Your Dreams",
+    "kind": "video",
+    "prompt": "Overcoming doubt, showing up every day, and giving your best while pursuing your dreams.",
+    "input_references": [
+      {
+        "url": "https://static-public-media.higgsfield.ai/ai-reels-presets/20a78ba2-a819-48c8-847c-fd1675a00355.mp4",
+        "role": "reference_video"
+      },
+      {
+        "url": "https://static-public-media.higgsfield.ai/ai-reels-presets/0807f5a2-2397-41e9-95f0-29c8a55c9ead.png",
+        "role": "character_image"
+      }
+    ],
+    "output_url": "https://static-public-media.higgsfield.ai/ai-reels-presets/1f093f54-fbe0-4ee2-8992-1aac53e8b320.mp4",
+    "source_url": "https://higgsfield.ai/shorts-studio",
+    "likes": 20727,
+    "views": 622736,
+    "metric_scope": "reference_social_video",
+    "title_source": "original",
+    "reference_source_url": "https://www.instagram.com/reel/DZUoSk6xbJ2/",
+    "detail_api_url": "https://fnf-api-gw.higgsfield.ai/fnf-cms-api/ai-reels-presets/new-27-10-007-chase-your-dreams",
+    "script": null
+  },
+  "folder": "C:\\Users\\张锦鹏\\Desktop\\AI视频平台爬虫结果汇总\\higgs爬虫结果\\Chase Your Dreams",
+  "downloads": [
+    {
+      "file": "C:\\Users\\张锦鹏\\Desktop\\AI视频平台爬虫结果汇总\\higgs爬虫结果\\Chase Your Dreams\\Input reference\\01_reference_video.mp4",
+      "url": "https://static-public-media.higgsfield.ai/ai-reels-presets/20a78ba2-a819-48c8-847c-fd1675a00355.mp4",
+      "bytes": 603611,
+      "sha256": "99418bbfd219c586004627c8be72b6d77437f7a590d5c838f1a3bdbfbeb5cbca",
+      "kind": "video"
+    },
+    {
+      "file": "C:\\Users\\张锦鹏\\Desktop\\AI视频平台爬虫结果汇总\\higgs爬虫结果\\Chase Your Dreams\\Input reference\\02_character_image.png",
+      "url": "https://static-public-media.higgsfield.ai/ai-reels-presets/0807f5a2-2397-41e9-95f0-29c8a55c9ead.png",
+      "bytes": 3016245,
+      "sha256": "896ff43076d1f7e1840d310438b543b94af1571b476be8c5dd8609f8516677f5",
+      "kind": "image"
+    },
+    {
+      "file": "C:\\Users\\张锦鹏\\Desktop\\AI视频平台爬虫结果汇总\\higgs爬虫结果\\Chase Your Dreams\\生成视频成品.mp4",
+      "url": "https://static-public-media.higgsfield.ai/ai-reels-presets/1f093f54-fbe0-4ee2-8992-1aac53e8b320.mp4",
+      "bytes": 2488842,
+      "sha256": "6a08a7c5a245aa49e39fe0c8e375a6b118827093a44434dbdf1ea35a5b62248b",
+      "kind": "video"
+    }
+  ]
+}

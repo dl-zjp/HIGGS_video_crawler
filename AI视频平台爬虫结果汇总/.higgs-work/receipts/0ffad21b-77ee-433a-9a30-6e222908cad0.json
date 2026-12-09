@@ -1,0 +1,46 @@
+{
+  "record": {
+    "id": "0ffad21b-77ee-433a-9a30-6e222908cad0",
+    "publication_id": "d5ca2a40-23c7-4c9a-9c75-3f4f9df85cfb",
+    "title": "Keyhole Flight into a Room with Butterflies",
+    "title_source": "generated_description_from_prompt",
+    "kind": "video",
+    "prompt": "The camera moves fast straight forward, flying through a smooth keyhole-shaped opening, leaving the edges of the door frame behind as it reveals a clear view of a man in a sleek black suit with white cuffs, seated on and leaning against a vintage brown leather chair inside a cozy room with a deep red wall and soft curtain light filtering in. The man rests his chin thoughtfully on his hand, his dark hair slicked back and his expression concentrated and serene as he remains still at normal speed. Brightly colored butterflies flutter gently near the chair, adding delicate, natural movement to the warm, intimate interior scene lit by soft, warm light casting subtle shadows. The camera continues past the keyhole, fully unveiling the scene beyond the narrow doorway.",
+    "prompt_source": "params.prompt",
+    "enhanced_prompt": null,
+    "input_references": [
+      {
+        "url": "https://d8j0ntlcm91z4.cloudfront.net/user_309aC2afXq3AoRo5kggIaZqZuMv/eda93ddf-98d7-4ede-b6af-396caa771f69.png",
+        "role": "input_image",
+        "evidence_field": "params.input_image.url"
+      }
+    ],
+    "input_reference_status": "public_input_assets_downloaded",
+    "output_url": "https://d8j0ntlcm91z4.cloudfront.net/user_309aC2afXq3AoRo5kggIaZqZuMv/fb9c339b-d876-4413-a8c1-a0dec7da4513.mp4",
+    "source_url": "https://higgsfield.ai/publications/d5ca2a40-23c7-4c9a-9c75-3f4f9df85cfb",
+    "source_api": "https://fnf-api-gw.higgsfield.ai/fnf/publications/community/approved",
+    "job_set_type": "wan2_5_video",
+    "likes": 179,
+    "views": 17572,
+    "metric_scope": "Higgsfield generated video publication",
+    "popularity_rank_in_video_pool": 89,
+    "original_prompt_excerpt": "The camera moves fast straight forward, flying through a smooth keyhole-shaped opening, leaving the "
+  },
+  "folder": "C:\\Users\\张锦鹏\\Desktop\\AI视频平台爬虫结果汇总\\higgs爬虫结果\\Keyhole Flight into a Room with Butterflies",
+  "downloads": [
+    {
+      "file": "C:\\Users\\张锦鹏\\Desktop\\AI视频平台爬虫结果汇总\\higgs爬虫结果\\Keyhole Flight into a Room with Butterflies\\生成视频成品.mp4",
+      "url": "https://d8j0ntlcm91z4.cloudfront.net/user_309aC2afXq3AoRo5kggIaZqZuMv/fb9c339b-d876-4413-a8c1-a0dec7da4513.mp4",
+      "bytes": 5658204,
+      "sha256": "ccbd9dde6b320774285c8817896afa882d972267c9d02f61c78cbe5fa4d651fe",
+      "kind": "video"
+    },
+    {
+      "file": "C:\\Users\\张锦鹏\\Desktop\\AI视频平台爬虫结果汇总\\higgs爬虫结果\\Keyhole Flight into a Room with Butterflies\\Input reference\\01_input_image.png",
+      "url": "https://d8j0ntlcm91z4.cloudfront.net/user_309aC2afXq3AoRo5kggIaZqZuMv/eda93ddf-98d7-4ede-b6af-396caa771f69.png",
+      "bytes": 2463126,
+      "sha256": "c89420f6b15f1d28bd89bd7e5b4196c27258300979165848ad7d5027cb56da57",
+      "kind": "image"
+    }
+  ]
+}

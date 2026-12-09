@@ -1,0 +1,40 @@
+{
+  "record": {
+    "id": "1559f396-e8a2-4528-9cd4-85cc4f05493e",
+    "title": "Pack More Travel Light",
+    "kind": "video",
+    "prompt": "Packing clothes compactly with a vacuum bag and a portable pump.",
+    "input_references": [
+      {
+        "url": "https://static-public-media.higgsfield.ai/ai-reels-presets/eed2f315-064a-486a-ba7f-91244420644d.mp4",
+        "role": "reference_video"
+      }
+    ],
+    "output_url": "https://static-public-media.higgsfield.ai/ai-reels-presets/70f59768-4e18-4883-804a-d17e2b85b689.mp4",
+    "source_url": "https://higgsfield.ai/shorts-studio",
+    "likes": 4359,
+    "views": 169255,
+    "metric_scope": "reference_social_video",
+    "title_source": "original",
+    "reference_source_url": "https://www.instagram.com/reel/DcUH6p_st0T/",
+    "detail_api_url": "https://fnf-api-gw.higgsfield.ai/fnf-cms-api/ai-reels-presets/new-27-10-81-pack-more-travel-light",
+    "script": null
+  },
+  "folder": "C:\\Users\\张锦鹏\\Desktop\\AI视频平台爬虫结果汇总\\higgs爬虫结果\\Pack More Travel Light",
+  "downloads": [
+    {
+      "file": "C:\\Users\\张锦鹏\\Desktop\\AI视频平台爬虫结果汇总\\higgs爬虫结果\\Pack More Travel Light\\Input reference\\01_reference_video.mp4",
+      "url": "https://static-public-media.higgsfield.ai/ai-reels-presets/eed2f315-064a-486a-ba7f-91244420644d.mp4",
+      "bytes": 3651892,
+      "sha256": "8f421ea4b8acf95e8b5cdc2fb18ed54416e1f81a382958398d89130f6d4b9e49",
+      "kind": "video"
+    },
+    {
+      "file": "C:\\Users\\张锦鹏\\Desktop\\AI视频平台爬虫结果汇总\\higgs爬虫结果\\Pack More Travel Light\\生成视频成品.mp4",
+      "url": "https://static-public-media.higgsfield.ai/ai-reels-presets/70f59768-4e18-4883-804a-d17e2b85b689.mp4",
+      "bytes": 12609352,
+      "sha256": "1bdaeae42971bd3933fd714944ebf98af1927566c93e08255203d201aa0f1065",
+      "kind": "video"
+    }
+  ]
+}

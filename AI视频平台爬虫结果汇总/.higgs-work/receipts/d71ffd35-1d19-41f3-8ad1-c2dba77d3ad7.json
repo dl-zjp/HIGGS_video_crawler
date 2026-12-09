@@ -1,0 +1,40 @@
+{
+  "record": {
+    "id": "d71ffd35-1d19-41f3-8ad1-c2dba77d3ad7",
+    "title": "A Room with Personality",
+    "kind": "video",
+    "prompt": "Restyle an existing room using two repeated colors, a reading corner, warm lighting, and personal objects.",
+    "input_references": [
+      {
+        "url": "https://static-public-media.higgsfield.ai/ai-reels-presets/b8cd14ce-ef9d-4100-88df-ac490dada014.mp4",
+        "role": "reference_video"
+      }
+    ],
+    "output_url": "https://static-public-media.higgsfield.ai/ai-reels-presets/47811cf8-4b51-4c51-b129-c780c3288462.mp4",
+    "source_url": "https://higgsfield.ai/shorts-studio",
+    "likes": 7144,
+    "views": 133448,
+    "metric_scope": "reference_social_video",
+    "title_source": "original",
+    "reference_source_url": "https://www.instagram.com/p/DehkOI3qX6d/",
+    "detail_api_url": "https://fnf-api-gw.higgsfield.ai/fnf-cms-api/ai-reels-presets/a-room-with-personality",
+    "script": "My room had everything except personality. I kept adding things hoping it would finally feel like me. Somehow, every corner looked like a different apartment. So I stopped decorating and started with what I already had. First, I picked two colors and repeated them. Then I moved the chair toward the window and gave the book somewhere to live.\n\nFinally, I swapped the harsh ceiling light for a warm lamp. The finishing touches were personal. A photo, a favorite book, a bowl from a trip. Same room, mostly the same stuff. Now I actually want to spend time here. What would you change first?"
+  },
+  "folder": "C:\\Users\\张锦鹏\\Desktop\\AI视频平台爬虫结果汇总\\higgs爬虫结果\\A Room with Personality",
+  "downloads": [
+    {
+      "file": "C:\\Users\\张锦鹏\\Desktop\\AI视频平台爬虫结果汇总\\higgs爬虫结果\\A Room with Personality\\Input reference\\01_reference_video.mp4",
+      "url": "https://static-public-media.higgsfield.ai/ai-reels-presets/b8cd14ce-ef9d-4100-88df-ac490dada014.mp4",
+      "bytes": 7654335,
+      "sha256": "9a57b62da58524b20d041c76fc4be83ad0258b1fa842fe49b932c69782f8dbd9",
+      "kind": "video"
+    },
+    {
+      "file": "C:\\Users\\张锦鹏\\Desktop\\AI视频平台爬虫结果汇总\\higgs爬虫结果\\A Room with Personality\\生成视频成品.mp4",
+      "url": "https://static-public-media.higgsfield.ai/ai-reels-presets/47811cf8-4b51-4c51-b129-c780c3288462.mp4",
+      "bytes": 20066401,
+      "sha256": "c43b45c445613db91568331b29c9b43c66d077a7ba71985c64709846868e4339",
+      "kind": "video"
+    }
+  ]
+}

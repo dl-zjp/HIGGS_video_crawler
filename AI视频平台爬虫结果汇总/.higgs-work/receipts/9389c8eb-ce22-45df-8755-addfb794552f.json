@@ -1,0 +1,46 @@
+{
+  "record": {
+    "id": "9389c8eb-ce22-45df-8755-addfb794552f",
+    "publication_id": "451f6330-2bff-416f-88b1-d469519cea59",
+    "title": "Wordless Scream Inside a Parked Car",
+    "title_source": "generated_description_from_prompt",
+    "kind": "video",
+    "prompt": "<<<image_1>>> — the woman in the reference.\nCamera Settings: anamorphic, 2.39:1, oval bokeh. Focal length: 40mm. Aperture: f/2.0.\nCamera Style: locked static three-quarter framing from the passenger seat, camera never\nmoves, one continuous take, no cuts. Light: cold streetlight from outside through the\nwindscreen, everything else dark. Style & Mood: parked car at night, cold blue, engine\noff, no score. Narrative Summary: a woman sits alone in a parked car and lets go.\nStarting Composition: camera in the passenger seat 2ft from her, static, three-quarter on\nher face. She () sits in the driver's seat gripping the steering wheel with\nboth hands, staring straight ahead, jaw locked. Dynamic Description: (0s–3s) Locked\nthree-quarter 40mm, static. She holds the wheel and stares forward, breathing hard through\nher nose, saying nothing, holding it in. Her knuckles go white. (3s–7s) It breaks. She\nscreams at the windscreen with no words in it at all, her whole upper body coming forward,\nneck cords standing out, and she hits the steering wheel with the heels of both hands over\nand over, six or seven times, until her voice tears and gives out. (7s–10s) It stops\ndead. She falls back against the headrest, chest heaving, face wet, staring at nothing.\nOne hand comes up and covers her eyes. She does not make another sound. Static\nDescription: car interior at night, steering wheel, dark windscreen. Negative: no\nsubtitles, no captions, no text overlay, no cuts, no camera movement, no zoom, no\nslow-motion, no music, no dialogue, no words in the scream, no restrained performance. The\nscream has no words and her voice gives out before she stops.",
+    "prompt_source": "params.prompt",
+    "enhanced_prompt": null,
+    "input_references": [
+      {
+        "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3HrUZEqvogBOowmw1C0BIb3oNDN/d1bd7c19-3e02-4309-b147-99bd694545d7.png",
+        "role": "image"
+      }
+    ],
+    "input_reference_status": "published",
+    "input_note": null,
+    "output_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3HrUZEqvogBOowmw1C0BIb3oNDN/hf_20260814_034505_9389c8eb-ce22-45df-8755-addfb794552f_wm3.mp4",
+    "source_url": "https://higgsfield.ai/publications/451f6330-2bff-416f-88b1-d469519cea59",
+    "source_api": "https://fnf-api-gw.higgsfield.ai/fnf/publications/community/approved",
+    "job_set_type": "seedance_2_5",
+    "likes": 536,
+    "views": 74661,
+    "metric_scope": "Higgsfield generated video publication",
+    "popularity_rank_in_video_pool": 16,
+    "original_prompt_excerpt": "<<<image_1>>> — the woman in the reference."
+  },
+  "folder": "C:\\Users\\张锦鹏\\Desktop\\AI视频平台爬虫结果汇总\\higgs爬虫结果\\Wordless Scream Inside a Parked Car",
+  "downloads": [
+    {
+      "file": "C:\\Users\\张锦鹏\\Desktop\\AI视频平台爬虫结果汇总\\higgs爬虫结果\\Wordless Scream Inside a Parked Car\\Input reference\\01_image.png",
+      "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3HrUZEqvogBOowmw1C0BIb3oNDN/d1bd7c19-3e02-4309-b147-99bd694545d7.png",
+      "bytes": 2863436,
+      "sha256": "afb45608f9f84996368e2cdbd9814dabffb3127f1a5588fcdfb473c67a27ad80",
+      "kind": "image"
+    },
+    {
+      "file": "C:\\Users\\张锦鹏\\Desktop\\AI视频平台爬虫结果汇总\\higgs爬虫结果\\Wordless Scream Inside a Parked Car\\生成视频成品.mp4",
+      "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3HrUZEqvogBOowmw1C0BIb3oNDN/hf_20260814_034505_9389c8eb-ce22-45df-8755-addfb794552f_wm3.mp4",
+      "bytes": 4339168,
+      "sha256": "9018f506d6f5a402066543700cd844b9e9a28c5de6510f45b1c2e4ba451c2220",
+      "kind": "video"
+    }
+  ]
+}

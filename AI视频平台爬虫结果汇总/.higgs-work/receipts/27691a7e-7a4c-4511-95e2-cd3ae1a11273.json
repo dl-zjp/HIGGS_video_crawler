@@ -1,0 +1,34 @@
+{
+  "record": {
+    "id": "27691a7e-7a4c-4511-95e2-cd3ae1a11273",
+    "publication_id": "5a0af305-93e3-4e51-a1a7-41a277800cd2",
+    "title": "Slow Motion Crash Through a Jewelry Shop",
+    "title_source": "generated_description_from_prompt",
+    "kind": "video",
+    "prompt": "Continuation of a dramatic slow-motion crash sequence: a red-haired woman in a green jacket tumbles through the interior of a wrecked jewelry shop as a car plows through the storefront behind her. She rolls across a display counter, chains and necklaces whipping through the air. Glass and debris scatter everywhere. Warm red and amber lighting, cinematic slow-motion chaos, intricate destruction choreography.",
+    "prompt_source": "params.prompt",
+    "enhanced_prompt": null,
+    "input_references": [],
+    "input_reference_status": "No input reference URLs published in params.medias/reference_elements",
+    "input_note": "公开数据未提供可下载的 Input reference；未使用封面或成品帧替代。",
+    "output_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3AvFCf0aoS6DTSHhwoX3QgsDzIR/hf_20260409_094654_27691a7e-7a4c-4511-95e2-cd3ae1a11273.mp4",
+    "source_url": "https://higgsfield.ai/publications/5a0af305-93e3-4e51-a1a7-41a277800cd2",
+    "source_api": "https://fnf-api-gw.higgsfield.ai/fnf/publications/community/approved",
+    "job_set_type": "seedance_2_0",
+    "likes": 515,
+    "views": 52901,
+    "metric_scope": "Higgsfield generated video publication",
+    "popularity_rank_in_video_pool": 26,
+    "original_prompt_excerpt": "Continuation of a dramatic slow-motion crash sequence: a red-haired woman in a green jacket tumbles "
+  },
+  "folder": "C:\\Users\\张锦鹏\\Desktop\\AI视频平台爬虫结果汇总\\higgs爬虫结果\\Slow Motion Crash Through a Jewelry Shop",
+  "downloads": [
+    {
+      "file": "C:\\Users\\张锦鹏\\Desktop\\AI视频平台爬虫结果汇总\\higgs爬虫结果\\Slow Motion Crash Through a Jewelry Shop\\生成视频成品.mp4",
+      "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3AvFCf0aoS6DTSHhwoX3QgsDzIR/hf_20260409_094654_27691a7e-7a4c-4511-95e2-cd3ae1a11273.mp4",
+      "bytes": 7044943,
+      "sha256": "a135b98174c3a423d3f1b056f6ebb8fb411f8dc676618c4e6d13ddb088b1c46a",
+      "kind": "video"
+    }
+  ]
+}

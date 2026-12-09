@@ -1,0 +1,51 @@
+{
+  "record": {
+    "id": "50ad20da-b1ec-4cf0-ab5a-b0641c433a56",
+    "title": "Outfit Second Thoughts",
+    "kind": "video",
+    "prompt": "An honest fashion monologue about overthinking outfits and appreciating them months later.",
+    "input_references": [
+      {
+        "url": "https://static-public-media.higgsfield.ai/ai-reels-presets/ff66441b-c75f-4993-8903-a8a19724891b.mp4",
+        "role": "reference_video"
+      },
+      {
+        "url": "https://static-public-media.higgsfield.ai/ai-reels-presets/46fdeacb-0213-4ed6-93e7-4538ecb59b52.png",
+        "role": "character_image"
+      }
+    ],
+    "output_url": "https://static-public-media.higgsfield.ai/ai-reels-presets/0ce2baf9-cf52-465c-bb74-44a00749774b.mp4",
+    "source_url": "https://higgsfield.ai/shorts-studio",
+    "likes": 100755,
+    "views": 942439,
+    "metric_scope": "reference_social_video",
+    "title_source": "original",
+    "reference_source_url": "https://www.instagram.com/reel/DaRbVb9tCGo/",
+    "detail_api_url": "https://fnf-api-gw.higgsfield.ai/fnf-cms-api/ai-reels-presets/outfit-second-thoughts",
+    "script": "So I have a problem. I'm never happy with what I wear. Um, no, hear me out. Every time I put an outfit together, it doesn't matter how long I stand at that mirror. I always think I could have styled this better. The colors are off, the shoes look weird.\n\nI should have picked a different bag. I could have layered it differently. Like there's always something more I could have done. So then I post it anyway and I'm kind of like, eh, whatever. I feel okay about it and then two months go by and I look back and I go, so that was like the coolest outfit ever.\n\nI wore that."
+  },
+  "folder": "C:\\Users\\张锦鹏\\Desktop\\AI视频平台爬虫结果汇总\\higgs爬虫结果\\Outfit Second Thoughts",
+  "downloads": [
+    {
+      "file": "C:\\Users\\张锦鹏\\Desktop\\AI视频平台爬虫结果汇总\\higgs爬虫结果\\Outfit Second Thoughts\\Input reference\\01_reference_video.mp4",
+      "url": "https://static-public-media.higgsfield.ai/ai-reels-presets/ff66441b-c75f-4993-8903-a8a19724891b.mp4",
+      "bytes": 9821958,
+      "sha256": "2393fff85fbfe62bed5e38d69fb5100c9f43941359dabf22fc19e40c97065c89",
+      "kind": "video"
+    },
+    {
+      "file": "C:\\Users\\张锦鹏\\Desktop\\AI视频平台爬虫结果汇总\\higgs爬虫结果\\Outfit Second Thoughts\\Input reference\\02_character_image.png",
+      "url": "https://static-public-media.higgsfield.ai/ai-reels-presets/46fdeacb-0213-4ed6-93e7-4538ecb59b52.png",
+      "bytes": 6360830,
+      "sha256": "4556dce97449ab4d8490e19c45a87d855d5ea16be450d043a67eea3725f25b49",
+      "kind": "image"
+    },
+    {
+      "file": "C:\\Users\\张锦鹏\\Desktop\\AI视频平台爬虫结果汇总\\higgs爬虫结果\\Outfit Second Thoughts\\生成视频成品.mp4",
+      "url": "https://static-public-media.higgsfield.ai/ai-reels-presets/0ce2baf9-cf52-465c-bb74-44a00749774b.mp4",
+      "bytes": 27225505,
+      "sha256": "2f9d41fa57b31e2192df8a0a63b0f6fab8509c7eb83d96e5fb54d909764e47b1",
+      "kind": "video"
+    }
+  ]
+}

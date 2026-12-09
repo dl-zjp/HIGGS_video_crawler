@@ -1,0 +1,58 @@
+{
+  "record": {
+    "id": "4202353a-b01a-42bb-85c2-8e4635da1890",
+    "publication_id": "c5cf0e53-7b2b-48f9-bd0d-2b459e6a5ca9",
+    "title": "MAISON BRUNE Leather Tote Unboxing",
+    "title_source": "generated_description_from_prompt",
+    "kind": "video",
+    "prompt": "HOOK (0–2 sec) POV handheld shot, slightly shaky. A bright red shopping bag with gold text \"MAISON BRUNÉ\" gets tossed onto a white unmade bed from above — lands with a satisfying thud, tissue paper rustling. Natural bedroom lighting, warm tones. Authentic, raw, no tripod.\nJUMP CUT 1 (2–4 sec) Close-up hands grabbing the red bag handles, pulling it closer. Camera slightly out of focus then snaps sharp. Nail polish, casual outfit visible at edges. Breathing audible.\nJUMP CUT 2 (4–7 sec) Hands pull out the pink dustbag — \"MAISON BRUNÉ PARIS\" printed in rose. Fabric sliding sound. Slow squeeze of the dustbag, then quick reveal yank.\nJUMP CUT 3 (7–12 sec) Tan pebbled leather tote bag drops onto the bed in full frame. Gold chain strap clinks and settles. Camera circles product quickly — chaotic but intentional. Natural window light catches the gold hardware.\nJUMP CUT 4 (12–18 sec) Extreme close-up: fingers running across the grainy leather texture. Gold lobster clasp swings. Chain strap draped over hand — slow pan up arm.\nOUTRO (18–22 sec) Bag held up toward camera with both hands — full reveal. Slight smile reflected in mirror behind. Red shopping bag and pink dustbag visible on bed in background.",
+    "prompt_source": "params.prompt",
+    "enhanced_prompt": "@Image1 is the product reference. ANGLE LOCK: the tote bag and its branded packaging appear ONLY from the exact front-facing orientation visible in @Image1 (no rotation/tilt that reveals unseen sides); the camera may move, but the items stay facing the same way. @Image2 is the person/creator reference. Style & Mood: authentic UGC iPhone POV handheld in a real bedroom, warm natural window light, slightly imperfect framing, quick jump cuts, subtle micro-shake, cozy warm tones, no cinematic lighting. Narrative Summary: A handheld POV bed-drop reveal of a MAISON BRUNÉ tote—shopping bag to dustbag to full leather close-up and final hold-up. Dynamic Description: Shot 1 (0–2s): POV handheld above a white unmade bed as the bright red MAISON BRUNÉ shopping bag (@Image1) drops onto the bed with a soft thud; tissue paper rustles naturally. Shot 2 (2–4s): Jump cut to close-up—hands with neat nail polish grab the red handles and tug the bag closer; the phone camera briefly hunts focus, then snaps sharp on the gold logo. Shot 3 (4–7s): Jump cut—without showing any extra objects, the pink MAISON BRUNÉ PARIS dustbag (@Image1) is pulled up and out in one smooth motion; fabric slides and crinkles as the dustbag fills the frame, still kept front-facing. Shot 4 (7–12s): Jump cut—the tan pebbled leather tote (@Image1) is now on the bed front-facing; the gold chain softly clinks as it settles. The camera does a quick chaotic push-in and side-to-side sway (no circling around the bag), then moves into an extreme close-up as fingers slowly glide across the pebbled leather grain on the same front panel; the chain drapes over the wrist and glints in the window light. Final moment: the creator lifts the tote toward the camera with both hands for a clean full reveal, keeping the same front-facing orientation. Static Description: Real bedroom with white unmade bedding, neutral walls, soft daylight from a nearby window; minimal background, no mirror shots, no extra people, no clutter. Audio: A warm, natural female voice narrates casually over the footage: \"Just got my Maison Bruné tote—pebbled leather feels luxe, and the chain is so pretty.\" + natural sounds: soft thud on bed, tissue rustle, fabric slide, light chain clink, close breathing. Facial features clear and undistorted, consistent clothing throughout. Shot on iPhone, natural lighting, social media aesthetic, slight natural handheld micro-shake. No on-screen text, no subtitles, no captions, no watermarks.",
+    "input_references": [
+      {
+        "url": "https://cdn.higgsfield.ai/marketing_studio_avatar/0e9c8724-bf7c-4fc4-addf-2d48df338556.webp",
+        "role": "avatar:225a45f8-4d68-4ce4-b00b-0b55490898b8",
+        "evidence_field": "params.avatars[0].url"
+      },
+      {
+        "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_34hPp7fXOu4gkTrKKk2ESqFSfG1/a47e7504-df2c-4101-9ccc-b2b73d7791b4.png",
+        "role": "product:880b02bd-4b2b-48f0-9de5-6b4446953606",
+        "evidence_field": "params.products[0].images[0]"
+      }
+    ],
+    "input_reference_status": "public_input_assets_downloaded",
+    "output_url": "https://d8j0ntlcm91z4.cloudfront.net/user_34hPp7fXOu4gkTrKKk2ESqFSfG1/hf_20260410_231619_0c2814a2-9a87-48f8-a18f-811265d90dca.mp4",
+    "source_url": "https://higgsfield.ai/publications/c5cf0e53-7b2b-48f9-bd0d-2b459e6a5ca9",
+    "source_api": "https://fnf-api-gw.higgsfield.ai/fnf/publications/community/approved",
+    "job_set_type": "marketing_studio_video",
+    "likes": 178,
+    "views": 17019,
+    "metric_scope": "Higgsfield generated video publication",
+    "popularity_rank_in_video_pool": 90,
+    "original_prompt_excerpt": "HOOK (0–2 sec) POV handheld shot, slightly shaky."
+  },
+  "folder": "C:\\Users\\张锦鹏\\Desktop\\AI视频平台爬虫结果汇总\\higgs爬虫结果\\MAISON BRUNE Leather Tote Unboxing",
+  "downloads": [
+    {
+      "file": "C:\\Users\\张锦鹏\\Desktop\\AI视频平台爬虫结果汇总\\higgs爬虫结果\\MAISON BRUNE Leather Tote Unboxing\\生成视频成品.mp4",
+      "url": "https://d8j0ntlcm91z4.cloudfront.net/user_34hPp7fXOu4gkTrKKk2ESqFSfG1/hf_20260410_231619_0c2814a2-9a87-48f8-a18f-811265d90dca.mp4",
+      "bytes": 6703942,
+      "sha256": "de0884ce8064b459f04303006f8063b603ac6e571d967bad32cdbe3a11177b2f",
+      "kind": "video"
+    },
+    {
+      "file": "C:\\Users\\张锦鹏\\Desktop\\AI视频平台爬虫结果汇总\\higgs爬虫结果\\MAISON BRUNE Leather Tote Unboxing\\Input reference\\01_avatar.webp",
+      "url": "https://cdn.higgsfield.ai/marketing_studio_avatar/0e9c8724-bf7c-4fc4-addf-2d48df338556.webp",
+      "bytes": 497312,
+      "sha256": "9fdc25767785f6a90617c7d30bfe6b988244405584e5cc98b622782a97c4a032",
+      "kind": "image"
+    },
+    {
+      "file": "C:\\Users\\张锦鹏\\Desktop\\AI视频平台爬虫结果汇总\\higgs爬虫结果\\MAISON BRUNE Leather Tote Unboxing\\Input reference\\02_product.png",
+      "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_34hPp7fXOu4gkTrKKk2ESqFSfG1/a47e7504-df2c-4101-9ccc-b2b73d7791b4.png",
+      "bytes": 6254609,
+      "sha256": "7955bbd8b5819203908cc5eccf1eac790d8fb52f3beb469484b3ccf2159edd80",
+      "kind": "image"
+    }
+  ]
+}

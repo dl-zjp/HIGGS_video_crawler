@@ -1,0 +1,51 @@
+{
+  "record": {
+    "id": "5aaccbac-e67b-4eae-97f0-0dd5544c9fb9",
+    "title": "Better Snack Combos",
+    "kind": "video",
+    "prompt": "Upgrade strawberries and dark chocolate with sea salt, watermelon and feta with mint, and mango and coconut with lime.",
+    "input_references": [
+      {
+        "url": "https://static-public-media.higgsfield.ai/ai-reels-presets/333fd3b2-7070-47ae-a9e2-145f47d518e4.mp4",
+        "role": "reference_video"
+      },
+      {
+        "url": "https://static-public-media.higgsfield.ai/ai-reels-presets/6f52556f-fe66-44ac-b382-c91a1d6b1417.png",
+        "role": "character_image"
+      }
+    ],
+    "output_url": "https://static-public-media.higgsfield.ai/ai-reels-presets/36489cf3-b1a1-441d-897b-df891937e9ad.mp4",
+    "source_url": "https://higgsfield.ai/shorts-studio",
+    "likes": 40876,
+    "views": 854159,
+    "metric_scope": "reference_social_video",
+    "title_source": "original",
+    "reference_source_url": "https://www.instagram.com/reel/DeXiptCg5xN/",
+    "detail_api_url": "https://fnf-api-gw.higgsfield.ai/fnf-cms-api/ai-reels-presets/better-snack-combos",
+    "script": "Strawberries and dark chocolate. Already good, right? Add sea salt and it suddenly tastes expensive. Watermelon and feta. Honestly, cute as it is. Add fresh mint and it turns into summer on a plate. Mango and coconut. Already a classic. One squeeze of lime and it tastes like a vacation.\n\nEven better. Don't forget to follow for more snack combos."
+  },
+  "folder": "C:\\Users\\张锦鹏\\Desktop\\AI视频平台爬虫结果汇总\\higgs爬虫结果\\Better Snack Combos",
+  "downloads": [
+    {
+      "file": "C:\\Users\\张锦鹏\\Desktop\\AI视频平台爬虫结果汇总\\higgs爬虫结果\\Better Snack Combos\\Input reference\\01_reference_video.mp4",
+      "url": "https://static-public-media.higgsfield.ai/ai-reels-presets/333fd3b2-7070-47ae-a9e2-145f47d518e4.mp4",
+      "bytes": 2571931,
+      "sha256": "1063e5f969d549070980c514f188a7b104bd597b9946e0e58e7392f58243726f",
+      "kind": "video"
+    },
+    {
+      "file": "C:\\Users\\张锦鹏\\Desktop\\AI视频平台爬虫结果汇总\\higgs爬虫结果\\Better Snack Combos\\Input reference\\02_character_image.png",
+      "url": "https://static-public-media.higgsfield.ai/ai-reels-presets/6f52556f-fe66-44ac-b382-c91a1d6b1417.png",
+      "bytes": 2034631,
+      "sha256": "1df458f9d18475accedb5151889048e4d8ca9f776c9a3100fb60e64258072555",
+      "kind": "image"
+    },
+    {
+      "file": "C:\\Users\\张锦鹏\\Desktop\\AI视频平台爬虫结果汇总\\higgs爬虫结果\\Better Snack Combos\\生成视频成品.mp4",
+      "url": "https://static-public-media.higgsfield.ai/ai-reels-presets/36489cf3-b1a1-441d-897b-df891937e9ad.mp4",
+      "bytes": 18788858,
+      "sha256": "3c90aef5e342f7322586eec79e270eac4daefae800bd83b45f2d10987a9bf416",
+      "kind": "video"
+    }
+  ]
+}

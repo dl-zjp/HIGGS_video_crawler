@@ -1,0 +1,58 @@
+{
+  "record": {
+    "id": "5cf68d17-44dc-459c-936e-7834cf79984f",
+    "publication_id": "d200b545-f2d7-4bda-8865-f76321c95301",
+    "title": "Plant Care App Saves Monstera Marge",
+    "title_source": "generated_description_from_prompt",
+    "kind": "video",
+    "prompt": "<<<web_product:b39488bc-6b9f-40e6-a20f-e9a431768cda>>> <<<avatar:daf4bf2e-c19e-4879-805b-bcfa6eda61f2>>> 11-sec TikTok UGC, 9:16, iPhone\n0:00–0:03 | Selfie close-up, front camera, young woman mid-twenties named Clara with dirty-blonde hair pulled back loosely, a few strands falling around her face, natural bare skin with light freckles, no makeup, wearing a black short-sleeve blouse with white polka dots and a crisp white peter-pan collar, standing in a softly lit bedroom corner. Behind her out of focus: two small wooden-framed colorful art prints on a cream wall, a sliver of white window frame catching afternoon light. She tilts her head slightly, gives a warm sheepish smile into the lens, brushing a strand of hair behind her ear. Gentle \"okay hear me out\" energy.\n0:03–0:08 | Camera flips to iPhone screen showing <<<image_1>>>, static, no scrolling. Her finger with short unpainted nails taps the \"Condition\" card showing Moisture 68%, Light 45%, Temp 22°C, then gently taps the orange water droplet button. \"Okay so — I am the worst plant mom on earth, I kill everything. But this app literally tells me when to water, how much light she needs, everything. Meet Monstera Marge — she's at 92% healthy and I have never been so proud.\"\n0:08–0:11 | Camera flips back to face, now crouched next to a large Monstera deliciosa in a terracotta pot sitting on a small white wooden stool in the corner of her bedroom — the plant's big split leaves spilling out to both sides, rich soil visible, two small framed colorful art prints on the wall above, edge of a white bed visible in the foreground. Clara cups one of the large glossy leaves in her palm, cheek close to the plant, looking into the camera with a giddy proud grin. A small silver watering can rests on the stool beside the pot. \"Go download Sprout. Marge says thank you.\" She gives the leaf a tiny kiss. End.\nOne take, cozy golden-hour bedroom setup — warm natural sunlight filtering through a sheer curtain, soft shadows on the cream wall, lived-in and intimate. No text overlays, no TikTok UI, raw footage. Soft affectionate plant-mom tone that builds into genuine pride and excitement.",
+    "prompt_source": "params.prompt",
+    "enhanced_prompt": "Use Image 1 as the visual anchor and shot sequence reference. Shot vertically, handheld, as if filmed on an iPhone held in portrait. Raw TikTok-style UGC footage: no text overlays, no TikTok UI, no studio lighting, no cinematic grade.\n\nCast: Clara (mid‑twenties woman; dirty‑blonde hair loosely pulled back with a few face-framing strands; natural bare skin with light freckles; no makeup; wearing a black short-sleeve blouse with white polka dots and a crisp white peter-pan collar). Warm, slightly sheepish “I’m confessing something” vibe that ramps into proud excitement.\n\nThe character performs as a confident advocate for the Sprout app (already uses it and recommends it). No first-time-discovery reactions, no confusion or skepticism aimed at the app.\n\nThe video opens on an unexpected hook in the very first moment — Clara abruptly shoves a slightly sad-looking leaf (or a crispy brown leaf tip) close to the lens with a guilty smirk and raised eyebrows, like “don’t judge me.” No slow intro, no calm establishing shot, no fade-in.\n\nOne continuous, cozy golden-hour bedroom take with quick in-camera flips/reframes (no fades). Warm sunlight through a sheer curtain, soft shadows on a cream wall; two small wooden-framed colorful art prints behind her.\n\nUI surface: The service’s UI is shown on a smartphone held in Clara’s hand (a second phone used as the “screen phone”).\n\nSelfie framing rule: When filming Clara selfie-style, the filming phone and the arm holding it are not visible inside the frame; only Clara’s face/body and free hand are on camera.\n\nShot flow (snappy reframes, no repeated angles/gestures):\n1) Selfie close-up in the bedroom corner: Clara is already mid-motion, eyes wide and playful. She brushes a strand of hair behind her ear, then points at herself with an “I’m guilty” face. She starts speaking with animated mouth/eyebrows, a tiny laugh in her breath, and keeps moving (head tilt, quick shoulder shrug).\n2) Quick flip to show the Sprout app on the screen phone, matching the UI in Image 1: Clara holds the screen phone up close so the app is legible; her finger with short unpainted nails hovers and points emphatically at the “Condition” area (no tapping/scrolling). Keep her face partially in frame behind the phone like a casual demo, with lively nods and a proud grin.\n3) Instant hard cut away from the UI to Clara crouched beside a large Monstera deliciosa in a terracotta pot on a small white wooden stool in the bedroom corner (edge of a white bed in foreground, same framed prints above). A small silver watering can rests on the stool beside the pot. Clara cups one big glossy split leaf in her palm, cheek close to it, beaming.\n\nSpoken lines must be delivered verbatim, word-for-word, exactly as written below in double quotes (no paraphrasing, no rewording, no shortening, no adding words inside the quotes):\n- Clara (starting in the selfie close-up and continuing over the UI shot), says: \"Okay so — I am the worst plant mom on earth, I kill everything. But this app literally tells me when to water, how much light she needs, everything. Meet Monstera Marge — she's at 92% healthy and I have never been so proud.\"\n- Clara (next to the real Monstera), says: \"Go download Sprout. Marge says thank you.\" Then she gives the leaf a tiny kiss and flashes a giddy proud grin.\n\nPacing/energy: Visually fast-paced and continuously active with expressive gestures and animated facial shifts, but spoken at a natural, unhurried conversational pace (not rushed). No slow motion, no fades, no dramatic pauses, no dead air, no lingering frames. No blank stares or stiff presenting. No repeated actions/gestures/angles/lines.\n\nUI rules: The UI on the smartphone screen stays completely static throughout — no scrolling, no loading, no screen transitions, no changing text. No interaction except a single tap as follows: at the very end of the UI shot, Clara taps the large orange water droplet button once; the button shows a quick press animation (subtle scale/glow), nothing else on the screen changes, then an instant hard cut to the final no-UI shot beside the real Monstera. The UI does not appear again.\n\nDevice physicality: The screen phone is held naturally as a real physical object with correct proportions and perspective (no floating/warping/melting; screen stays flat and rectangular). At least once during the UI shot, a subtle realistic light reflection drifts across the phone’s glass screen without obscuring legibility (clearly a surface glare, not a UI animation). Ambient room tone under dialogue; no added music required.",
+    "input_references": [
+      {
+        "url": "https://cdn.higgsfield.ai/marketing_studio_avatar/657f6c77-f196-456e-8d38-c822faafe993.webp",
+        "role": "avatar:daf4bf2e-c19e-4879-805b-bcfa6eda61f2",
+        "evidence_field": "params.avatars[0].url"
+      },
+      {
+        "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3Cfdr00kbZ1hJCLpPQkaicInqxv/3d7e122a-3ece-4b96-9c56-f231f97d80a5.png",
+        "role": "product:b39488bc-6b9f-40e6-a20f-e9a431768cda",
+        "evidence_field": "params.products[0].images[0]"
+      }
+    ],
+    "input_reference_status": "public_input_assets_downloaded",
+    "output_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3Cfdr00kbZ1hJCLpPQkaicInqxv/hf_20260421_235853_5cf68d17-44dc-459c-936e-7834cf79984f.mp4",
+    "source_url": "https://higgsfield.ai/publications/d200b545-f2d7-4bda-8865-f76321c95301",
+    "source_api": "https://fnf-api-gw.higgsfield.ai/fnf/publications/community/approved",
+    "job_set_type": "marketing_studio_video",
+    "likes": 195,
+    "views": 26051,
+    "metric_scope": "Higgsfield generated video publication",
+    "popularity_rank_in_video_pool": 73,
+    "original_prompt_excerpt": "<<<web_product:b39488bc-6b9f-40e6-a20f-e9a431768cda>>> <<<avatar:daf4bf2e-c19e-4879-805b-bcfa6eda61f"
+  },
+  "folder": "C:\\Users\\张锦鹏\\Desktop\\AI视频平台爬虫结果汇总\\higgs爬虫结果\\Plant Care App Saves Monstera Marge",
+  "downloads": [
+    {
+      "file": "C:\\Users\\张锦鹏\\Desktop\\AI视频平台爬虫结果汇总\\higgs爬虫结果\\Plant Care App Saves Monstera Marge\\生成视频成品.mp4",
+      "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3Cfdr00kbZ1hJCLpPQkaicInqxv/hf_20260421_235853_5cf68d17-44dc-459c-936e-7834cf79984f.mp4",
+      "bytes": 9026483,
+      "sha256": "e02480a7ca9d4e81e15f13293da1a1cf69fe35040f46a5a2d33e098f5bd70416",
+      "kind": "video"
+    },
+    {
+      "file": "C:\\Users\\张锦鹏\\Desktop\\AI视频平台爬虫结果汇总\\higgs爬虫结果\\Plant Care App Saves Monstera Marge\\Input reference\\01_avatar.webp",
+      "url": "https://cdn.higgsfield.ai/marketing_studio_avatar/657f6c77-f196-456e-8d38-c822faafe993.webp",
+      "bytes": 373930,
+      "sha256": "71e8642a87207ae3f33cea2707d3faa581eaed4c1ab2398fc693a3a856e50089",
+      "kind": "image"
+    },
+    {
+      "file": "C:\\Users\\张锦鹏\\Desktop\\AI视频平台爬虫结果汇总\\higgs爬虫结果\\Plant Care App Saves Monstera Marge\\Input reference\\02_product.png",
+      "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3Cfdr00kbZ1hJCLpPQkaicInqxv/3d7e122a-3ece-4b96-9c56-f231f97d80a5.png",
+      "bytes": 3262108,
+      "sha256": "420d08ffc77b6c84716cd3fca20d43f379d20bea84383687f2ac1bc905cc47a0",
+      "kind": "image"
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "record": {
+    "id": "eb7d386e-25ca-46af-96b6-3b9dbe38027a",
+    "title": "Punk Silkscreen Exhibition Poster",
+    "title_source": "generated_description_from_prompt",
+    "kind": "image",
+    "prompt": "A vertical exhibition invitation poster in the aesthetic of 1970s–80s punk silkscreen print design. Gritty, graphic, high-contrast, DIY zine energy with halftone grain and limited screen-printed color palette.\nCanvas: Vertical 2:3 portrait poster. The entire composition sits inside a rough hand-drawn black frame border with scratchy, uneven edges — like an imperfect screen-print registration.\nBackground (split into two asymmetric zones):\n\nUpper-right quadrant: Solid saturated vermilion-red color block with heavy halftone grain and small printing imperfections. A large stylized yellow circular graphic element floats in this zone — resembling an abstract sun or a spinning vinyl record, with two smaller circles inside suggesting eyes or planetary orbits. Thin yellow dashed divider lines run horizontally along the bottom edge of this block.\nLower-left / left side: Deep charcoal-black zone with a large portrait silhouette (described below). A small cream-white rectangular frame in the upper-left corner contains a stylized letter \"F\" or abstract geometric mark in a vermilion-red, suggesting a catalog page reference.\nLower-right quadrant: Cream off-white zone with another portrait silhouette.\n\nCentral subjects (two stylized portraits, high-contrast silkscreen treatment):\n\nLeft portrait (dominant, upper-left): A bold graphic silhouette of a person with a spiky mohawk hairstyle rendered as sharp jagged triangular spikes rising from the head. Wearing oversized square-framed sunglasses with vivid yellow lenses, a single dangling hoop earring. Skin rendered in grainy halftone dots of cool grey-blue over cream, face expression confident and defiant. Shoulders wrapped in a bright yellow garment, partially visible at the bottom. Classic punk / new-wave energy.\nRight portrait (lower-right, partially behind the first figure): A second figure, shaved head / bald, shown in three-quarter profile, also rendered in halftone dots of cool grey-blue over cream. Wearing a single large yellow teardrop-shaped earring. Eyes are dark voids, lips pressed in a neutral serious expression. More meditative, balancing the aggressive energy of the left figure.\n\nBoth portraits have the distinctive silkscreen halftone dot pattern with slightly offset color registration, giving them that authentic 1970s concert-poster grain. Slight ink bleed and imperfect edges add to the DIY feel.\nTypography overlay (arranged around the portraits):\n\nTop-left banner (condensed bold sans-serif, cream white on black): Diagonal tag reading \"VOL. 07 — / NEW WORK / 2026\" in condensed uppercase.\nMassive artist name (center-bottom, spanning wide, bold chunky condensed sans-serif, deep black on cream/yellow zone): Split onto two lines, the name reads:\n\"MARCO / VALDEZ\" (invented artist name)\nThe typography is rough, slightly misaligned, with visible ink-imperfections at the edges — like a letterpress print. One letter tilted slightly.\nBelow the name (smaller italic serif, black on cream): \"a solo exhibition of / paintings, prints, and noise\"\nRight side, vertical text (small condensed uppercase sans-serif, cream on red): Running vertically bottom-to-top: \"OPENING NIGHT · FRIDAY 14 MARCH · 7PM TILL LATE\".\nBottom strip (thin horizontal band across very bottom, cream white background, black text): Small uppercase sans-serif info bar:\n\"HALL 4 GALLERY · WAREHOUSE DISTRICT · 24 BERGMANNSTRASSE · BERLIN / ADMISSION FREE · DRINKS PROVIDED · RSVP @HALLFOURGALLERY\"\nSticker-badge (small, in the upper-right vermilion zone): A small circular stamp-like graphic with rough edges, inside it tiny black text: \"LIMITED / RUN / 200 / POSTERS\" arranged in a tight circle.\n\nPalette: strictly limited silkscreen palette — vermilion-red (#E4401C), saturated yellow (#FFD500), deep charcoal-black (#141414), cream off-white (#F4EDD8). No gradients, no shadows beyond the halftone dots, everything flat with printed texture. Typography: heavy condensed bold sans-serif for titles (like Druk Wide Bold, Knockout Heavyweight, or Tungsten), condensed uppercase sans for meta info, italic serif for subtitle. Mood: punk-rock, rebellious, intellectual, underground-gallery energy, 1977 London meets 1984 New York no-wave scene. Finish: heavy halftone grain, screen-print texture, slight ink misregistration, rough edges, scratchy hand-drawn borders. Behance / design-archive quality exhibition poster, 4k vertical.",
+    "prompt_source": "params.prompt",
+    "input_references": [],
+    "input_note": "原始生成参数未列出参考图（文生图）；没有使用封面或成品代替 Input reference。",
+    "output_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3CgVhvaX3mV5mOxcjBTK96F6n03/hf_20260422_201904_0d9cf28b-bbb3-452f-9ef9-6caf994c02f7.png",
+    "source_url": "https://higgsfield.ai/publications/eb7d386e-25ca-46af-96b6-3b9dbe38027a",
+    "likes": 828,
+    "views": 76757,
+    "metric_scope": "Higgsfield publication",
+    "model": "imagegen_2_0",
+    "collected_at": "2026-11-22T09:34:03.219Z",
+    "original_prompt_excerpt": "A vertical exhibition invitation poster in the aesthetic of 1970s–80s punk silkscreen"
+  },
+  "folder": "C:\\Users\\张锦鹏\\Desktop\\AI视频平台爬虫结果汇总\\higgs爬虫结果\\Punk Silkscreen Exhibition Poster",
+  "downloads": [
+    {
+      "file": "C:\\Users\\张锦鹏\\Desktop\\AI视频平台爬虫结果汇总\\higgs爬虫结果\\Punk Silkscreen Exhibition Poster\\生成图片成品.png",
+      "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3CgVhvaX3mV5mOxcjBTK96F6n03/hf_20260422_201904_0d9cf28b-bbb3-452f-9ef9-6caf994c02f7.png",
+      "bytes": 9818240,
+      "sha256": "1ea5bd2f99af0df3c0c460f80b0eb9557b1585dd4d5e81e9ca86a636b642a3f2",
+      "kind": "image"
+    }
+  ]
+}

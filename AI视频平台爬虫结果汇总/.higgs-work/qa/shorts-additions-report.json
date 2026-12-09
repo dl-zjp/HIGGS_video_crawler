@@ -1,0 +1,214 @@
+{
+  "audited_count": 3,
+  "results": [
+    {
+      "receipt": "C:\\Users\\张锦鹏\\Desktop\\AI视频平台爬虫结果汇总\\.higgs-work\\receipts\\81a377f1-3986-4524-ba72-38f555cffb9b.json",
+      "issues": [],
+      "media": [
+        {
+          "file": "C:\\Users\\张锦鹏\\Desktop\\AI视频平台爬虫结果汇总\\higgs爬虫结果\\Garden Storytime\\Input reference\\01_reference_video.mp4",
+          "kind": "video",
+          "url": "https://static-public-media.higgsfield.ai/ai-reels-presets/ba66ec4c-969a-4583-9348-2beb76269bd2.mp4",
+          "is_output": false,
+          "issues": [],
+          "bytes": 10881036,
+          "sha256": "6d4536ad8fb11c9316b75ffbfd938fef6c81ee8b7614fc2d33fa049c70666b9a"
+        },
+        {
+          "file": "C:\\Users\\张锦鹏\\Desktop\\AI视频平台爬虫结果汇总\\higgs爬虫结果\\Garden Storytime\\Input reference\\02_character_image.png",
+          "kind": "image",
+          "url": "https://static-public-media.higgsfield.ai/ai-reels-presets/0b51f343-21bb-417e-ae1a-d918c4c0e3d0.png",
+          "is_output": false,
+          "issues": [],
+          "bytes": 2875436,
+          "sha256": "2136eeb05e27001e029328a1b2b2a14e3702da46773c54d18470f7442a1a9bcd",
+          "image_validation": {
+            "format": "PNG",
+            "width": 2048,
+            "height": 1152,
+            "mode": "RGB"
+          }
+        },
+        {
+          "file": "C:\\Users\\张锦鹏\\Desktop\\AI视频平台爬虫结果汇总\\higgs爬虫结果\\Garden Storytime\\生成视频成品.mp4",
+          "kind": "video",
+          "url": "https://static-public-media.higgsfield.ai/ai-reels-presets/3e502c1c-fe17-4d94-b0e1-10cd79709794.mp4",
+          "is_output": true,
+          "issues": [],
+          "bytes": 14441959,
+          "sha256": "b63dff66c8ee1928f9798ea694a3ff191884e2e344feddd579fcb11e04fa18d2",
+          "full_decode": {
+            "returncode": 0,
+            "frames": 1503,
+            "decoded_time": "00:00:50.100000",
+            "progress": "end",
+            "stderr": ""
+          },
+          "first_frame": {
+            "file": "C:\\Users\\张锦鹏\\Desktop\\AI视频平台爬虫结果汇总\\.higgs-work\\qa\\frames\\81a377f1-3986-4524-ba72-38f555cffb9b.png",
+            "width": 270,
+            "height": 480,
+            "grayscale_stddev": 53.15729802027928,
+            "grayscale_extrema": [
+              4,
+              255
+            ]
+          },
+          "preview_file": "C:\\Users\\张锦鹏\\Desktop\\AI视频平台爬虫结果汇总\\.higgs-work\\qa\\frames\\81a377f1-3986-4524-ba72-38f555cffb9b.png"
+        }
+      ],
+      "id": "81a377f1-3986-4524-ba72-38f555cffb9b",
+      "title": "Garden Storytime",
+      "kind": "video",
+      "folder": "C:\\Users\\张锦鹏\\Desktop\\AI视频平台爬虫结果汇总\\higgs爬虫结果\\Garden Storytime",
+      "manifest_found": true,
+      "top_level_items": [
+        "Input reference",
+        "Prompt.txt",
+        "标题.txt",
+        "生成视频成品.mp4"
+      ],
+      "ok": true
+    },
+    {
+      "receipt": "C:\\Users\\张锦鹏\\Desktop\\AI视频平台爬虫结果汇总\\.higgs-work\\receipts\\2f6a2299-6b02-4f9f-b56c-907554e1093e.json",
+      "issues": [],
+      "media": [
+        {
+          "file": "C:\\Users\\张锦鹏\\Desktop\\AI视频平台爬虫结果汇总\\higgs爬虫结果\\One Hour of Focus\\Input reference\\01_reference_video.mp4",
+          "kind": "video",
+          "url": "https://static-public-media.higgsfield.ai/ai-reels-presets/4b80e783-2567-4c08-93e4-e74bfd6748ed.mp4",
+          "is_output": false,
+          "issues": [],
+          "bytes": 10327767,
+          "sha256": "364fa4e8279084bd76338da042c1f4f5306cc5f78fa3e4ceeecb39c054bc2ace"
+        },
+        {
+          "file": "C:\\Users\\张锦鹏\\Desktop\\AI视频平台爬虫结果汇总\\higgs爬虫结果\\One Hour of Focus\\Input reference\\02_character_image.png",
+          "kind": "image",
+          "url": "https://static-public-media.higgsfield.ai/ai-reels-presets/4de066fc-2560-4bb2-b1af-3efc47988ab5.png",
+          "is_output": false,
+          "issues": [],
+          "bytes": 3145952,
+          "sha256": "96096324ee8ada45dc02a3ff6e24a0df505af3917110a1b5282efc6b015a441b",
+          "image_validation": {
+            "format": "PNG",
+            "width": 2048,
+            "height": 1152,
+            "mode": "RGB"
+          }
+        },
+        {
+          "file": "C:\\Users\\张锦鹏\\Desktop\\AI视频平台爬虫结果汇总\\higgs爬虫结果\\One Hour of Focus\\生成视频成品.mp4",
+          "kind": "video",
+          "url": "https://static-public-media.higgsfield.ai/ai-reels-presets/747273a8-42c8-4f09-8ead-a75d5974bfdf.mp4",
+          "is_output": true,
+          "issues": [],
+          "bytes": 15788405,
+          "sha256": "91b0802c2ab587608fe833b5f6ffd411b98d278982a732d0afcb54e5f5016654",
+          "full_decode": {
+            "returncode": 0,
+            "frames": 1108,
+            "decoded_time": "00:00:46.166667",
+            "progress": "end",
+            "stderr": ""
+          },
+          "first_frame": {
+            "file": "C:\\Users\\张锦鹏\\Desktop\\AI视频平台爬虫结果汇总\\.higgs-work\\qa\\frames\\2f6a2299-6b02-4f9f-b56c-907554e1093e.png",
+            "width": 480,
+            "height": 360,
+            "grayscale_stddev": 95.82836386040651,
+            "grayscale_extrema": [
+              0,
+              255
+            ]
+          },
+          "preview_file": "C:\\Users\\张锦鹏\\Desktop\\AI视频平台爬虫结果汇总\\.higgs-work\\qa\\frames\\2f6a2299-6b02-4f9f-b56c-907554e1093e.png"
+        }
+      ],
+      "id": "2f6a2299-6b02-4f9f-b56c-907554e1093e",
+      "title": "One Hour of Focus",
+      "kind": "video",
+      "folder": "C:\\Users\\张锦鹏\\Desktop\\AI视频平台爬虫结果汇总\\higgs爬虫结果\\One Hour of Focus",
+      "manifest_found": true,
+      "top_level_items": [
+        "Input reference",
+        "Prompt.txt",
+        "标题.txt",
+        "生成视频成品.mp4"
+      ],
+      "ok": true
+    },
+    {
+      "receipt": "C:\\Users\\张锦鹏\\Desktop\\AI视频平台爬虫结果汇总\\.higgs-work\\receipts\\cd41c39a-7193-47a2-bf89-4d523c4b0d91.json",
+      "issues": [],
+      "media": [
+        {
+          "file": "C:\\Users\\张锦鹏\\Desktop\\AI视频平台爬虫结果汇总\\higgs爬虫结果\\Faceless Content Page\\Input reference\\01_reference_video.mp4",
+          "kind": "video",
+          "url": "https://static-public-media.higgsfield.ai/ai-reels-presets/4c7c2fc3-748e-4f68-95c1-ddc91e418783.mp4",
+          "is_output": false,
+          "issues": [],
+          "bytes": 9741251,
+          "sha256": "8b3e35fc9078919d360933f28b94054592ca83882de7c5e698d38ec29f3d3a80"
+        },
+        {
+          "file": "C:\\Users\\张锦鹏\\Desktop\\AI视频平台爬虫结果汇总\\higgs爬虫结果\\Faceless Content Page\\Input reference\\02_character_image.png",
+          "kind": "image",
+          "url": "https://static-public-media.higgsfield.ai/ai-reels-presets/3ceb6ff8-2076-41ff-a76a-025c29f31114.png",
+          "is_output": false,
+          "issues": [],
+          "bytes": 1780103,
+          "sha256": "1e2e340d93e75b7691d45b01525dd2e1590431840f3a592370ac4391e638562a",
+          "image_validation": {
+            "format": "PNG",
+            "width": 2048,
+            "height": 1152,
+            "mode": "RGB"
+          }
+        },
+        {
+          "file": "C:\\Users\\张锦鹏\\Desktop\\AI视频平台爬虫结果汇总\\higgs爬虫结果\\Faceless Content Page\\生成视频成品.mp4",
+          "kind": "video",
+          "url": "https://static-public-media.higgsfield.ai/ai-reels-presets/35551a5a-bfa3-46b2-9b67-5824158497ff.mp4",
+          "is_output": true,
+          "issues": [],
+          "bytes": 11385466,
+          "sha256": "8256153cd9e9b50c6aeebf33ee18456a852e89edc70877cee8377239b902bcee",
+          "full_decode": {
+            "returncode": 0,
+            "frames": 666,
+            "decoded_time": "00:00:27.750000",
+            "progress": "end",
+            "stderr": ""
+          },
+          "first_frame": {
+            "file": "C:\\Users\\张锦鹏\\Desktop\\AI视频平台爬虫结果汇总\\.higgs-work\\qa\\frames\\cd41c39a-7193-47a2-bf89-4d523c4b0d91.png",
+            "width": 270,
+            "height": 480,
+            "grayscale_stddev": 77.97772645708865,
+            "grayscale_extrema": [
+              0,
+              255
+            ]
+          },
+          "preview_file": "C:\\Users\\张锦鹏\\Desktop\\AI视频平台爬虫结果汇总\\.higgs-work\\qa\\frames\\cd41c39a-7193-47a2-bf89-4d523c4b0d91.png"
+        }
+      ],
+      "id": "cd41c39a-7193-47a2-bf89-4d523c4b0d91",
+      "title": "Faceless Content Page",
+      "kind": "video",
+      "folder": "C:\\Users\\张锦鹏\\Desktop\\AI视频平台爬虫结果汇总\\higgs爬虫结果\\Faceless Content Page",
+      "manifest_found": true,
+      "top_level_items": [
+        "Input reference",
+        "Prompt.txt",
+        "标题.txt",
+        "生成视频成品.mp4"
+      ],
+      "ok": true
+    }
+  ],
+  "duplicate_outputs": [],
+  "ok": true
+}

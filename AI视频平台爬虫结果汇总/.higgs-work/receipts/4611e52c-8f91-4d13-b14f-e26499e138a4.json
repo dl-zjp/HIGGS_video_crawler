@@ -1,0 +1,53 @@
+{
+  "record": {
+    "id": "4611e52c-8f91-4d13-b14f-e26499e138a4",
+    "title": "Portrait Collage on Vintage CRT Televisions",
+    "title_source": "generated_description_from_prompt",
+    "kind": "image",
+    "prompt": "Stack several vintage CRT TVs in a dark room. Each screen shows a different cropped detail from the girl in the second photo: side profile, eyes, hair, outfit, pink shirt, jeans, black headband, and her squatting pose. Every TV displays a different angle, with slight analog distortion, scanlines, and soft CRT glow. Moody, dim lighting with the TVs as the main light source. Retro, cinematic, high-detail, analog texture.",
+    "prompt_source": "params.prompt",
+    "input_references": [
+      {
+        "url": "https://d2ol7oe51mr4n9.cloudfront.net/anon_user_id/3d87844a-be05-4005-b011-ff77e811b230.png",
+        "role": "image"
+      },
+      {
+        "url": "https://d2ol7oe51mr4n9.cloudfront.net/anon_user_id/bdec6c57-a824-4b7b-b32f-8d82b7a028ea.png",
+        "role": "image"
+      }
+    ],
+    "input_note": null,
+    "output_url": "https://d8j0ntlcm91z4.cloudfront.net/user_33s9PCtY6WxMu1EPsxpkUqQWiDB/156a0375-9c84-4002-9169-f9523a46b422.png",
+    "source_url": "https://higgsfield.ai/publications/4611e52c-8f91-4d13-b14f-e26499e138a4",
+    "likes": 618,
+    "views": 25402,
+    "metric_scope": "Higgsfield publication",
+    "model": "nano_banana_2",
+    "collected_at": "2026-11-22T09:34:03.219Z",
+    "original_prompt_excerpt": "Stack several vintage CRT TVs in a dark room."
+  },
+  "folder": "C:\\Users\\张锦鹏\\Desktop\\AI视频平台爬虫结果汇总\\higgs爬虫结果\\Portrait Collage on Vintage CRT Televisions",
+  "downloads": [
+    {
+      "file": "C:\\Users\\张锦鹏\\Desktop\\AI视频平台爬虫结果汇总\\higgs爬虫结果\\Portrait Collage on Vintage CRT Televisions\\Input reference\\01_image.png",
+      "url": "https://d2ol7oe51mr4n9.cloudfront.net/anon_user_id/3d87844a-be05-4005-b011-ff77e811b230.png",
+      "bytes": 437786,
+      "sha256": "bfa9e007489c6f778ab80095dd70ea6fafad22555585072202754473fdc72634",
+      "kind": "image"
+    },
+    {
+      "file": "C:\\Users\\张锦鹏\\Desktop\\AI视频平台爬虫结果汇总\\higgs爬虫结果\\Portrait Collage on Vintage CRT Televisions\\Input reference\\02_image.png",
+      "url": "https://d2ol7oe51mr4n9.cloudfront.net/anon_user_id/bdec6c57-a824-4b7b-b32f-8d82b7a028ea.png",
+      "bytes": 1500093,
+      "sha256": "1f118fcfdf53ca6b17496893a59a432bf9d86f9b9d36d2461dcb19de87c75b16",
+      "kind": "image"
+    },
+    {
+      "file": "C:\\Users\\张锦鹏\\Desktop\\AI视频平台爬虫结果汇总\\higgs爬虫结果\\Portrait Collage on Vintage CRT Televisions\\生成图片成品.png",
+      "url": "https://d8j0ntlcm91z4.cloudfront.net/user_33s9PCtY6WxMu1EPsxpkUqQWiDB/156a0375-9c84-4002-9169-f9523a46b422.png",
+      "bytes": 19075943,
+      "sha256": "47db1156653d0350d04b3e1fd535684dffab9b5cb8930cc052b8e8ef18527653",
+      "kind": "image"
+    }
+  ]
+}

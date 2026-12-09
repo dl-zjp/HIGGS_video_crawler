@@ -1,0 +1,42 @@
+{
+  "record": {
+    "id": "2bc2b463-372a-4e9d-af0c-b92cc3ea7a6c",
+    "title": "Outfit Sticker Collage Fashion Notebook",
+    "title_source": "generated_description_from_prompt",
+    "kind": "image",
+    "prompt": "Collect each clothing item worn by the girl in the first photo and place them on top of the same photo as flat, cut-out stickers. Keep every piece neatly outlined like a collage sticker. Next to each stickered clothing item, write its name in a soft pencil-style handwritten label, creating an aesthetic fashion-notebook look.",
+    "prompt_source": "params.prompt",
+    "input_references": [
+      {
+        "url": "https://d2ol7oe51mr4n9.cloudfront.net/anon_user_id/47cef1cc-5455-4a9c-8a7f-7e1ae906ca29.png",
+        "role": "image"
+      }
+    ],
+    "input_note": null,
+    "output_url": "https://d8j0ntlcm91z4.cloudfront.net/user_33s9PCtY6WxMu1EPsxpkUqQWiDB/483daefe-8c9d-44a2-a1a6-98e4b0b18e75.png",
+    "source_url": "https://higgsfield.ai/publications/2bc2b463-372a-4e9d-af0c-b92cc3ea7a6c",
+    "likes": 461,
+    "views": 14913,
+    "metric_scope": "Higgsfield publication",
+    "model": "nano_banana_2",
+    "collected_at": "2026-11-22T09:34:03.219Z",
+    "original_prompt_excerpt": "Collect each clothing item worn by the girl in the first photo and place them on top of"
+  },
+  "folder": "C:\\Users\\张锦鹏\\Desktop\\AI视频平台爬虫结果汇总\\higgs爬虫结果\\Outfit Sticker Collage Fashion Notebook",
+  "downloads": [
+    {
+      "file": "C:\\Users\\张锦鹏\\Desktop\\AI视频平台爬虫结果汇总\\higgs爬虫结果\\Outfit Sticker Collage Fashion Notebook\\Input reference\\01_image.png",
+      "url": "https://d2ol7oe51mr4n9.cloudfront.net/anon_user_id/47cef1cc-5455-4a9c-8a7f-7e1ae906ca29.png",
+      "bytes": 2793693,
+      "sha256": "d07220a908df4fa8f37c395ac1c04818ac6475464e82afb4cf5552a89580d4b6",
+      "kind": "image"
+    },
+    {
+      "file": "C:\\Users\\张锦鹏\\Desktop\\AI视频平台爬虫结果汇总\\higgs爬虫结果\\Outfit Sticker Collage Fashion Notebook\\生成图片成品.png",
+      "url": "https://d8j0ntlcm91z4.cloudfront.net/user_33s9PCtY6WxMu1EPsxpkUqQWiDB/483daefe-8c9d-44a2-a1a6-98e4b0b18e75.png",
+      "bytes": 20624736,
+      "sha256": "da47c77846ea4ae4db00504fea2eea0dff872913f4cd4caef918dd0568360aa4",
+      "kind": "image"
+    }
+  ]
+}

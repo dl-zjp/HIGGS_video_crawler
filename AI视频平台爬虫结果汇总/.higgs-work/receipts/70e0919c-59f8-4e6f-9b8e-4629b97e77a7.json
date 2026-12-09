@@ -1,0 +1,51 @@
+{
+  "record": {
+    "id": "70e0919c-59f8-4e6f-9b8e-4629b97e77a7",
+    "title": "Freelance Freedom",
+    "kind": "video",
+    "prompt": "A personal story about freelance overwork and setting boundaries to protect evenings and weekends.",
+    "input_references": [
+      {
+        "url": "https://static-public-media.higgsfield.ai/ai-reels-presets/27bffb04-2c1c-4a31-964a-04841764809b.mp4",
+        "role": "reference_video"
+      },
+      {
+        "url": "https://static-public-media.higgsfield.ai/ai-reels-presets/37da38c5-b325-4c39-b7e8-99617c39e3bb.png",
+        "role": "character_image"
+      }
+    ],
+    "output_url": "https://static-public-media.higgsfield.ai/ai-reels-presets/05a7f4bc-69e1-4552-b300-4b2f4847eace.mp4",
+    "source_url": "https://higgsfield.ai/shorts-studio",
+    "likes": 25104,
+    "views": 405830,
+    "metric_scope": "reference_social_video",
+    "title_source": "original",
+    "reference_source_url": "https://www.instagram.com/reels/DZt9IKWC36t/",
+    "detail_api_url": "https://fnf-api-gw.higgsfield.ai/fnf-cms-api/ai-reels-presets/freelance-freedom",
+    "script": "I quit my 9-5 for freedom. Now I can't stop working. I've been freelancing full-time since January and it's finally paying off. Clients are reaching out, more projects than ever, and I can't say no to any of them. I work alone with no schedule.\n\nMy laptop comes everywhere, so a message at 11 p.m. gets an answer at 11.01. That's how a five-day week quietly turns into seven. And honestly, it made me realize something I didn't think about when I quit. The hours you choose don't just shape your income, they shape the life you actually get to live.\n\nI never set out to work weekends. I just said yes to everything because it felt like the safest way to keep the money coming. So I spent my time chasing clients and answering emails and never built the freedom I quit for. That's on me.\n\nSo the laptop closes at 9 now and Sundays off. I'll tell you how long that lasts."
+  },
+  "folder": "C:\\Users\\张锦鹏\\Desktop\\AI视频平台爬虫结果汇总\\higgs爬虫结果\\Freelance Freedom",
+  "downloads": [
+    {
+      "file": "C:\\Users\\张锦鹏\\Desktop\\AI视频平台爬虫结果汇总\\higgs爬虫结果\\Freelance Freedom\\Input reference\\01_reference_video.mp4",
+      "url": "https://static-public-media.higgsfield.ai/ai-reels-presets/27bffb04-2c1c-4a31-964a-04841764809b.mp4",
+      "bytes": 9594458,
+      "sha256": "a31a2ef083c701be8f09260fe6a1f982ca2b3b411d2e5aa489d96faa180ed0a9",
+      "kind": "video"
+    },
+    {
+      "file": "C:\\Users\\张锦鹏\\Desktop\\AI视频平台爬虫结果汇总\\higgs爬虫结果\\Freelance Freedom\\Input reference\\02_character_image.png",
+      "url": "https://static-public-media.higgsfield.ai/ai-reels-presets/37da38c5-b325-4c39-b7e8-99617c39e3bb.png",
+      "bytes": 5523991,
+      "sha256": "6264f8f4ad47536120860047a06dde865444d7d3faac38bd0c64328b60485504",
+      "kind": "image"
+    },
+    {
+      "file": "C:\\Users\\张锦鹏\\Desktop\\AI视频平台爬虫结果汇总\\higgs爬虫结果\\Freelance Freedom\\生成视频成品.mp4",
+      "url": "https://static-public-media.higgsfield.ai/ai-reels-presets/05a7f4bc-69e1-4552-b300-4b2f4847eace.mp4",
+      "bytes": 34919250,
+      "sha256": "80a71d755b8bb870214b9633bb368a87a0e9d22d6fa7a8190f3e06dc55c75d33",
+      "kind": "video"
+    }
+  ]
+}

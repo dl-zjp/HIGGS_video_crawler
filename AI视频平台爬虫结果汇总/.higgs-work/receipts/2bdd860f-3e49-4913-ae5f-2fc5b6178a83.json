@@ -1,0 +1,30 @@
+{
+  "record": {
+    "id": "2bdd860f-3e49-4913-ae5f-2fc5b6178a83",
+    "title": "Nineties Streetwear Outside a Convenience Store",
+    "title_source": "generated_description_from_prompt",
+    "kind": "image",
+    "prompt": "A street-level full-body candid photo of a young woman in loosely cut, everyday '90s-inspired streetwear—baggy cargos, slouchy crewneck, faded denim, subtly oversized, with understated sneakers—leaning slightly to one side, one arm at her side and the other gently touching a curbside object, caught in a brief body shift and natural pause, her attention elsewhere, not posing. She stands on a gray urban sidewalk near a run-down convenience store entrance, stickered post and gritty pavement in frame, bland signage out-of-focus, slight trash scatter. Seen through the rhythms of raw 35mm point-and-shoot flash, the urban palette is subdued with pops from a red curb and old store light; harsh flash creates distinct shadow falloff and highlights the contrast in faded clothing. The frame is off-axis and slightly misaligned, with the subject cropped close to one edge for an accidental snapshot feel. Subtle grain, light vignetting, minimal halation, and dust specks reinforce a late night film scan look—an unposed, lived-in, documentary vibe.",
+    "prompt_source": "params.prompt",
+    "input_references": [],
+    "input_note": "原始生成参数未列出参考图（文生图）；没有使用封面或成品代替 Input reference。",
+    "output_url": "https://d8j0ntlcm91z4.cloudfront.net/user_35h9Zqn0Bk5qurQOPUM7laOSfXO/hf_20260218_150351_279f0573-cb77-40d3-be50-baf57c6d5d60.png",
+    "source_url": "https://higgsfield.ai/publications/2bdd860f-3e49-4913-ae5f-2fc5b6178a83",
+    "likes": 411,
+    "views": 15843,
+    "metric_scope": "Higgsfield publication",
+    "model": "text2image_soul_v2",
+    "collected_at": "2026-11-22T09:34:03.219Z",
+    "original_prompt_excerpt": "A street-level full-body candid photo of a young woman in loosely cut, everyday"
+  },
+  "folder": "C:\\Users\\张锦鹏\\Desktop\\AI视频平台爬虫结果汇总\\higgs爬虫结果\\Nineties Streetwear Outside a Convenience Store",
+  "downloads": [
+    {
+      "file": "C:\\Users\\张锦鹏\\Desktop\\AI视频平台爬虫结果汇总\\higgs爬虫结果\\Nineties Streetwear Outside a Convenience Store\\生成图片成品.png",
+      "url": "https://d8j0ntlcm91z4.cloudfront.net/user_35h9Zqn0Bk5qurQOPUM7laOSfXO/hf_20260218_150351_279f0573-cb77-40d3-be50-baf57c6d5d60.png",
+      "bytes": 4233077,
+      "sha256": "5ff7ab170865451cfd1fb621c58d3ef698dfe2c0e2e0f05180ed2d521e6a07c7",
+      "kind": "image"
+    }
+  ]
+}

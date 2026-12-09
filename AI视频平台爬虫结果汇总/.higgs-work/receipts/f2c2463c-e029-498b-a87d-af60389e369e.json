@@ -1,0 +1,42 @@
+{
+  "record": {
+    "id": "f2c2463c-e029-498b-a87d-af60389e369e",
+    "title": "AKAI Red Hair Manga Poster",
+    "title_source": "generated_description_from_prompt",
+    "kind": "image",
+    "prompt": "Vertical 90s manga-style poster with a clean pure white paper background and subtle grain. Massive arched bold slanted italic display wordmark \"AKAI\" in deep midnight-blue across the top, partially obscured by the character below. Centered: a 90s manga-style illustrated portrait of a young woman with vivid crimson-red asymmetrical shaggy hair covering one eye, confident smirk, chrome wraparound sport sunglasses, silver hoop earrings, septum and lip rings, wearing an oversized white vintage basketball jersey. Shot chest-up at a slight low angle, leaning into the frame. Left edge: vertical bold red katakana typography running top to bottom. Right edge: vertical bold midnight-blue kanji typography running top to bottom. Bottom-right: small league-style logo badge in red/blue/white and a small bright orange square patch. Tiny handwritten artist signature in the corner. Palette: pure white background, crimson red, midnight blue, silver chrome, warm orange accent. Typography: bold slanted display sans, bold Japanese katakana/kanji. Illustration style: clean ink linework, flat cel-shading, halftone dots in shadows. Mood: confident, rebellious, 90s streetwear, nostalgic manga, cool female energy. Awwwards / Behance-quality manga poster, 4k.",
+    "prompt_source": "params.prompt",
+    "input_references": [
+      {
+        "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3CgVhvaX3mV5mOxcjBTK96F6n03/hf_20260422_194326_ccf34213-4bff-40c8-b44d-14dbac2f6ed9.png",
+        "role": "image"
+      }
+    ],
+    "input_note": null,
+    "output_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3CgVhvaX3mV5mOxcjBTK96F6n03/hf_20260422_200634_8bb59f51-35d3-4639-b5a9-673f64940854.png",
+    "source_url": "https://higgsfield.ai/publications/f2c2463c-e029-498b-a87d-af60389e369e",
+    "likes": 473,
+    "views": 42449,
+    "metric_scope": "Higgsfield publication",
+    "model": "imagegen_2_0",
+    "collected_at": "2026-11-22T09:34:03.219Z",
+    "original_prompt_excerpt": "Vertical 90s manga-style poster with a clean pure white paper background and subtle grain."
+  },
+  "folder": "C:\\Users\\张锦鹏\\Desktop\\AI视频平台爬虫结果汇总\\higgs爬虫结果\\AKAI Red Hair Manga Poster",
+  "downloads": [
+    {
+      "file": "C:\\Users\\张锦鹏\\Desktop\\AI视频平台爬虫结果汇总\\higgs爬虫结果\\AKAI Red Hair Manga Poster\\Input reference\\01_image.png",
+      "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3CgVhvaX3mV5mOxcjBTK96F6n03/hf_20260422_194326_ccf34213-4bff-40c8-b44d-14dbac2f6ed9.png",
+      "bytes": 10340646,
+      "sha256": "1eb02da41f046848a07b305db3f3c46b0ca224444e370b3d1306712de84dca08",
+      "kind": "image"
+    },
+    {
+      "file": "C:\\Users\\张锦鹏\\Desktop\\AI视频平台爬虫结果汇总\\higgs爬虫结果\\AKAI Red Hair Manga Poster\\生成图片成品.png",
+      "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3CgVhvaX3mV5mOxcjBTK96F6n03/hf_20260422_200634_8bb59f51-35d3-4639-b5a9-673f64940854.png",
+      "bytes": 5200565,
+      "sha256": "7b311d974c5fe76c00ee4a377bf866df474a1b6d20937364d4ad0f76888474be",
+      "kind": "image"
+    }
+  ]
+}

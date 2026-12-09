@@ -1,0 +1,46 @@
+{
+  "record": {
+    "id": "50b6f2e9-7b3b-41fd-9a6e-0c237de4a96f",
+    "publication_id": "5f39e443-2945-4d91-aa2a-fb80265c21ee",
+    "title": "Dynamic Vazu Product Showcase",
+    "title_source": "generated_description_from_prompt",
+    "kind": "video",
+    "prompt": "dynamic <<<product:7c12cfc3-2c23-454f-9592-0bc0dc286153>>>",
+    "prompt_source": "params.prompt",
+    "enhanced_prompt": "Create a 10-second ultra-premium CGI spot for the exact VAZU “Dragon Lychee” can as referenced (coral-red can body, teal circle badge, bold white VAZU lettering, yellow swoosh, tropical leaf graphic, dragon fruit + lychee illustration, and the “Dragon Lychee” text panel), dynamic and punchy with exactly 11 cuts: Cut 1) from black, a macro coral-pink liquid sheet (fluid simulation) ripples across frame like silk under hard rim light, the wave’s silhouette briefly resembling the can profile as the camera rushes forward; Cut 2) smash cut to extreme macro of chilled aluminum—condensation beads inflate in time-lapse, micro highlights skating across the can’s coral surface, shallow DOF, creamy bokeh; Cut 3) whip-pan reveals the can spinning through a tunnel of stylized tropical leaves (matching the label’s green), leaves streaking as motion-blur ribbons while the VAZU logo flashes readable for a split second; Cut 4) match cut to the silver top—pull tab in razor-sharp focus—light sweeps across brushed metal, a tiny tremor of pressure beneath the seam; Cut 5) snap to an impact macro: the tab cracks open with a crisp burst, and a tight plume of carbonated mist erupts (volumetric vapor) with glittering micro-droplets; Cut 6) speed-ramp into a suspended “flavor constellation”—a glossy lychee half and dragon fruit cross-section (photoreal) orbit the can, droplets and seeds arcing in slow motion, lens breathing for drama; Cut 7) hard cut to an internal x-ray style shot (stylized, premium) where effervescent bubbles race upward inside a translucent can silhouette, then the camera snap-zooms back out to opaque metal; Cut 8) cut to a rotating close-up along the label edge—teal badge and white VAZU letters glide past lens—specular glints trace the print varnish, subtle chromatic aberration on highlights; Cut 9) cut to a cold shock moment: frost crystals spider across the can’s coral surface in a fast-growing pattern, then dissolve into clean condensation as a warm tropical light blooms behind; Cut 10) cut to a dramatic landing—can drops onto a glossy wet surface with a controlled splash crown (fluid sim), ripples reflect the coral body and teal logo, camera low and slightly wide, dramatic reflections; Cut 11) final hero: the can stands centered, perfectly upright, label facing camera—VAZU and “Dragon Lychee” fully readable—surrounded by a soft halo of drifting mist and a few slow-falling droplets, subtle rotating key light for premium sheen, background a clean high-end gradient with faint tropical color echoes, hold steady for a crisp finish, no on-screen text overlays.",
+    "input_references": [
+      {
+        "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_34hPp7fXOu4gkTrKKk2ESqFSfG1/6b62cceb-20c9-45f4-8207-198bcd1174ee.png",
+        "role": "product:7c12cfc3-2c23-454f-9592-0bc0dc286153",
+        "evidence_field": "params.products[0].images[0]"
+      }
+    ],
+    "input_reference_status": "public_input_assets_downloaded",
+    "output_url": "https://d8j0ntlcm91z4.cloudfront.net/user_34hPp7fXOu4gkTrKKk2ESqFSfG1/hf_20260413_124545_9ae0acdc-4d0e-4c03-a065-b572bf9c66cf.mp4",
+    "source_url": "https://higgsfield.ai/publications/5f39e443-2945-4d91-aa2a-fb80265c21ee",
+    "source_api": "https://fnf-api-gw.higgsfield.ai/fnf/publications/community/approved",
+    "job_set_type": "marketing_studio_video",
+    "likes": 215,
+    "views": 39992,
+    "metric_scope": "Higgsfield generated video publication",
+    "popularity_rank_in_video_pool": 61,
+    "original_prompt_excerpt": "dynamic <<<product:7c12cfc3-2c23-454f-9592-0bc0dc286153>>>"
+  },
+  "folder": "C:\\Users\\张锦鹏\\Desktop\\AI视频平台爬虫结果汇总\\higgs爬虫结果\\Dynamic Vazu Product Showcase",
+  "downloads": [
+    {
+      "file": "C:\\Users\\张锦鹏\\Desktop\\AI视频平台爬虫结果汇总\\higgs爬虫结果\\Dynamic Vazu Product Showcase\\生成视频成品.mp4",
+      "url": "https://d8j0ntlcm91z4.cloudfront.net/user_34hPp7fXOu4gkTrKKk2ESqFSfG1/hf_20260413_124545_9ae0acdc-4d0e-4c03-a065-b572bf9c66cf.mp4",
+      "bytes": 5994781,
+      "sha256": "27893476479025b191cf2c895981fecb90f310c0767189c3d85d39db9e6c2bc7",
+      "kind": "video"
+    },
+    {
+      "file": "C:\\Users\\张锦鹏\\Desktop\\AI视频平台爬虫结果汇总\\higgs爬虫结果\\Dynamic Vazu Product Showcase\\Input reference\\01_product.png",
+      "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_34hPp7fXOu4gkTrKKk2ESqFSfG1/6b62cceb-20c9-45f4-8207-198bcd1174ee.png",
+      "bytes": 4658469,
+      "sha256": "18f861a1f48b1e015ce459b34be59415fdbf8b618822d26138d7b15f36d07414",
+      "kind": "image"
+    }
+  ]
+}

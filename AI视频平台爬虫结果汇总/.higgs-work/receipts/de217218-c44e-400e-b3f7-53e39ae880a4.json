@@ -1,0 +1,30 @@
+{
+  "record": {
+    "id": "de217218-c44e-400e-b3f7-53e39ae880a4",
+    "title": "Pastel Fashion on a Clay Tennis Court",
+    "title_source": "generated_description_from_prompt",
+    "kind": "image",
+    "prompt": "Medium full shot of a skinny young white man with long blonde hair, standing slouched on a clay tennis court, holding sunglasses in his left hand. He wears a white ribbed tank top, shiny loafers with white crew socks, and oversized pale green shorts accented with mint and lilac, styled in a bored, deadpan fashion pose. The geometric white court markings on the clay offer a retro, mundane, editorial background. Lighting is harsh direct on-camera flash with a flat, edge-to-edge exposure typical of a lo-fi digicam snapshot, featuring pastel and earthy neutrals with a pastel pop for the shorts, digital grain, and a gentle flash washout in the image style.",
+    "prompt_source": "params.prompt",
+    "input_references": [],
+    "input_note": "原始生成参数未列出参考图（文生图）；没有使用封面或成品代替 Input reference。",
+    "output_url": "https://d8j0ntlcm91z4.cloudfront.net/user_36Hwty94QweUxs82UEGsxmReIrf/hf_20260218_154703_ab5763ab-98b2-43b6-9c4b-2059955e6f8f.png",
+    "source_url": "https://higgsfield.ai/publications/de217218-c44e-400e-b3f7-53e39ae880a4",
+    "likes": 378,
+    "views": 10590,
+    "metric_scope": "Higgsfield publication",
+    "model": "text2image_soul_v2",
+    "collected_at": "2026-11-22T09:34:03.219Z",
+    "original_prompt_excerpt": "Medium full shot of a skinny young white man with long blonde hair, standing slouched on"
+  },
+  "folder": "C:\\Users\\张锦鹏\\Desktop\\AI视频平台爬虫结果汇总\\higgs爬虫结果\\Pastel Fashion on a Clay Tennis Court",
+  "downloads": [
+    {
+      "file": "C:\\Users\\张锦鹏\\Desktop\\AI视频平台爬虫结果汇总\\higgs爬虫结果\\Pastel Fashion on a Clay Tennis Court\\生成图片成品.png",
+      "url": "https://d8j0ntlcm91z4.cloudfront.net/user_36Hwty94QweUxs82UEGsxmReIrf/hf_20260218_154703_ab5763ab-98b2-43b6-9c4b-2059955e6f8f.png",
+      "bytes": 4575712,
+      "sha256": "8d0e452cd313b2002763629f6bb6fed8ccd0132196f867337c075827bc03f4b1",
+      "kind": "image"
+    }
+  ]
+}

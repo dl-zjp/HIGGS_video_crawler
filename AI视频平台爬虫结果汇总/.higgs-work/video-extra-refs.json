@@ -1,0 +1,318 @@
+[
+  {
+    "id": "70de35cc-8a02-43d3-be72-27547d78ff94",
+    "publication_id": "19f9c5f8-9ca4-4369-937b-16baa3ace52f",
+    "input_references": [
+      {
+        "url": "https://cdn.higgsfield.ai/marketing_studio_avatar/67d87b01-e3c3-4e39-8a94-ed9b23f3c232.webp",
+        "role": "avatar:cd6fb78c-e1a2-42f1-8b1e-902c15511877",
+        "evidence_field": "params.avatars[0].url"
+      },
+      {
+        "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3CIjqzTsrKEUr8OzFBaYO4ux3nG/cb631ed5-287b-439f-a150-0e3c2b49d587.png",
+        "role": "product:fe148564-c941-4c97-b817-97a909233f5d",
+        "evidence_field": "params.products[0].images[0]"
+      }
+    ]
+  },
+  {
+    "id": "356a3954-be05-4036-98ea-c933634e351a",
+    "publication_id": "bbbc4150-f6fb-488f-8e45-0842c7bdfb86",
+    "input_references": [
+      {
+        "url": "https://cdn.higgsfield.ai/marketing_studio_avatar/464ec4fc-b6e1-4a14-8d74-c35b279b1e10.webp",
+        "role": "avatar:f0fd9868-b172-406c-b418-02768f3ef8b6",
+        "evidence_field": "params.avatars[0].url"
+      },
+      {
+        "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3BuPFKmNsBjkEgZ5LeOvNlL8ShO/54ff2d05-1575-40f2-bb5b-45fe7c1a7029.jpg",
+        "role": "product:e4f4cbe5-5b62-4342-b0ed-c79004ab9ed6",
+        "evidence_field": "params.products[0].images[0]"
+      }
+    ]
+  },
+  {
+    "id": "d583f9aa-f200-4ead-8aec-aa20c2ece44d",
+    "publication_id": "18d5e4b4-723d-4b26-9fb7-91d23c7819aa",
+    "input_references": [
+      {
+        "url": "https://cdn.higgsfield.ai/marketing_studio_avatar/eadd09d6-7b7f-4bed-9196-b2142d1e1527.webp",
+        "role": "avatar:bcd9e6ee-c000-48e6-9f4b-a20fc2a674f7",
+        "evidence_field": "params.avatars[0].url"
+      },
+      {
+        "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_39acLUpaKDzX3Ox7Ekzzl7vlQ67/46142ab5-eee7-4599-8766-bfac23826a05.png",
+        "role": "product:02b598d3-18eb-4ff3-ab82-bac2d011b3ba",
+        "evidence_field": "params.products[0].images[0]"
+      }
+    ]
+  },
+  {
+    "id": "e3d48b09-9c73-431b-9ec3-82da18e3133d",
+    "publication_id": "d17686cd-fbf2-4e0d-9837-a12133ba56cd",
+    "input_references": [
+      {
+        "url": "https://cdn.higgsfield.ai/marketing_studio_avatar/5e83e0e8-9e10-4cf0-84f5-60ec11e150a0.webp",
+        "role": "avatar:8d6d9263-140b-4637-b4c9-b8eda5af1e54",
+        "evidence_field": "params.avatars[0].url"
+      },
+      {
+        "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3CIezRC2bfkh5fn1Cl8MjaHdSlp/67347cfe-ce87-4711-8ba6-43576a2f0497.png",
+        "role": "product:b410d77f-5247-4fbf-a87b-2c9837dc4b5b",
+        "evidence_field": "params.products[0].images[0]"
+      }
+    ]
+  },
+  {
+    "id": "528f4835-f2b2-4b35-90a0-e4471af95636",
+    "publication_id": "5a051576-9976-4a00-89e1-fb96721a6045",
+    "input_references": [
+      {
+        "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3Cfdr00kbZ1hJCLpPQkaicInqxv/b7b04a7c-a602-4848-8567-2915487ac7f8.png",
+        "role": "avatar:55899887-f7c3-441b-a16a-5de37f239e71",
+        "evidence_field": "params.avatars[0].url"
+      },
+      {
+        "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3Cfdr00kbZ1hJCLpPQkaicInqxv/1d663d98-3351-457f-8079-c952ab8d9958.png",
+        "role": "product:258064c4-61f2-489b-bbd7-39b08cd3948d",
+        "evidence_field": "params.products[0].images[0]"
+      }
+    ]
+  },
+  {
+    "id": "a74e9198-2be2-447e-ae6e-00b5fc7907de",
+    "publication_id": "f6fb55b3-756d-4329-9190-ee77f44b116f",
+    "input_references": [
+      {
+        "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_34hPp7fXOu4gkTrKKk2ESqFSfG1/729420bc-97e2-470d-ad38-fc2e820f428d.png",
+        "role": "avatar:7bab16db-8e6c-4a5e-9048-f1ee1cd82209",
+        "evidence_field": "params.avatars[0].url"
+      },
+      {
+        "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_34hPp7fXOu4gkTrKKk2ESqFSfG1/95345390-abe3-4b88-b89c-42fff4828c91.png",
+        "role": "product:2e29530a-6f74-4086-aa82-42aa73b5bf14",
+        "evidence_field": "params.products[0].images[0]"
+      }
+    ]
+  },
+  {
+    "id": "5e4782a0-5148-4832-9362-d17ba238b58b",
+    "publication_id": "782a8e9b-cd1b-48b0-acd7-7390a6f578e3",
+    "input_references": [
+      {
+        "url": "https://cdn.higgsfield.ai/marketing_studio_avatar/c7f92e84-48fb-43ea-b718-5fbec457e52f.webp",
+        "role": "avatar:cec35719-5848-4455-a9dc-e6df72e03b80",
+        "evidence_field": "params.avatars[0].url"
+      },
+      {
+        "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3Cfdr00kbZ1hJCLpPQkaicInqxv/9ba97f47-01bc-42b0-8ba7-3b0520089a0c.jpg",
+        "role": "product:9084b82f-6784-4cb2-94af-bb9a430d00b0",
+        "evidence_field": "params.products[0].images[0]"
+      }
+    ]
+  },
+  {
+    "id": "50b6f2e9-7b3b-41fd-9a6e-0c237de4a96f",
+    "publication_id": "5f39e443-2945-4d91-aa2a-fb80265c21ee",
+    "input_references": [
+      {
+        "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_34hPp7fXOu4gkTrKKk2ESqFSfG1/6b62cceb-20c9-45f4-8207-198bcd1174ee.png",
+        "role": "product:7c12cfc3-2c23-454f-9592-0bc0dc286153",
+        "evidence_field": "params.products[0].images[0]"
+      }
+    ]
+  },
+  {
+    "id": "34f80a1f-2169-43bd-994f-06a587e27ebf",
+    "publication_id": "db861881-b4c9-482c-9bb8-a597e9c2a7f9",
+    "input_references": [
+      {
+        "url": "https://d8j0ntlcm91z4.cloudfront.net/user_309aC2afXq3AoRo5kggIaZqZuMv/78754b57-048b-4a59-9365-9a1a9806f969.png",
+        "role": "input_image",
+        "evidence_field": "params.input_image.url"
+      }
+    ]
+  },
+  {
+    "id": "36103dd7-9f8a-414f-9b5f-23683f07f703",
+    "publication_id": "cba27c7d-46e6-4aec-a7db-f8b471883495",
+    "input_references": [
+      {
+        "url": "https://cdn.higgsfield.ai/marketing_studio_avatar/eadd09d6-7b7f-4bed-9196-b2142d1e1527.webp",
+        "role": "avatar:bcd9e6ee-c000-48e6-9f4b-a20fc2a674f7",
+        "evidence_field": "params.avatars[0].url"
+      },
+      {
+        "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3851FRH7py0ic3Lz4LK4KAl7UWy/e6cde9b1-9b9d-41e7-9b06-65bdeab9242e.png",
+        "role": "product:0a825a9f-48c1-4135-9813-9da894e5c3e6",
+        "evidence_field": "params.products[0].images[0]"
+      }
+    ]
+  },
+  {
+    "id": "5cf68d17-44dc-459c-936e-7834cf79984f",
+    "publication_id": "d200b545-f2d7-4bda-8865-f76321c95301",
+    "input_references": [
+      {
+        "url": "https://cdn.higgsfield.ai/marketing_studio_avatar/657f6c77-f196-456e-8d38-c822faafe993.webp",
+        "role": "avatar:daf4bf2e-c19e-4879-805b-bcfa6eda61f2",
+        "evidence_field": "params.avatars[0].url"
+      },
+      {
+        "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3Cfdr00kbZ1hJCLpPQkaicInqxv/3d7e122a-3ece-4b96-9c56-f231f97d80a5.png",
+        "role": "product:b39488bc-6b9f-40e6-a20f-e9a431768cda",
+        "evidence_field": "params.products[0].images[0]"
+      }
+    ]
+  },
+  {
+    "id": "ac15e1e6-f5c0-4410-af4b-2179ef19849b",
+    "publication_id": "ac4cd909-4360-4260-8cdf-092880c504c5",
+    "input_references": [
+      {
+        "url": "https://cdn.higgsfield.ai/marketing_studio_avatar/31dbdd31-65ad-495f-af81-a252fafe3e62.webp",
+        "role": "avatar:1da384ed-3856-45e4-bf4c-a496c7aa95ff",
+        "evidence_field": "params.avatars[0].url"
+      },
+      {
+        "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3Cfdr00kbZ1hJCLpPQkaicInqxv/0266003a-d7ab-41e8-8aa3-46660f58da69.png",
+        "role": "product:789bd5a1-7440-4477-b283-3cff496629a2",
+        "evidence_field": "params.products[0].images[0]"
+      }
+    ]
+  },
+  {
+    "id": "b766c6ef-60b5-4e69-9ed9-d8692f7b19f4",
+    "publication_id": "43efd6d5-2c98-44bf-841d-7285c5ec16d9",
+    "input_references": [
+      {
+        "url": "https://d8j0ntlcm91z4.cloudfront.net/user_309aC2afXq3AoRo5kggIaZqZuMv/9d9c447a-ff12-4dd0-860d-184cd2997711.png",
+        "role": "input_image",
+        "evidence_field": "params.input_image.url"
+      }
+    ]
+  },
+  {
+    "id": "cd92037e-b4eb-4a42-aca4-afa7b88a6271",
+    "publication_id": "b7fc4d2c-5959-48cf-baea-ef9e9ae06a7b",
+    "input_references": [
+      {
+        "url": "https://cdn.higgsfield.ai/marketing_studio_avatar/0e8cbf42-5353-4cab-856e-d91fced7caf8.webp",
+        "role": "avatar:e572fd1d-eed1-4dff-b9ef-d48c2e652477",
+        "evidence_field": "params.avatars[0].url"
+      },
+      {
+        "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3Cfdr00kbZ1hJCLpPQkaicInqxv/eabf5141-e61a-4bfd-906b-fbd021b220bc.png",
+        "role": "product:cfd0a971-e80e-421e-abd7-4d1dc92d539a",
+        "evidence_field": "params.products[0].images[0]"
+      },
+      {
+        "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3Cfdr00kbZ1hJCLpPQkaicInqxv/327d9d07-4c45-443e-9676-f3d03f3fb17e.png",
+        "role": "web_product:cfd0a971-e80e-421e-abd7-4d1dc92d539a",
+        "evidence_field": "params.web_products[0].medias[0].url"
+      }
+    ]
+  },
+  {
+    "id": "0ffad21b-77ee-433a-9a30-6e222908cad0",
+    "publication_id": "d5ca2a40-23c7-4c9a-9c75-3f4f9df85cfb",
+    "input_references": [
+      {
+        "url": "https://d8j0ntlcm91z4.cloudfront.net/user_309aC2afXq3AoRo5kggIaZqZuMv/eda93ddf-98d7-4ede-b6af-396caa771f69.png",
+        "role": "input_image",
+        "evidence_field": "params.input_image.url"
+      }
+    ]
+  },
+  {
+    "id": "4202353a-b01a-42bb-85c2-8e4635da1890",
+    "publication_id": "c5cf0e53-7b2b-48f9-bd0d-2b459e6a5ca9",
+    "input_references": [
+      {
+        "url": "https://cdn.higgsfield.ai/marketing_studio_avatar/0e9c8724-bf7c-4fc4-addf-2d48df338556.webp",
+        "role": "avatar:225a45f8-4d68-4ce4-b00b-0b55490898b8",
+        "evidence_field": "params.avatars[0].url"
+      },
+      {
+        "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_34hPp7fXOu4gkTrKKk2ESqFSfG1/a47e7504-df2c-4101-9ccc-b2b73d7791b4.png",
+        "role": "product:880b02bd-4b2b-48f0-9de5-6b4446953606",
+        "evidence_field": "params.products[0].images[0]"
+      }
+    ]
+  },
+  {
+    "id": "b769c26d-396c-453a-98b2-5b1d7c82c79d",
+    "publication_id": "54712350-6441-4994-b894-e1eb4b96a126",
+    "input_references": [
+      {
+        "url": "https://cdn.higgsfield.ai/marketing_studio_avatar/8d5948e6-db10-46b2-b48f-9728fba0b6c4.webp",
+        "role": "avatar:ffc8862b-0b8a-485c-88e1-f89196d3dc10",
+        "evidence_field": "params.avatars[0].url"
+      },
+      {
+        "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3BtuMjeO56IlCCzTiD419c4NiyM/310d085a-62d1-489b-b95a-804b8370f390.png",
+        "role": "product:c6e98e28-6ff6-445b-8bbc-618f55f3ebb8",
+        "evidence_field": "params.products[0].images[0]"
+      }
+    ]
+  },
+  {
+    "id": "b7a4e32c-6d09-4d04-95e6-6bcfe3851aef",
+    "publication_id": "64631352-c9e1-43e0-9665-1c6899371a21",
+    "input_references": [
+      {
+        "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_34hPp7fXOu4gkTrKKk2ESqFSfG1/016013aa-61a7-4d2f-b7da-54fdbad86319.jpg",
+        "role": "avatar:70637887-44b6-4c1e-ba3e-fea9e237ff1b",
+        "evidence_field": "params.avatars[0].url"
+      },
+      {
+        "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_34hPp7fXOu4gkTrKKk2ESqFSfG1/b769c295-b75e-4cd3-a1d2-2a42c90102de.jpg",
+        "role": "product:b28a0fff-307c-4085-ac25-00badbd7734e",
+        "evidence_field": "params.products[0].images[0]"
+      }
+    ]
+  },
+  {
+    "id": "4f68bd77-ca2b-4483-8619-185621e4d2b6",
+    "publication_id": "1e58db16-115f-498b-9305-94317ef7cfdf",
+    "input_references": [
+      {
+        "url": "https://cdn.higgsfield.ai/marketing_studio_avatar/6bf45242-f133-434d-818c-17c33d267648.webp",
+        "role": "avatar:83711427-335b-4b9c-b89a-b6fa78579b49",
+        "evidence_field": "params.avatars[0].url"
+      },
+      {
+        "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3851FRH7py0ic3Lz4LK4KAl7UWy/04c32118-f1c8-46e2-ab3a-f8e6f40927d3.png",
+        "role": "product:2326166c-8c9a-4175-ad8b-0acd3a05f892",
+        "evidence_field": "params.products[0].images[0]"
+      }
+    ]
+  },
+  {
+    "id": "147b7b5a-b7c7-4849-9174-8ed8804a3bea",
+    "publication_id": "60116335-1fc8-4468-b39f-f5f24bceaad3",
+    "input_references": [
+      {
+        "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_39acLUpaKDzX3Ox7Ekzzl7vlQ67/98903ef1-c3de-4c9b-9312-d9227706503d.png",
+        "role": "product:b544d110-7f69-4307-b79c-16ebfb69c6fa",
+        "evidence_field": "params.products[0].images[0]"
+      }
+    ]
+  },
+  {
+    "id": "7a98d4e1-18d2-447e-af7b-cc2c5b723ba4",
+    "publication_id": "fbff75f4-c320-4d11-b706-18569dcffd63",
+    "input_references": [
+      {
+        "url": "https://cdn.higgsfield.ai/marketing_studio_avatar/eadd09d6-7b7f-4bed-9196-b2142d1e1527.webp",
+        "role": "avatar:bcd9e6ee-c000-48e6-9f4b-a20fc2a674f7",
+        "evidence_field": "params.avatars[0].url"
+      },
+      {
+        "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3CIezRC2bfkh5fn1Cl8MjaHdSlp/86c47910-6555-47a2-87a9-8fd60119bf0d.png",
+        "role": "product:f642d430-5035-4295-9f84-65865d000ac8",
+        "evidence_field": "params.products[0].images[0]"
+      }
+    ]
+  }
+]

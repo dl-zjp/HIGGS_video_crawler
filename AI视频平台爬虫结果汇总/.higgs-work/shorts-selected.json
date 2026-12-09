@@ -1,0 +1,824 @@
+[
+  {
+    "id": "d66e2b94-e8c8-4b9f-82a9-e1ba8507076f",
+    "title": "Your First Solo Weekend",
+    "kind": "video",
+    "prompt": "A personal solo-travel story: choose one weekend and one city, leave room in the itinerary, and become comfortable exploring alone.",
+    "input_references": [
+      {
+        "url": "https://static-public-media.higgsfield.ai/ai-reels-presets/03915e6e-f9ec-4395-9899-360d0d08ee6e.mp4",
+        "role": "reference_video"
+      },
+      {
+        "url": "https://static-public-media.higgsfield.ai/ai-reels-presets/9e48d14f-72c3-4981-bd50-898b8f0aec41.png",
+        "role": "character_image"
+      }
+    ],
+    "output_url": "https://static-public-media.higgsfield.ai/ai-reels-presets/885803f8-dba7-4267-85a6-fba7456d80d2.mp4",
+    "source_url": "https://higgsfield.ai/shorts-studio",
+    "likes": 264181,
+    "views": 2613222,
+    "metric_scope": "reference_social_video",
+    "title_source": "original",
+    "reference_source_url": "https://www.instagram.com/reels/DdKae1xzRao/",
+    "detail_api_url": "https://fnf-api-gw.higgsfield.ai/fnf-cms-api/ai-reels-presets/your-first-solo-weekend",
+    "script": "I almost didn't go. Nobody could come with me, so I kept waiting for someone else's calendar to clear. That's the trap, right? You save places, you say maybe next month, and next month fills up. So on Tuesday, on my phone, I picked one weekend, one city, and four things I actually wanted to do.\n\nI checked the route, booked a small place near the water, and left the rest of the plan blank. Then I got on the plane and that was the hard part, honestly. The first night felt strange. A seat at the table, nobody to turn to and say look at this.\n\nI kept checking my phone for an opinion that wasn't coming. But then it got good. I took the longer walk, sat with my coffee instead of leaving, and got ready for dinner without rushing anyone. I toasted the city alone, and it felt like a choice instead of a problem.\n\nI came home with a few good photos, one favorite memory, and the feeling that I could do it again. I'm already looking at the next one. So where would you take yourself first? One weekend, one city, nobody's calendar but yours."
+  },
+  {
+    "id": "270adbc2-45d6-43cb-b1c9-d60b56e3a189",
+    "title": "Time with Your Parents",
+    "kind": "video",
+    "prompt": "Reflect on how rarely we see our parents after moving out, and encourage the viewer to call them today.",
+    "input_references": [
+      {
+        "url": "https://static-public-media.higgsfield.ai/ai-reels-presets/1554428f-291d-4a77-83b2-83abbf144731.mp4",
+        "role": "reference_video"
+      },
+      {
+        "url": "https://static-public-media.higgsfield.ai/ai-reels-presets/a98032fa-d694-4f37-bb0e-1edbcf0186dd.png",
+        "role": "character_image"
+      }
+    ],
+    "output_url": "https://static-public-media.higgsfield.ai/ai-reels-presets/a1091991-7bdb-4df5-855e-14004950f9dc.mp4",
+    "source_url": "https://higgsfield.ai/shorts-studio",
+    "likes": 212615,
+    "views": 2041658,
+    "metric_scope": "reference_social_video",
+    "title_source": "original",
+    "reference_source_url": "https://www.instagram.com/reel/DeUmh5PtNkL/",
+    "detail_api_url": "https://fnf-api-gw.higgsfield.ai/fnf-cms-api/ai-reels-presets/time-with-your-parents",
+    "script": "You'll see your parents maybe 200 more days, all right, not exactly, but stay with me. On average, they've got something like 30 years left, which sounds like a lot, sounds like plenty, but then you start subtracting. You moved out, so it's not every day anymore.\n\nWork takes most of your weekends, then trips with friends, then flights you keep putting off, calls you skip. I'll come next month, which for most people turns into twice a year, every year, forever, and you're down to around 200 days together that are actually left.\n\nThat's the real number. That's what you're working with. And the part that gets me is that nobody's taking those days from you. You're giving them away one next month at a time without noticing. 200 days with them and you just spent a minute of one watching this.\n\nGo call them."
+  },
+  {
+    "id": "cc854b92-7643-4c5d-8489-564f6968f9e1",
+    "title": "Learn to Draw",
+    "kind": "video",
+    "prompt": "Learning to draw from a reference photo using a grid, shapes, and tonal values.",
+    "input_references": [
+      {
+        "url": "https://static-public-media.higgsfield.ai/ai-reels-presets/01661228-f46d-4f0f-abc7-cb92cc03af46.mp4",
+        "role": "reference_video"
+      },
+      {
+        "url": "https://static-public-media.higgsfield.ai/ai-reels-presets/9672c845-0f19-49ee-a581-0aca74499cba.png",
+        "role": "character_image"
+      }
+    ],
+    "output_url": "https://static-public-media.higgsfield.ai/ai-reels-presets/1f57c30a-819f-4f93-9b29-9cce0322225c.mp4",
+    "source_url": "https://higgsfield.ai/shorts-studio",
+    "likes": 129181,
+    "views": 997296,
+    "metric_scope": "reference_social_video",
+    "title_source": "original",
+    "reference_source_url": "https://www.instagram.com/reels/Ddt4BBSuBtN/",
+    "detail_api_url": "https://fnf-api-gw.higgsfield.ai/fnf-cms-api/ai-reels-presets/new-27-10-116-learn-to-draw",
+    "script": null
+  },
+  {
+    "id": "44eaf126-47a3-4926-ad56-fcdcafec73e9",
+    "title": "Why Serifs Feel Trustworthy",
+    "kind": "video",
+    "prompt": "A typography explainer on the psychology and semiotics of serif typefaces, with historical and branding examples.",
+    "input_references": [
+      {
+        "url": "https://static-public-media.higgsfield.ai/ai-reels-presets/71ccee15-ecdc-47e1-9e97-6a1a3fead1a0.mp4",
+        "role": "reference_video"
+      },
+      {
+        "url": "https://static-public-media.higgsfield.ai/ai-reels-presets/f2d56a40-ad84-4c56-99ce-5794028b47a9.png",
+        "role": "character_image"
+      }
+    ],
+    "output_url": "https://static-public-media.higgsfield.ai/ai-reels-presets/cd3b581a-a426-4bae-910b-e5a8e8e3d631.mp4",
+    "source_url": "https://higgsfield.ai/shorts-studio",
+    "likes": 113758,
+    "views": 518601,
+    "metric_scope": "reference_social_video",
+    "title_source": "original",
+    "reference_source_url": "https://www.instagram.com/reel/Dc9Ll92szLk/",
+    "detail_api_url": "https://fnf-api-gw.higgsfield.ai/fnf-cms-api/ai-reels-presets/why-serifs-feel-trustworthy",
+    "script": "Why is the serif the face of the most trusted words ever? From Roman stone carvers to newspaper printers, every era chose it. It's the favorite for building luxury brands, and a famous online test found 45,000 readers believed a serif more. But why? Do we really know?\n\nWelcome to Chapter 1 of 7 of my new series, Typecast, where we break down the psychology and semiotics of a typeface and how it makes or breaks a brand. No font conspiracy theories. Okay, first I need to explain something. Psychology and semiotics are not the same.\n\nThe psychology of type is about perception. How a human receives and reads letter shapes through the nervous system. In other words, perception, human, brain, interpretation. Serifs usually mean tradition, trust, authority, and elegance. But careful, like any font, that changes depending on weight and contrast.\n\nA thin, high-contrast serif isn't a chunky slab, both are serifs, with totally different meanings. One says luxury, the other, strength, and the old west. So saying serifs just mean trust is staying on the surface. Semiotics, though, is about signs. What's available to your eyes?\n\nMeaning what we see, what we perceive, and what it makes us think. And serifs feel trustworthy because we've seen them all our lives, on stone carvings and old dictionaries. Talking about serifs means talking about permanence and memory. Serifs are also tied to storytelling.\n\nThat's why almost every novel you've ever read is set in one. Like this one, or this one. That's why so many brands use a serif as the backbone of their identity. A serif is a font of solid promises. Now you get why serifs are everywhere.\n\nWhat font should we talk about next week?"
+  },
+  {
+    "id": "2251acbd-3ea4-422e-ab61-ae80d84f64fa",
+    "title": "Places That Look Unreal",
+    "kind": "video",
+    "prompt": "A presenter counts down ten surreal real-world landscapes using fast photo collages and numbered captions.",
+    "input_references": [
+      {
+        "url": "https://static-public-media.higgsfield.ai/ai-reels-presets/a2c3523a-cd9c-4a7c-ae46-84b2c3ca334b.mp4",
+        "role": "reference_video"
+      },
+      {
+        "url": "https://static-public-media.higgsfield.ai/ai-reels-presets/2fd3c71a-0c50-44c5-9f24-18b1665cf7ce.png",
+        "role": "character_image"
+      }
+    ],
+    "output_url": "https://static-public-media.higgsfield.ai/ai-reels-presets/2ea21af5-9c61-464d-af5c-3ddb80cc4571.mp4",
+    "source_url": "https://higgsfield.ai/shorts-studio",
+    "likes": 112662,
+    "views": 1739895,
+    "metric_scope": "reference_social_video",
+    "title_source": "original",
+    "reference_source_url": "https://www.instagram.com/reels/Dc4qwdBKjIT/",
+    "detail_api_url": "https://fnf-api-gw.higgsfield.ai/fnf-cms-api/ai-reels-presets/places-that-look-unreal",
+    "script": "Ten out of ten places on Earth that look fake. Salar de Uyuni, Pamukkale, Socotra, Lake Hillier, Rainbow Mountains, Zhangjiajie, Antelope Canyon, Spotted Lake, Glass Beach, Fly Geyser. Save and follow for part 2."
+  },
+  {
+    "id": "50ad20da-b1ec-4cf0-ab5a-b0641c433a56",
+    "title": "Outfit Second Thoughts",
+    "kind": "video",
+    "prompt": "An honest fashion monologue about overthinking outfits and appreciating them months later.",
+    "input_references": [
+      {
+        "url": "https://static-public-media.higgsfield.ai/ai-reels-presets/ff66441b-c75f-4993-8903-a8a19724891b.mp4",
+        "role": "reference_video"
+      },
+      {
+        "url": "https://static-public-media.higgsfield.ai/ai-reels-presets/46fdeacb-0213-4ed6-93e7-4538ecb59b52.png",
+        "role": "character_image"
+      }
+    ],
+    "output_url": "https://static-public-media.higgsfield.ai/ai-reels-presets/0ce2baf9-cf52-465c-bb74-44a00749774b.mp4",
+    "source_url": "https://higgsfield.ai/shorts-studio",
+    "likes": 100755,
+    "views": 942439,
+    "metric_scope": "reference_social_video",
+    "title_source": "original",
+    "reference_source_url": "https://www.instagram.com/reel/DaRbVb9tCGo/",
+    "detail_api_url": "https://fnf-api-gw.higgsfield.ai/fnf-cms-api/ai-reels-presets/outfit-second-thoughts",
+    "script": "So I have a problem. I'm never happy with what I wear. Um, no, hear me out. Every time I put an outfit together, it doesn't matter how long I stand at that mirror. I always think I could have styled this better. The colors are off, the shoes look weird.\n\nI should have picked a different bag. I could have layered it differently. Like there's always something more I could have done. So then I post it anyway and I'm kind of like, eh, whatever. I feel okay about it and then two months go by and I look back and I go, so that was like the coolest outfit ever.\n\nI wore that."
+  },
+  {
+    "id": "f2f8f72f-becb-460a-bc3f-d644f6634f49",
+    "title": "Colosseum Secrets",
+    "kind": "video",
+    "prompt": "How ancient Roman engineers used hidden lifts, ropes, and winches beneath the Colosseum.",
+    "input_references": [
+      {
+        "url": "https://static-public-media.higgsfield.ai/ai-reels-presets/028906be-48d6-4425-8de0-0490a6b938c2.mp4",
+        "role": "reference_video"
+      },
+      {
+        "url": "https://static-public-media.higgsfield.ai/ai-reels-presets/b468791c-0309-447e-86b2-edd77e11cd0d.png",
+        "role": "character_image"
+      }
+    ],
+    "output_url": "https://static-public-media.higgsfield.ai/ai-reels-presets/19fc7107-ae68-484a-9630-bad113f5ec2e.mp4",
+    "source_url": "https://higgsfield.ai/shorts-studio",
+    "likes": 77218,
+    "views": 859949,
+    "metric_scope": "reference_social_video",
+    "title_source": "original",
+    "reference_source_url": "https://www.instagram.com/reel/DcthNXlzZCg/",
+    "detail_api_url": "https://fnf-api-gw.higgsfield.ai/fnf-cms-api/ai-reels-presets/new-27-10-48-colosseum-secrets",
+    "script": null
+  },
+  {
+    "id": "19a769d8-548c-44e0-ad2f-151a5a2b2969",
+    "title": "Perfume Shot Ideas",
+    "kind": "video",
+    "prompt": "Creative perfume product video ideas, including macro details, reflections, silhouettes, and splash shots.",
+    "input_references": [
+      {
+        "url": "https://static-public-media.higgsfield.ai/ai-reels-presets/45f78be7-ef33-438f-8592-3a36df79a761.mp4",
+        "role": "reference_video"
+      },
+      {
+        "url": "https://static-public-media.higgsfield.ai/ai-reels-presets/effb65c6-74f7-4189-b47f-0736b59ee4ad.png",
+        "role": "character_image"
+      }
+    ],
+    "output_url": "https://static-public-media.higgsfield.ai/ai-reels-presets/30a89617-cca2-4b88-a3be-f9000a8827a8.mp4",
+    "source_url": "https://higgsfield.ai/shorts-studio",
+    "likes": 59878,
+    "views": 964446,
+    "metric_scope": "reference_social_video",
+    "title_source": "original",
+    "reference_source_url": "https://www.instagram.com/reel/DatQrlLsqCN/",
+    "detail_api_url": "https://fnf-api-gw.higgsfield.ai/fnf-cms-api/ai-reels-presets/new-27-10-005-perfume-shot-ideas",
+    "script": null
+  },
+  {
+    "id": "7fa22707-49c6-42fb-92e6-facc9b16cc52",
+    "title": "Bonsai Patience",
+    "kind": "video",
+    "prompt": "Caring for a bonsai tree through patience, steady attention, and respect for its natural growth.",
+    "input_references": [
+      {
+        "url": "https://static-public-media.higgsfield.ai/ai-reels-presets/271cca34-0636-4816-83e1-80c52e6bc52e.mp4",
+        "role": "reference_video"
+      }
+    ],
+    "output_url": "https://static-public-media.higgsfield.ai/ai-reels-presets/a5e1fc7b-092d-4284-83ef-14587dab0dfa.mp4",
+    "source_url": "https://higgsfield.ai/shorts-studio",
+    "likes": 42242,
+    "views": 550616,
+    "metric_scope": "reference_social_video",
+    "title_source": "original",
+    "reference_source_url": "https://www.instagram.com/reel/DLn5b_5Sqbk/",
+    "detail_api_url": "https://fnf-api-gw.higgsfield.ai/fnf-cms-api/ai-reels-presets/new-27-10-106-bonsai-patience",
+    "script": null
+  },
+  {
+    "id": "5aaccbac-e67b-4eae-97f0-0dd5544c9fb9",
+    "title": "Better Snack Combos",
+    "kind": "video",
+    "prompt": "Upgrade strawberries and dark chocolate with sea salt, watermelon and feta with mint, and mango and coconut with lime.",
+    "input_references": [
+      {
+        "url": "https://static-public-media.higgsfield.ai/ai-reels-presets/333fd3b2-7070-47ae-a9e2-145f47d518e4.mp4",
+        "role": "reference_video"
+      },
+      {
+        "url": "https://static-public-media.higgsfield.ai/ai-reels-presets/6f52556f-fe66-44ac-b382-c91a1d6b1417.png",
+        "role": "character_image"
+      }
+    ],
+    "output_url": "https://static-public-media.higgsfield.ai/ai-reels-presets/36489cf3-b1a1-441d-897b-df891937e9ad.mp4",
+    "source_url": "https://higgsfield.ai/shorts-studio",
+    "likes": 40876,
+    "views": 854159,
+    "metric_scope": "reference_social_video",
+    "title_source": "original",
+    "reference_source_url": "https://www.instagram.com/reel/DeXiptCg5xN/",
+    "detail_api_url": "https://fnf-api-gw.higgsfield.ai/fnf-cms-api/ai-reels-presets/better-snack-combos",
+    "script": "Strawberries and dark chocolate. Already good, right? Add sea salt and it suddenly tastes expensive. Watermelon and feta. Honestly, cute as it is. Add fresh mint and it turns into summer on a plate. Mango and coconut. Already a classic. One squeeze of lime and it tastes like a vacation.\n\nEven better. Don't forget to follow for more snack combos."
+  },
+  {
+    "id": "71e5083a-2374-47ae-a1ac-83fe4c227af2",
+    "title": "An Unforgettable Party",
+    "kind": "video",
+    "prompt": "A party planner shares five essentials for an unforgettable event: music, lighting, timing, food, and personal details.",
+    "input_references": [
+      {
+        "url": "https://static-public-media.higgsfield.ai/ai-reels-presets/334711f5-f936-4eb0-90ae-cc791ac61e68.mp4",
+        "role": "reference_video"
+      },
+      {
+        "url": "https://static-public-media.higgsfield.ai/ai-reels-presets/cb42d7bd-4b4b-49e5-9be6-d9e2e2661614.png",
+        "role": "character_image"
+      }
+    ],
+    "output_url": "https://static-public-media.higgsfield.ai/ai-reels-presets/9d3a368d-6681-4157-897b-a4bfd7dd2a7f.mp4",
+    "source_url": "https://higgsfield.ai/shorts-studio",
+    "likes": 39240,
+    "views": 452992,
+    "metric_scope": "reference_social_video",
+    "title_source": "original",
+    "reference_source_url": "https://www.instagram.com/reels/DBZJRlZoD7R/",
+    "detail_api_url": "https://fnf-api-gw.higgsfield.ai/fnf-cms-api/ai-reels-presets/an-unforgettable-party",
+    "script": "This is your reminder that your party is not boring. It probably just needs a little direction to feel unforgettable. Five lessons of throwing an unforgettable party.\n\nLesson one. I spent eight years planning weddings and parties people still talk about, and I learned it's never the budget that makes the night. It's the parts nobody plans.\n\nSo I split it into five: the music, the light, the timing, the food, and the details. Details are my favorite, and honestly the most overlooked. I'll talk about that another time. Each one needs the same attention.\n\nWithout music, people won't dance, no matter how good the playlist looks on paper. Without light, the room has no mood. Without timing, the energy drops halfway through the night. And the food? Hungry guests leave early.\n\nI put all of it into one guide for your next event. Comment party below, and I'll send it to you. And one more thing: it's completely free."
+  },
+  {
+    "id": "e32de215-055e-4ea0-8900-75010040ec06",
+    "title": "Supermarket Bouquet Upgrade",
+    "kind": "video",
+    "prompt": "Transform supermarket flowers into a thoughtful bouquet by cutting stems at an angle, arranging a rounded shape, and adding greenery.",
+    "input_references": [
+      {
+        "url": "https://static-public-media.higgsfield.ai/ai-reels-presets/6a7703b6-f8e8-4ea3-af8e-7e4e894bc8f4.mp4",
+        "role": "reference_video"
+      },
+      {
+        "url": "https://static-public-media.higgsfield.ai/ai-reels-presets/30063554-0c6f-4f5a-b52d-4ecb8ec13755.png",
+        "role": "character_image"
+      }
+    ],
+    "output_url": "https://static-public-media.higgsfield.ai/ai-reels-presets/2fc0f210-12c3-45ea-b654-1fe8cb37689b.mp4",
+    "source_url": "https://higgsfield.ai/shorts-studio",
+    "likes": 28724,
+    "views": 532664,
+    "metric_scope": "reference_social_video",
+    "title_source": "original",
+    "reference_source_url": "https://www.instagram.com/reels/DZOe04cJdw_/",
+    "detail_api_url": "https://fnf-api-gw.higgsfield.ai/fnf-cms-api/ai-reels-presets/supermarket-bouquet-upgrade",
+    "script": "Did you notice how expensive this bouquet looks? It's from the supermarket. $10. Straight out of the plastic, honestly, it looks a little boring. Same flowers, same price, it just doesn't look like money yet. An easy way to make cheap flowers look expensive is three florist tricks.\n\nCut every stem at an angle, not straight across, so more of the stem sits in water and the flowers drink properly and hold up longer. Then don't bundle them like a broom. Add one stem at a time, turning the bunch as you go, so it opens into a dome and every flower gets room.\n\nAnd mix in greenery, eucalyptus, or anything leafy because bare flowers and cellophane read as a grocery purchase, and greenery is what turns it into a bouquet. That's the whole difference. A bouquet like this looks way more thoughtful than anything sitting on the shelf, which makes people feel special, and it gets you more compliments than the same stems ever did in their plastic.\n\nThis is one of the tricks that made me stop overpaying for flowers. Follow for the next part of this series, comment flowers, and I'll send you the free bouquet guide."
+  },
+  {
+    "id": "70e0919c-59f8-4e6f-9b8e-4629b97e77a7",
+    "title": "Freelance Freedom",
+    "kind": "video",
+    "prompt": "A personal story about freelance overwork and setting boundaries to protect evenings and weekends.",
+    "input_references": [
+      {
+        "url": "https://static-public-media.higgsfield.ai/ai-reels-presets/27bffb04-2c1c-4a31-964a-04841764809b.mp4",
+        "role": "reference_video"
+      },
+      {
+        "url": "https://static-public-media.higgsfield.ai/ai-reels-presets/37da38c5-b325-4c39-b7e8-99617c39e3bb.png",
+        "role": "character_image"
+      }
+    ],
+    "output_url": "https://static-public-media.higgsfield.ai/ai-reels-presets/05a7f4bc-69e1-4552-b300-4b2f4847eace.mp4",
+    "source_url": "https://higgsfield.ai/shorts-studio",
+    "likes": 25104,
+    "views": 405830,
+    "metric_scope": "reference_social_video",
+    "title_source": "original",
+    "reference_source_url": "https://www.instagram.com/reels/DZt9IKWC36t/",
+    "detail_api_url": "https://fnf-api-gw.higgsfield.ai/fnf-cms-api/ai-reels-presets/freelance-freedom",
+    "script": "I quit my 9-5 for freedom. Now I can't stop working. I've been freelancing full-time since January and it's finally paying off. Clients are reaching out, more projects than ever, and I can't say no to any of them. I work alone with no schedule.\n\nMy laptop comes everywhere, so a message at 11 p.m. gets an answer at 11.01. That's how a five-day week quietly turns into seven. And honestly, it made me realize something I didn't think about when I quit. The hours you choose don't just shape your income, they shape the life you actually get to live.\n\nI never set out to work weekends. I just said yes to everything because it felt like the safest way to keep the money coming. So I spent my time chasing clients and answering emails and never built the freedom I quit for. That's on me.\n\nSo the laptop closes at 9 now and Sundays off. I'll tell you how long that lasts."
+  },
+  {
+    "id": "ed06e83a-0fed-414a-a69d-c77a3633c1d1",
+    "title": "Three Projects, Better Portfolio",
+    "kind": "video",
+    "prompt": "Present three selected design projects with a strong final image, the brief, a key decision, and enough process to explain it.",
+    "input_references": [
+      {
+        "url": "https://static-public-media.higgsfield.ai/ai-reels-presets/251a895d-75b9-4d4c-8652-5e690700fdb5.mp4",
+        "role": "reference_video"
+      }
+    ],
+    "output_url": "https://static-public-media.higgsfield.ai/ai-reels-presets/3831464d-a334-4651-b581-c8dfa55de6c9.mp4",
+    "source_url": "https://higgsfield.ai/shorts-studio",
+    "likes": 24017,
+    "views": 693582,
+    "metric_scope": "reference_social_video",
+    "title_source": "original",
+    "reference_source_url": "https://www.instagram.com/reel/DbY25cVRzQl/",
+    "detail_api_url": "https://fnf-api-gw.higgsfield.ai/fnf-cms-api/ai-reels-presets/three-projects-better-portfolio",
+    "script": "30 pieces in your portfolio, can someone tell what you're actually good at? For this example, I'm choosing three projects that show the work I'd like to do next. Each one starts with the finished result. Big, clear, easy to see. Then comes the context.\n\nWhat was the brief? What did I do? And why did I make that choice? For this poster, the title needed to be readable from across the room. So I show the size tests beside the final design. The book cover and packaging get the same treatment.\n\nA result, a decision, and enough process to explain it. The rest can stay in an archive. Which three projects would you keep?"
+  },
+  {
+    "id": "0569e61d-ae45-48b9-8f60-67c06757a3ea",
+    "title": "Chase Your Dreams",
+    "kind": "video",
+    "prompt": "Overcoming doubt, showing up every day, and giving your best while pursuing your dreams.",
+    "input_references": [
+      {
+        "url": "https://static-public-media.higgsfield.ai/ai-reels-presets/20a78ba2-a819-48c8-847c-fd1675a00355.mp4",
+        "role": "reference_video"
+      },
+      {
+        "url": "https://static-public-media.higgsfield.ai/ai-reels-presets/0807f5a2-2397-41e9-95f0-29c8a55c9ead.png",
+        "role": "character_image"
+      }
+    ],
+    "output_url": "https://static-public-media.higgsfield.ai/ai-reels-presets/1f093f54-fbe0-4ee2-8992-1aac53e8b320.mp4",
+    "source_url": "https://higgsfield.ai/shorts-studio",
+    "likes": 20727,
+    "views": 622736,
+    "metric_scope": "reference_social_video",
+    "title_source": "original",
+    "reference_source_url": "https://www.instagram.com/reel/DZUoSk6xbJ2/",
+    "detail_api_url": "https://fnf-api-gw.higgsfield.ai/fnf-cms-api/ai-reels-presets/new-27-10-007-chase-your-dreams",
+    "script": null
+  },
+  {
+    "id": "55e82c61-b533-468c-8949-5d28d36bbcf7",
+    "title": "Better Date Questions",
+    "kind": "video",
+    "prompt": "Ten thoughtful date questions that spark deeper and more natural conversations.",
+    "input_references": [
+      {
+        "url": "https://static-public-media.higgsfield.ai/ai-reels-presets/83af0bd6-f1db-4a38-b7ad-83690709d54e.mp4",
+        "role": "reference_video"
+      }
+    ],
+    "output_url": "https://static-public-media.higgsfield.ai/ai-reels-presets/69f91c71-20e7-4c45-a0da-9eabf06f22d9.mp4",
+    "source_url": "https://higgsfield.ai/shorts-studio",
+    "likes": 20402,
+    "views": 1133387,
+    "metric_scope": "reference_social_video",
+    "title_source": "original",
+    "reference_source_url": "https://www.instagram.com/reel/DbTIIuGRoLo/",
+    "detail_api_url": "https://fnf-api-gw.higgsfield.ai/fnf-cms-api/ai-reels-presets/new-27-10-new-better-date-questions",
+    "script": null
+  },
+  {
+    "id": "c5a3cefc-952a-4fb1-bc35-8a566dfa85ba",
+    "title": "Mosaics and Stained Glass",
+    "kind": "video",
+    "prompt": "Compare reflected light on a stone mosaic with transmitted light through a stained-glass window.",
+    "input_references": [
+      {
+        "url": "https://static-public-media.higgsfield.ai/ai-reels-presets/36532bae-0a99-44d1-981a-d87aacf7d45f.mp4",
+        "role": "reference_video"
+      },
+      {
+        "url": "https://static-public-media.higgsfield.ai/ai-reels-presets/63e3aa92-4c3e-4a7e-8acd-1979272193c6.png",
+        "role": "character_image"
+      }
+    ],
+    "output_url": "https://static-public-media.higgsfield.ai/ai-reels-presets/bb4bd93a-37a6-47ef-b7a5-ca31f84353f2.mp4",
+    "source_url": "https://higgsfield.ai/shorts-studio",
+    "likes": 17523,
+    "views": 188845,
+    "metric_scope": "reference_social_video",
+    "title_source": "original",
+    "reference_source_url": "https://www.instagram.com/reels/DdB4NoqOP3v/",
+    "detail_api_url": "https://fnf-api-gw.higgsfield.ai/fnf-cms-api/ai-reels-presets/mosaics-and-stained-glass",
+    "script": "Two pictures made from pieces. And the whole difference is what happens to the light. Look at this stone mosaic. Every piece is set flat. So daylight bounces off its surface and back at your eyes. Up close, it's all edges. Step back and it becomes one picture on a surface.\n\nMosaics reflect. Now the window. Same pieces, opposite direction. Light passes through the colored glass and the dark lead lines hold the shapes together. And the colors don't stay in the glass. Daylight carries them into the room across the floor and they change as the day moves.\n\nThat's transmitted light, light passing through and taking the picture with it. One keeps the image on a surface. The other lets it become part of the room you're standing in. Honestly, I'd stay in front of the window longer. The picture keeps changing with the light."
+  },
+  {
+    "id": "206e7238-93b7-4c23-847b-7bcce2b40472",
+    "title": "Talking Head Setup 006",
+    "kind": "video",
+    "prompt": "Travel essentials and a compact everyday carry setup.",
+    "input_references": [
+      {
+        "url": "https://static-public-media.higgsfield.ai/ai-reels-presets/c326661c-8775-4568-a23b-19116876160f.mp4",
+        "role": "reference_video"
+      },
+      {
+        "url": "https://static-public-media.higgsfield.ai/ai-reels-presets/a09185c0-63d4-433d-84f3-97a0eefc1757.png",
+        "role": "character_image"
+      }
+    ],
+    "output_url": "https://static-public-media.higgsfield.ai/ai-reels-presets/e47168b2-e109-4a77-911a-dd8517379f77.mp4",
+    "source_url": "https://higgsfield.ai/shorts-studio",
+    "likes": 17028,
+    "views": 440769,
+    "metric_scope": "reference_social_video",
+    "title_source": "original",
+    "reference_source_url": "https://www.instagram.com/reel/DeR89g6APZF/",
+    "detail_api_url": "https://fnf-api-gw.higgsfield.ai/fnf-cms-api/ai-reels-presets/new-27-10-006-talking-head-setup-006",
+    "script": null
+  },
+  {
+    "id": "93384eba-f263-42db-8769-e6fb404d26f9",
+    "title": "Redesign Your Room",
+    "kind": "video",
+    "prompt": "Using AI to redesign a small room from photos, cozy references, and a practical shopping list.",
+    "input_references": [
+      {
+        "url": "https://static-public-media.higgsfield.ai/ai-reels-presets/d167d93e-0269-491e-bf7f-c6e0c480657d.mp4",
+        "role": "reference_video"
+      },
+      {
+        "url": "https://static-public-media.higgsfield.ai/ai-reels-presets/9abfb19b-0a79-428b-b575-8e80b70863f4.png",
+        "role": "character_image"
+      }
+    ],
+    "output_url": "https://static-public-media.higgsfield.ai/ai-reels-presets/76e9c5b9-5a64-4df5-ad60-7de8c703f446.mp4",
+    "source_url": "https://higgsfield.ai/shorts-studio",
+    "likes": 16853,
+    "views": 691627,
+    "metric_scope": "reference_social_video",
+    "title_source": "original",
+    "reference_source_url": "https://www.instagram.com/reel/DecjTwigzE5/",
+    "detail_api_url": "https://fnf-api-gw.higgsfield.ai/fnf-cms-api/ai-reels-presets/new-27-10-71-redesign-your-room",
+    "script": null
+  },
+  {
+    "id": "d6d6369f-3f6c-4181-be19-bd13f8b81b63",
+    "title": "Scan Your Street",
+    "kind": "video",
+    "prompt": "Scanning a real street into a 3D scene and creating a cinematic day-to-night camera move.",
+    "input_references": [
+      {
+        "url": "https://static-public-media.higgsfield.ai/ai-reels-presets/95b196b3-4dfb-4d87-b6d8-6cb786e2c3a6.mp4",
+        "role": "reference_video"
+      }
+    ],
+    "output_url": "https://static-public-media.higgsfield.ai/ai-reels-presets/7d3dd345-0f15-43ed-a61d-93b4335c09e7.mp4",
+    "source_url": "https://higgsfield.ai/shorts-studio",
+    "likes": 15416,
+    "views": 329738,
+    "metric_scope": "reference_social_video",
+    "title_source": "original",
+    "reference_source_url": "https://www.instagram.com/reel/DbOCjKssdqT/",
+    "detail_api_url": "https://fnf-api-gw.higgsfield.ai/fnf-cms-api/ai-reels-presets/new-27-10-85-scan-your-street",
+    "script": null
+  },
+  {
+    "id": "ba834e0d-4d70-4d71-bdf0-22efcc8888bf",
+    "title": "Storm to Summer",
+    "kind": "video",
+    "prompt": "Creating a cinematic storm-to-summer transition using framing, masks, and a match cut.",
+    "input_references": [
+      {
+        "url": "https://static-public-media.higgsfield.ai/ai-reels-presets/5ace71ec-12d6-485e-9eb1-4c42799e77b0.mp4",
+        "role": "reference_video"
+      },
+      {
+        "url": "https://static-public-media.higgsfield.ai/ai-reels-presets/51973d90-1b85-4109-bdfd-c7ff65b5aea8.png",
+        "role": "character_image"
+      }
+    ],
+    "output_url": "https://static-public-media.higgsfield.ai/ai-reels-presets/c32a7cb5-de2e-41c2-ad89-779429d4a5fb.mp4",
+    "source_url": "https://higgsfield.ai/shorts-studio",
+    "likes": 14538,
+    "views": 436789,
+    "metric_scope": "reference_social_video",
+    "title_source": "original",
+    "reference_source_url": "https://www.instagram.com/reel/Dd4KtqrMRXr/",
+    "detail_api_url": "https://fnf-api-gw.higgsfield.ai/fnf-cms-api/ai-reels-presets/new-27-10-79-storm-to-summer",
+    "script": null
+  },
+  {
+    "id": "bc2c3138-9f1b-4751-928a-5a6069204f3d",
+    "title": "English That Matters",
+    "kind": "video",
+    "prompt": "Learning English through speaking, shadowing, real conversations, and accepting mistakes.",
+    "input_references": [
+      {
+        "url": "https://static-public-media.higgsfield.ai/ai-reels-presets/d7289ac4-f9c4-4c5c-8007-843a23d01fb5.mp4",
+        "role": "reference_video"
+      },
+      {
+        "url": "https://static-public-media.higgsfield.ai/ai-reels-presets/ae076b5b-8de3-4adf-bd26-40ca2bcdb726.png",
+        "role": "character_image"
+      }
+    ],
+    "output_url": "https://static-public-media.higgsfield.ai/ai-reels-presets/349ebbe5-3df0-4aa0-b695-2bde4be49562.mp4",
+    "source_url": "https://higgsfield.ai/shorts-studio",
+    "likes": 11944,
+    "views": 344959,
+    "metric_scope": "reference_social_video",
+    "title_source": "original",
+    "reference_source_url": "https://www.instagram.com/p/DerZtCLx8sB/",
+    "detail_api_url": "https://fnf-api-gw.higgsfield.ai/fnf-cms-api/ai-reels-presets/new-27-10-109-english-that-matters",
+    "script": null
+  },
+  {
+    "id": "f5e36771-2d17-4d0a-890e-e3a7566504cf",
+    "title": "Pixel Avatar",
+    "kind": "video",
+    "prompt": "Creating a personalized pixel art gaming avatar from a portrait.",
+    "input_references": [
+      {
+        "url": "https://static-public-media.higgsfield.ai/ai-reels-presets/88861a5a-250d-488d-9c79-36a3fc91eb70.mp4",
+        "role": "reference_video"
+      },
+      {
+        "url": "https://static-public-media.higgsfield.ai/ai-reels-presets/d12d0784-7300-4a17-a247-1727c3b529cf.png",
+        "role": "character_image"
+      }
+    ],
+    "output_url": "https://static-public-media.higgsfield.ai/ai-reels-presets/cf4d900a-37f1-4012-b38c-a582ee9cd430.mp4",
+    "source_url": "https://higgsfield.ai/shorts-studio",
+    "likes": 10854,
+    "views": 176160,
+    "metric_scope": "reference_social_video",
+    "title_source": "original",
+    "reference_source_url": "https://www.instagram.com/reels/DXCVszUkaoR/",
+    "detail_api_url": "https://fnf-api-gw.higgsfield.ai/fnf-cms-api/ai-reels-presets/new-27-10-004-pixel-avatar",
+    "script": null
+  },
+  {
+    "id": "faece888-6d58-4b53-a678-712fd41b72ef",
+    "title": "AI Agent Demo",
+    "kind": "video",
+    "prompt": "An AI agent demo for coding, building games, organizing receipts, and everyday tasks.",
+    "input_references": [
+      {
+        "url": "https://static-public-media.higgsfield.ai/ai-reels-presets/58cf389a-611f-4d45-8827-cdc9f7609be6.mp4",
+        "role": "reference_video"
+      },
+      {
+        "url": "https://static-public-media.higgsfield.ai/ai-reels-presets/8b95a79e-42d8-47d2-9c3d-60a8d09481ec.png",
+        "role": "character_image"
+      }
+    ],
+    "output_url": "https://static-public-media.higgsfield.ai/ai-reels-presets/3cd1a16d-098b-4539-88eb-ee54c3ef4e79.mp4",
+    "source_url": "https://higgsfield.ai/shorts-studio",
+    "likes": 10420,
+    "views": 589627,
+    "metric_scope": "reference_social_video",
+    "title_source": "original",
+    "reference_source_url": "https://www.instagram.com/reel/Dek7HMZA6Kr/",
+    "detail_api_url": "https://fnf-api-gw.higgsfield.ai/fnf-cms-api/ai-reels-presets/new-27-10-72-ai-agent-demo",
+    "script": null
+  },
+  {
+    "id": "b2648193-71ad-450f-a6e6-ce0b45073704",
+    "title": "Your First Tattoo",
+    "kind": "video",
+    "prompt": "Choosing the right tattoo artist by checking healed work, clean studios, and careful craftsmanship.",
+    "input_references": [
+      {
+        "url": "https://static-public-media.higgsfield.ai/ai-reels-presets/c17b72a7-b514-4fc7-884d-db8ce6309ec1.mp4",
+        "role": "reference_video"
+      },
+      {
+        "url": "https://static-public-media.higgsfield.ai/ai-reels-presets/8f0355b6-c6a7-43fe-b67e-8794469760ed.png",
+        "role": "character_image"
+      }
+    ],
+    "output_url": "https://static-public-media.higgsfield.ai/ai-reels-presets/846587c2-fa0c-48ad-b6c5-4139d1e77ee5.mp4",
+    "source_url": "https://higgsfield.ai/shorts-studio",
+    "likes": 10109,
+    "views": 177546,
+    "metric_scope": "reference_social_video",
+    "title_source": "original",
+    "reference_source_url": "https://www.instagram.com/reel/DW4RO3nDZOB/",
+    "detail_api_url": "https://fnf-api-gw.higgsfield.ai/fnf-cms-api/ai-reels-presets/new-27-10-3-your-first-tattoo",
+    "script": null
+  },
+  {
+    "id": "fadb40f2-9af4-4985-a2b1-a1964e0c5cf8",
+    "title": "The Film Look",
+    "kind": "video",
+    "prompt": "Creating a warm film look with color grading, curves, and a reusable video preset.",
+    "input_references": [
+      {
+        "url": "https://static-public-media.higgsfield.ai/ai-reels-presets/d452e7b4-9f65-4fbc-a349-10fd64b87e32.mp4",
+        "role": "reference_video"
+      },
+      {
+        "url": "https://static-public-media.higgsfield.ai/ai-reels-presets/08ec0a40-5e58-4dd0-85d6-c48d001dad79.png",
+        "role": "character_image"
+      }
+    ],
+    "output_url": "https://static-public-media.higgsfield.ai/ai-reels-presets/c34e2fa4-7c25-46d5-aac5-e24f2620e9dc.mp4",
+    "source_url": "https://higgsfield.ai/shorts-studio",
+    "likes": 9941,
+    "views": 166159,
+    "metric_scope": "reference_social_video",
+    "title_source": "original",
+    "reference_source_url": "https://www.instagram.com/p/De8GO2-RItV/",
+    "detail_api_url": "https://fnf-api-gw.higgsfield.ai/fnf-cms-api/ai-reels-presets/new-27-10-25-the-film-look",
+    "script": null
+  },
+  {
+    "id": "d71ffd35-1d19-41f3-8ad1-c2dba77d3ad7",
+    "title": "A Room with Personality",
+    "kind": "video",
+    "prompt": "Restyle an existing room using two repeated colors, a reading corner, warm lighting, and personal objects.",
+    "input_references": [
+      {
+        "url": "https://static-public-media.higgsfield.ai/ai-reels-presets/b8cd14ce-ef9d-4100-88df-ac490dada014.mp4",
+        "role": "reference_video"
+      }
+    ],
+    "output_url": "https://static-public-media.higgsfield.ai/ai-reels-presets/47811cf8-4b51-4c51-b129-c780c3288462.mp4",
+    "source_url": "https://higgsfield.ai/shorts-studio",
+    "likes": 7144,
+    "views": 133448,
+    "metric_scope": "reference_social_video",
+    "title_source": "original",
+    "reference_source_url": "https://www.instagram.com/p/DehkOI3qX6d/",
+    "detail_api_url": "https://fnf-api-gw.higgsfield.ai/fnf-cms-api/ai-reels-presets/a-room-with-personality",
+    "script": "My room had everything except personality. I kept adding things hoping it would finally feel like me. Somehow, every corner looked like a different apartment. So I stopped decorating and started with what I already had. First, I picked two colors and repeated them. Then I moved the chair toward the window and gave the book somewhere to live.\n\nFinally, I swapped the harsh ceiling light for a warm lamp. The finishing touches were personal. A photo, a favorite book, a bowl from a trip. Same room, mostly the same stuff. Now I actually want to spend time here. What would you change first?"
+  },
+  {
+    "id": "6850c551-da96-4a99-b317-20002e5add29",
+    "title": "Starting a Clothing Brand",
+    "kind": "video",
+    "prompt": "The real costs, early profits, and persistence behind starting a clothing brand.",
+    "input_references": [
+      {
+        "url": "https://static-public-media.higgsfield.ai/ai-reels-presets/7c1ee4f3-e5af-4a27-a8a1-dd8ef7bede4a.mp4",
+        "role": "reference_video"
+      },
+      {
+        "url": "https://static-public-media.higgsfield.ai/ai-reels-presets/433c6050-35f7-4cdf-b71b-8039e3a96095.png",
+        "role": "character_image"
+      }
+    ],
+    "output_url": "https://static-public-media.higgsfield.ai/ai-reels-presets/1c1caa5e-cee3-488e-b328-9c276efb8d6b.mp4",
+    "source_url": "https://higgsfield.ai/shorts-studio",
+    "likes": 7040,
+    "views": 201289,
+    "metric_scope": "reference_social_video",
+    "title_source": "original",
+    "reference_source_url": "https://www.instagram.com/reels/DPjwiHqDAlG/",
+    "detail_api_url": "https://fnf-api-gw.higgsfield.ai/fnf-cms-api/ai-reels-presets/new-27-10-4-starting-a-clothing-brand",
+    "script": null
+  },
+  {
+    "id": "2f6a2299-6b02-4f9f-b56c-907554e1093e",
+    "title": "One Hour of Focus",
+    "kind": "video",
+    "prompt": "Stopping doomscrolling and reclaiming one focused hour without your phone.",
+    "input_references": [
+      {
+        "url": "https://static-public-media.higgsfield.ai/ai-reels-presets/4b80e783-2567-4c08-93e4-e74bfd6748ed.mp4",
+        "role": "reference_video"
+      },
+      {
+        "url": "https://static-public-media.higgsfield.ai/ai-reels-presets/4de066fc-2560-4bb2-b1af-3efc47988ab5.png",
+        "role": "character_image"
+      }
+    ],
+    "output_url": "https://static-public-media.higgsfield.ai/ai-reels-presets/747273a8-42c8-4f09-8ead-a75d5974bfdf.mp4",
+    "source_url": "https://higgsfield.ai/shorts-studio",
+    "likes": 6662,
+    "views": 79323,
+    "metric_scope": "reference_social_video",
+    "title_source": "original",
+    "reference_source_url": "https://www.instagram.com/reel/Dec0iaURLpD/",
+    "detail_api_url": "https://fnf-api-gw.higgsfield.ai/fnf-cms-api/ai-reels-presets/new-27-10-107-one-hour-of-focus",
+    "script": null
+  },
+  {
+    "id": "81a377f1-3986-4524-ba72-38f555cffb9b",
+    "title": "Garden Storytime",
+    "kind": "video",
+    "prompt": "Building wealth through simple money habits: emergency savings, automation, patience, and consistency.",
+    "input_references": [
+      {
+        "url": "https://static-public-media.higgsfield.ai/ai-reels-presets/ba66ec4c-969a-4583-9348-2beb76269bd2.mp4",
+        "role": "reference_video"
+      },
+      {
+        "url": "https://static-public-media.higgsfield.ai/ai-reels-presets/0b51f343-21bb-417e-ae1a-d918c4c0e3d0.png",
+        "role": "character_image"
+      }
+    ],
+    "output_url": "https://static-public-media.higgsfield.ai/ai-reels-presets/3e502c1c-fe17-4d94-b0e1-10cd79709794.mp4",
+    "source_url": "https://higgsfield.ai/shorts-studio",
+    "likes": 5588,
+    "views": 87126,
+    "metric_scope": "reference_social_video",
+    "title_source": "original",
+    "reference_source_url": "https://www.instagram.com/reel/Dc9eLjnt223/",
+    "detail_api_url": "https://fnf-api-gw.higgsfield.ai/fnf-cms-api/ai-reels-presets/new-27-10-033-garden-storytime",
+    "script": "Every money guru online had a secret to sell me. A course, a signal group, a rented sports car in the background. And I was still broke by the twentieth of every month.\n\nThen it clicked. The only one getting rich from those courses was the person selling them.\n\nSo now I keep my money on four quiet pillars: cushion, autopilot, boring, and patience.\n\nCushion: three months of bills, untouched. Autopilot: savings leave on payday. Boring: broad, dull funds, no hot tips. Patience: let the years work.\n\nTogether, money finally got quiet. I check it once a month and sleep just fine.\n\nSo I put all four on one page, and it beat every course I almost bought. No secret made me calm. Boring habits did."
+  },
+  {
+    "id": "8c107a29-e669-45f0-a327-a68732e14899",
+    "title": "Phone Battery Habits",
+    "kind": "video",
+    "prompt": "Which everyday phone battery habits help, hurt, or make little difference.",
+    "input_references": [
+      {
+        "url": "https://static-public-media.higgsfield.ai/ai-reels-presets/583de9ee-2619-40ef-9e2f-7ea9121bfdbb.mp4",
+        "role": "reference_video"
+      }
+    ],
+    "output_url": "https://static-public-media.higgsfield.ai/ai-reels-presets/8946c8e8-8120-4cef-b734-89de37795d3f.mp4",
+    "source_url": "https://higgsfield.ai/shorts-studio",
+    "likes": 5217,
+    "views": 228766,
+    "metric_scope": "reference_social_video",
+    "title_source": "original",
+    "reference_source_url": "https://www.instagram.com/reel/DerUfgZBVZQ/",
+    "detail_api_url": "https://fnf-api-gw.higgsfield.ai/fnf-cms-api/ai-reels-presets/new-27-10-89-phone-battery-habits",
+    "script": null
+  },
+  {
+    "id": "1559f396-e8a2-4528-9cd4-85cc4f05493e",
+    "title": "Pack More Travel Light",
+    "kind": "video",
+    "prompt": "Packing clothes compactly with a vacuum bag and a portable pump.",
+    "input_references": [
+      {
+        "url": "https://static-public-media.higgsfield.ai/ai-reels-presets/eed2f315-064a-486a-ba7f-91244420644d.mp4",
+        "role": "reference_video"
+      }
+    ],
+    "output_url": "https://static-public-media.higgsfield.ai/ai-reels-presets/70f59768-4e18-4883-804a-d17e2b85b689.mp4",
+    "source_url": "https://higgsfield.ai/shorts-studio",
+    "likes": 4359,
+    "views": 169255,
+    "metric_scope": "reference_social_video",
+    "title_source": "original",
+    "reference_source_url": "https://www.instagram.com/reel/DcUH6p_st0T/",
+    "detail_api_url": "https://fnf-api-gw.higgsfield.ai/fnf-cms-api/ai-reels-presets/new-27-10-81-pack-more-travel-light",
+    "script": null
+  },
+  {
+    "id": "76ec0a3e-bac6-4d62-8063-60cdff8fef51",
+    "title": "Build Your Keyboard",
+    "kind": "video",
+    "prompt": "Designing a custom mechanical keyboard by choosing colors, parts, and the right sound profile.",
+    "input_references": [
+      {
+        "url": "https://static-public-media.higgsfield.ai/ai-reels-presets/760fe3e0-d76f-4c2e-9d97-ebbd565b8d8d.mp4",
+        "role": "reference_video"
+      },
+      {
+        "url": "https://static-public-media.higgsfield.ai/ai-reels-presets/7ec00a94-58b9-4ac0-bd7d-b3c91f5da788.png",
+        "role": "character_image"
+      }
+    ],
+    "output_url": "https://static-public-media.higgsfield.ai/ai-reels-presets/5abd9b16-d7af-41e8-8a5e-b0c4fa0511f9.mp4",
+    "source_url": "https://higgsfield.ai/shorts-studio",
+    "likes": 1298,
+    "views": 118414,
+    "metric_scope": "reference_social_video",
+    "title_source": "original",
+    "reference_source_url": "https://www.instagram.com/reel/DeHPI4xTN8c/",
+    "detail_api_url": "https://fnf-api-gw.higgsfield.ai/fnf-cms-api/ai-reels-presets/new-27-10-82-build-your-keyboard",
+    "script": null
+  },
+  {
+    "id": "cd41c39a-7193-47a2-bf89-4d523c4b0d91",
+    "title": "Faceless Content Page",
+    "kind": "video",
+    "prompt": "Building a faceless social media page with AI content, reusable templates, and vertical videos.",
+    "input_references": [
+      {
+        "url": "https://static-public-media.higgsfield.ai/ai-reels-presets/4c7c2fc3-748e-4f68-95c1-ddc91e418783.mp4",
+        "role": "reference_video"
+      },
+      {
+        "url": "https://static-public-media.higgsfield.ai/ai-reels-presets/3ceb6ff8-2076-41ff-a76a-025c29f31114.png",
+        "role": "character_image"
+      }
+    ],
+    "output_url": "https://static-public-media.higgsfield.ai/ai-reels-presets/35551a5a-bfa3-46b2-9b67-5824158497ff.mp4",
+    "source_url": "https://higgsfield.ai/shorts-studio",
+    "likes": 804,
+    "views": 89714,
+    "metric_scope": "reference_social_video",
+    "title_source": "original",
+    "reference_source_url": "https://www.instagram.com/reel/Dd_ES53TUPP/",
+    "detail_api_url": "https://fnf-api-gw.higgsfield.ai/fnf-cms-api/ai-reels-presets/new-27-10-83-faceless-content-page",
+    "script": null
+  }
+]

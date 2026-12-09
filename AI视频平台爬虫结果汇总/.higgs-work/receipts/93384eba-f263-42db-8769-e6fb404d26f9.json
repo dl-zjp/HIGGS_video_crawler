@@ -1,0 +1,51 @@
+{
+  "record": {
+    "id": "93384eba-f263-42db-8769-e6fb404d26f9",
+    "title": "Redesign Your Room",
+    "kind": "video",
+    "prompt": "Using AI to redesign a small room from photos, cozy references, and a practical shopping list.",
+    "input_references": [
+      {
+        "url": "https://static-public-media.higgsfield.ai/ai-reels-presets/d167d93e-0269-491e-bf7f-c6e0c480657d.mp4",
+        "role": "reference_video"
+      },
+      {
+        "url": "https://static-public-media.higgsfield.ai/ai-reels-presets/9abfb19b-0a79-428b-b575-8e80b70863f4.png",
+        "role": "character_image"
+      }
+    ],
+    "output_url": "https://static-public-media.higgsfield.ai/ai-reels-presets/76e9c5b9-5a64-4df5-ad60-7de8c703f446.mp4",
+    "source_url": "https://higgsfield.ai/shorts-studio",
+    "likes": 16853,
+    "views": 691627,
+    "metric_scope": "reference_social_video",
+    "title_source": "original",
+    "reference_source_url": "https://www.instagram.com/reel/DecjTwigzE5/",
+    "detail_api_url": "https://fnf-api-gw.higgsfield.ai/fnf-cms-api/ai-reels-presets/new-27-10-71-redesign-your-room",
+    "script": null
+  },
+  "folder": "C:\\Users\\张锦鹏\\Desktop\\AI视频平台爬虫结果汇总\\higgs爬虫结果\\Redesign Your Room",
+  "downloads": [
+    {
+      "file": "C:\\Users\\张锦鹏\\Desktop\\AI视频平台爬虫结果汇总\\higgs爬虫结果\\Redesign Your Room\\Input reference\\01_reference_video.mp4",
+      "url": "https://static-public-media.higgsfield.ai/ai-reels-presets/d167d93e-0269-491e-bf7f-c6e0c480657d.mp4",
+      "bytes": 3437375,
+      "sha256": "2e8e2a75a4c0a2e28632fa73d01514a469ea0b3ef5336b02f7f393a5659de6bc",
+      "kind": "video"
+    },
+    {
+      "file": "C:\\Users\\张锦鹏\\Desktop\\AI视频平台爬虫结果汇总\\higgs爬虫结果\\Redesign Your Room\\Input reference\\02_character_image.png",
+      "url": "https://static-public-media.higgsfield.ai/ai-reels-presets/9abfb19b-0a79-428b-b575-8e80b70863f4.png",
+      "bytes": 2370404,
+      "sha256": "0a9cda9e5e54bb018787751eb3b3b86d1b91ec27feda99536e0f16be500ec216",
+      "kind": "image"
+    },
+    {
+      "file": "C:\\Users\\张锦鹏\\Desktop\\AI视频平台爬虫结果汇总\\higgs爬虫结果\\Redesign Your Room\\生成视频成品.mp4",
+      "url": "https://static-public-media.higgsfield.ai/ai-reels-presets/76e9c5b9-5a64-4df5-ad60-7de8c703f446.mp4",
+      "bytes": 10106443,
+      "sha256": "04f4b43efd9531ca31ef5f3b5ba84243062123d053f3e97a9c7bcf21e1ce1ca5",
+      "kind": "video"
+    }
+  ]
+}

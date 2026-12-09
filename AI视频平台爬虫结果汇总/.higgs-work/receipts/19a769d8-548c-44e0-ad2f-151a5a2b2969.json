@@ -1,0 +1,51 @@
+{
+  "record": {
+    "id": "19a769d8-548c-44e0-ad2f-151a5a2b2969",
+    "title": "Perfume Shot Ideas",
+    "kind": "video",
+    "prompt": "Creative perfume product video ideas, including macro details, reflections, silhouettes, and splash shots.",
+    "input_references": [
+      {
+        "url": "https://static-public-media.higgsfield.ai/ai-reels-presets/45f78be7-ef33-438f-8592-3a36df79a761.mp4",
+        "role": "reference_video"
+      },
+      {
+        "url": "https://static-public-media.higgsfield.ai/ai-reels-presets/effb65c6-74f7-4189-b47f-0736b59ee4ad.png",
+        "role": "character_image"
+      }
+    ],
+    "output_url": "https://static-public-media.higgsfield.ai/ai-reels-presets/30a89617-cca2-4b88-a3be-f9000a8827a8.mp4",
+    "source_url": "https://higgsfield.ai/shorts-studio",
+    "likes": 59878,
+    "views": 964446,
+    "metric_scope": "reference_social_video",
+    "title_source": "original",
+    "reference_source_url": "https://www.instagram.com/reel/DatQrlLsqCN/",
+    "detail_api_url": "https://fnf-api-gw.higgsfield.ai/fnf-cms-api/ai-reels-presets/new-27-10-005-perfume-shot-ideas",
+    "script": null
+  },
+  "folder": "C:\\Users\\张锦鹏\\Desktop\\AI视频平台爬虫结果汇总\\higgs爬虫结果\\Perfume Shot Ideas",
+  "downloads": [
+    {
+      "file": "C:\\Users\\张锦鹏\\Desktop\\AI视频平台爬虫结果汇总\\higgs爬虫结果\\Perfume Shot Ideas\\Input reference\\01_reference_video.mp4",
+      "url": "https://static-public-media.higgsfield.ai/ai-reels-presets/45f78be7-ef33-438f-8592-3a36df79a761.mp4",
+      "bytes": 2190823,
+      "sha256": "ab25da6fd079f69ef24cc3be07fd566f0e7fb5294010a1b582a0056dd75ff822",
+      "kind": "video"
+    },
+    {
+      "file": "C:\\Users\\张锦鹏\\Desktop\\AI视频平台爬虫结果汇总\\higgs爬虫结果\\Perfume Shot Ideas\\Input reference\\02_character_image.png",
+      "url": "https://static-public-media.higgsfield.ai/ai-reels-presets/effb65c6-74f7-4189-b47f-0736b59ee4ad.png",
+      "bytes": 2290199,
+      "sha256": "4e2d588419c2eb88edb074738bc2924659a1dde32098fd495a4019b5d8bd1b6e",
+      "kind": "image"
+    },
+    {
+      "file": "C:\\Users\\张锦鹏\\Desktop\\AI视频平台爬虫结果汇总\\higgs爬虫结果\\Perfume Shot Ideas\\生成视频成品.mp4",
+      "url": "https://static-public-media.higgsfield.ai/ai-reels-presets/30a89617-cca2-4b88-a3be-f9000a8827a8.mp4",
+      "bytes": 12574220,
+      "sha256": "78be5b13d39a43c46805ff68996c9a9e6fd6c1be8e70cd0516b1de2a3e65f6e3",
+      "kind": "video"
+    }
+  ]
+}

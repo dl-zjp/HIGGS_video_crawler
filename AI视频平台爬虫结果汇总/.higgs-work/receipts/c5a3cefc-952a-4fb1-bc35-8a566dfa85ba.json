@@ -1,0 +1,51 @@
+{
+  "record": {
+    "id": "c5a3cefc-952a-4fb1-bc35-8a566dfa85ba",
+    "title": "Mosaics and Stained Glass",
+    "kind": "video",
+    "prompt": "Compare reflected light on a stone mosaic with transmitted light through a stained-glass window.",
+    "input_references": [
+      {
+        "url": "https://static-public-media.higgsfield.ai/ai-reels-presets/36532bae-0a99-44d1-981a-d87aacf7d45f.mp4",
+        "role": "reference_video"
+      },
+      {
+        "url": "https://static-public-media.higgsfield.ai/ai-reels-presets/63e3aa92-4c3e-4a7e-8acd-1979272193c6.png",
+        "role": "character_image"
+      }
+    ],
+    "output_url": "https://static-public-media.higgsfield.ai/ai-reels-presets/bb4bd93a-37a6-47ef-b7a5-ca31f84353f2.mp4",
+    "source_url": "https://higgsfield.ai/shorts-studio",
+    "likes": 17523,
+    "views": 188845,
+    "metric_scope": "reference_social_video",
+    "title_source": "original",
+    "reference_source_url": "https://www.instagram.com/reels/DdB4NoqOP3v/",
+    "detail_api_url": "https://fnf-api-gw.higgsfield.ai/fnf-cms-api/ai-reels-presets/mosaics-and-stained-glass",
+    "script": "Two pictures made from pieces. And the whole difference is what happens to the light. Look at this stone mosaic. Every piece is set flat. So daylight bounces off its surface and back at your eyes. Up close, it's all edges. Step back and it becomes one picture on a surface.\n\nMosaics reflect. Now the window. Same pieces, opposite direction. Light passes through the colored glass and the dark lead lines hold the shapes together. And the colors don't stay in the glass. Daylight carries them into the room across the floor and they change as the day moves.\n\nThat's transmitted light, light passing through and taking the picture with it. One keeps the image on a surface. The other lets it become part of the room you're standing in. Honestly, I'd stay in front of the window longer. The picture keeps changing with the light."
+  },
+  "folder": "C:\\Users\\张锦鹏\\Desktop\\AI视频平台爬虫结果汇总\\higgs爬虫结果\\Mosaics and Stained Glass",
+  "downloads": [
+    {
+      "file": "C:\\Users\\张锦鹏\\Desktop\\AI视频平台爬虫结果汇总\\higgs爬虫结果\\Mosaics and Stained Glass\\Input reference\\01_reference_video.mp4",
+      "url": "https://static-public-media.higgsfield.ai/ai-reels-presets/36532bae-0a99-44d1-981a-d87aacf7d45f.mp4",
+      "bytes": 7972936,
+      "sha256": "a013ecc211ebd359da8781e95bc93c67508465a0461c24919bbd508cedd1767a",
+      "kind": "video"
+    },
+    {
+      "file": "C:\\Users\\张锦鹏\\Desktop\\AI视频平台爬虫结果汇总\\higgs爬虫结果\\Mosaics and Stained Glass\\Input reference\\02_character_image.png",
+      "url": "https://static-public-media.higgsfield.ai/ai-reels-presets/63e3aa92-4c3e-4a7e-8acd-1979272193c6.png",
+      "bytes": 1525522,
+      "sha256": "74bf8949b3db4cb1de6c0e9b3ca6ccb09962b9b4c0333df4213ddfc64135d375",
+      "kind": "image"
+    },
+    {
+      "file": "C:\\Users\\张锦鹏\\Desktop\\AI视频平台爬虫结果汇总\\higgs爬虫结果\\Mosaics and Stained Glass\\生成视频成品.mp4",
+      "url": "https://static-public-media.higgsfield.ai/ai-reels-presets/bb4bd93a-37a6-47ef-b7a5-ca31f84353f2.mp4",
+      "bytes": 43965159,
+      "sha256": "50718faef23e9851b36cb0e3afd262cba17cd82024749e89c457859e151d9cdb",
+      "kind": "video"
+    }
+  ]
+}

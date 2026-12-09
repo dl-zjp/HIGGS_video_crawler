@@ -1,0 +1,53 @@
+{
+  "record": {
+    "id": "bf3260f9-7da3-4eda-a8b4-04ca42bed096",
+    "title": "Looking Up from a Moving Box",
+    "title_source": "generated_description_from_prompt",
+    "kind": "image",
+    "prompt": "Vertical advertising poster with a surreal playful concept, photorealistic rendering. The entire composition is shot from a first-person POV from inside a cardboard moving box looking straight up — the viewer sees the inside walls of the box converging toward a bright square opening at the top.\n\nCanvas: Vertical 3:4 portrait poster.\n\nForeground / framing (fills ~70% of the image): The interior of an opened kraft-brown cardboard moving box, seen from the bottom looking up. The four inner walls of the box recede in strong one-point perspective toward the center-top of the frame, creating a natural vignette that guides the eye upward. The cardboard has realistic texture — visible corrugation, slight scuff marks, shipping creases, authentic warm kraft-paper tones. The inner flaps are fully opened outward so the square \"window\" at the top is clean and unobstructed. Subtle soft shadow along the inner corners of the box. The bottom edge of the frame shows the inside floor of the box, slightly out of focus.\n\nSky opening (top of the composition, ~30% of the image): A bright, clear midday sky visible through the opening — soft pale cerulean-blue with a few fluffy cumulus clouds drifting across. Natural sunlight streams down into the box, subtly brightening the upper edges of the cardboard walls.\n\nSubjects (peeking down into the box from above, filling the sky opening): Two curious dairy cows framing the top opening — one on the left, one on the right — peering downward into the box with big gentle eyes. Both are Holstein cows (the classic black-and-white dairy breed):\n\nLeft cow: Head tilted slightly, one ear perked up, one floppy. Big glossy dark eyes with long lashes. Pink muzzle visible, mouth slightly open as if mid-chew. Black and white patchy fur, visible fine hair detail. Looking directly down into the box at the viewer with a curious, almost questioning expression.\n\nRight cow: Head angled the other direction, slightly closer to the camera so her pink nose is prominent in the frame. Warm pink nostrils, soft breath visible. Wide innocent eyes, friendly expression. Black and white markings, one ear tag visible (generic yellow, no brand).\n\nBoth cows are photographed with the same bright natural daylight as the sky. The perspective makes them appear enormous, like they've discovered something in a box much larger than themselves. Their heads lean in from outside the frame of the box opening, creating a playful \"what's in here?\" moment. Shallow depth of field keeps the cows sharp and the cardboard slightly softer.\n\nMain headline (bottom of poster, large bold sans-serif, deep charcoal-black): Horizontally aligned, slightly left-weighted, in a modern grotesk sans-serif: \"OUT OF / THE BOX.\" Clean confident typography, all caps, tight leading between the two lines.\n\nSub-headline (directly below the main headline, smaller, medium-weight sans-serif, muted grey): Two-line supporting copy, center-aligned: \"Fresh milk, straight from the farm. / No middlemen, no long shelf lives, no surprises.\"\n\nBottom-right corner: Small clean brand logo lockup — a minimalist circular glyph containing a stylized milk-drop or simple cow silhouette, next to the brand wordmark in bold clean sans: \"PASTURE & CO.\" (placeholder fictional brand name).\n\nBelow the logo, a small tracked uppercase line: \"FIND US IN STORES · PASTUREANDCO.FARM\".\n\nBottom-left corner: A small minimalist info block in tracked uppercase sans-serif, charcoal text on kraft background:\n\"DELIVERED FRESH\nEVERY MORNING\n— SINCE 2022\"\nNext to it, a tiny line-icon illustration of a milk bottle with a small sunrise motif behind it.\n\nVery bottom edge (thin strip, tiny tracked uppercase sans): \"FARM-TO-BOTTLE DAIRY · COW-TO-CUSTOMER · EST. 2022\".\n\nPalette: warm kraft-brown cardboard (#B8916B), bright cerulean sky (#A8C8E4), soft cumulus cloud white, natural black-and-white Holstein markings, pink muzzles, deep charcoal typography (#1A1A1A), muted grey support text (#6B6B6B).\n\n\nTypography: bold modern grotesk sans-serif for headline (like Neue Haas Grotesk Bold, Söhne Bold, or Inter Black), medium-weight sans for sub-copy, tracked uppercase sans for meta.\n\nMood: clever, playful, wholesome, fresh, trustworthy, farm-direct.\n\nFinish: crisp commercial photography, bright natural daylight, subtle photographic texture, polished advertising quality. Shutterstock / Cannes Lion-quality dairy advertisement poster, 4k vertical.",
+    "prompt_source": "params.prompt",
+    "input_references": [
+      {
+        "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3CgVhvaX3mV5mOxcjBTK96F6n03/hf_20260422_210053_8f3ac706-bc94-4540-a4e6-2aa040465495.png",
+        "role": "image"
+      },
+      {
+        "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3CgVhvaX3mV5mOxcjBTK96F6n03/45b61ee0-68fd-497e-9ada-6322dfa75391.png",
+        "role": "image"
+      }
+    ],
+    "input_note": null,
+    "output_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3CgVhvaX3mV5mOxcjBTK96F6n03/hf_20260422_212327_3e910da2-86aa-4fac-adbe-4215fe2110a5.png",
+    "source_url": "https://higgsfield.ai/publications/bf3260f9-7da3-4eda-a8b4-04ca42bed096",
+    "likes": 711,
+    "views": 50624,
+    "metric_scope": "Higgsfield publication",
+    "model": "imagegen_2_0",
+    "collected_at": "2026-11-22T09:34:03.219Z",
+    "original_prompt_excerpt": "Vertical advertising poster with a surreal playful concept, photorealistic rendering."
+  },
+  "folder": "C:\\Users\\张锦鹏\\Desktop\\AI视频平台爬虫结果汇总\\higgs爬虫结果\\Looking Up from a Moving Box",
+  "downloads": [
+    {
+      "file": "C:\\Users\\张锦鹏\\Desktop\\AI视频平台爬虫结果汇总\\higgs爬虫结果\\Looking Up from a Moving Box\\Input reference\\01_image.png",
+      "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3CgVhvaX3mV5mOxcjBTK96F6n03/hf_20260422_210053_8f3ac706-bc94-4540-a4e6-2aa040465495.png",
+      "bytes": 7589202,
+      "sha256": "1691023d0341d313245429c9edb068af1d7956dda4426583f66b402ebc089dc0",
+      "kind": "image"
+    },
+    {
+      "file": "C:\\Users\\张锦鹏\\Desktop\\AI视频平台爬虫结果汇总\\higgs爬虫结果\\Looking Up from a Moving Box\\Input reference\\02_image.png",
+      "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3CgVhvaX3mV5mOxcjBTK96F6n03/45b61ee0-68fd-497e-9ada-6322dfa75391.png",
+      "bytes": 26235,
+      "sha256": "67f2eda58e74b6e5e9a431bea727f840be4df29a4288a338f795a1908d7d1155",
+      "kind": "image"
+    },
+    {
+      "file": "C:\\Users\\张锦鹏\\Desktop\\AI视频平台爬虫结果汇总\\higgs爬虫结果\\Looking Up from a Moving Box\\生成图片成品.png",
+      "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3CgVhvaX3mV5mOxcjBTK96F6n03/hf_20260422_212327_3e910da2-86aa-4fac-adbe-4215fe2110a5.png",
+      "bytes": 7742952,
+      "sha256": "081a8934120b86d4dd00542401d8538d5297ef149d7622fffcb1bd5c81320723",
+      "kind": "image"
+    }
+  ]
+}

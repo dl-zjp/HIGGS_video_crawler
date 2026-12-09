@@ -1,0 +1,30 @@
+{
+  "record": {
+    "id": "2f5f00b9-a423-4b88-899d-fca72ef0d415",
+    "title": "Winter Fashion in the Snowy Mountains",
+    "title_source": "generated_description_from_prompt",
+    "kind": "image",
+    "prompt": "A low-angle medium shot captures a young adult Caucasian woman standing in a snowy mountainous landscape. She is wearing a textured ensemble featuring a brown cable-knit jacket over a faux fur coat, with form-fitting leggings and fluffy knee-high boots, all in matching earthy tones. A cream knitted cap and oversized sunglasses complete the look. She stands confidently, one hand on her hip, exuding a sense of fashion-forward poise. The background displays a snow-dusted mountain under a clear, vibrant blue sky. The lighting is bright, likely natural sunlight, creating sharp, crisp highlights and shadows. The scene's color palette includes warm browns and creams, contrasted by the cool whites and blues of the snow and sky. The image has a high-resolution quality, likely captured with a modern digital camera, conveying a dynamic and adventurous mood.\nHEX VALUES: [\"#232123\", \"#e6e4e6\", \"#d9d3d4\", \"#7396be\", \"#4f7dad\", \"#4b3833\", \"#99b2d6\", \"#a96c3e\", \"#c58b5e\", \"#d2bfb5\", \"#7e492a\", \"#dcac89\", \"#b2a29c\", \"#9d8476\", \"#7a6355\"]",
+    "prompt_source": "params.prompt",
+    "input_references": [],
+    "input_note": "原始生成参数未列出参考图（文生图）；没有使用封面或成品代替 Input reference。",
+    "output_url": "https://d8j0ntlcm91z4.cloudfront.net/user_36Hwty94QweUxs82UEGsxmReIrf/hf_20260217_175012_2482b23d-7762-4366-b718-3fde133ac10e.png",
+    "source_url": "https://higgsfield.ai/publications/2f5f00b9-a423-4b88-899d-fca72ef0d415",
+    "likes": 715,
+    "views": 45703,
+    "metric_scope": "Higgsfield publication",
+    "model": "text2image_soul_v2",
+    "collected_at": "2026-11-22T09:34:03.219Z",
+    "original_prompt_excerpt": "A low-angle medium shot captures a young adult Caucasian woman standing in a snowy"
+  },
+  "folder": "C:\\Users\\张锦鹏\\Desktop\\AI视频平台爬虫结果汇总\\higgs爬虫结果\\Winter Fashion in the Snowy Mountains",
+  "downloads": [
+    {
+      "file": "C:\\Users\\张锦鹏\\Desktop\\AI视频平台爬虫结果汇总\\higgs爬虫结果\\Winter Fashion in the Snowy Mountains\\生成图片成品.png",
+      "url": "https://d8j0ntlcm91z4.cloudfront.net/user_36Hwty94QweUxs82UEGsxmReIrf/hf_20260217_175012_2482b23d-7762-4366-b718-3fde133ac10e.png",
+      "bytes": 5797250,
+      "sha256": "067edb1578fff62e4859523a862b892e94e6116005c66453fe45ae70ee509019",
+      "kind": "image"
+    }
+  ]
+}

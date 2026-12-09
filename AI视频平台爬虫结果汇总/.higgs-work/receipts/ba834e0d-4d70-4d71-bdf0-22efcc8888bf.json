@@ -1,0 +1,51 @@
+{
+  "record": {
+    "id": "ba834e0d-4d70-4d71-bdf0-22efcc8888bf",
+    "title": "Storm to Summer",
+    "kind": "video",
+    "prompt": "Creating a cinematic storm-to-summer transition using framing, masks, and a match cut.",
+    "input_references": [
+      {
+        "url": "https://static-public-media.higgsfield.ai/ai-reels-presets/5ace71ec-12d6-485e-9eb1-4c42799e77b0.mp4",
+        "role": "reference_video"
+      },
+      {
+        "url": "https://static-public-media.higgsfield.ai/ai-reels-presets/51973d90-1b85-4109-bdfd-c7ff65b5aea8.png",
+        "role": "character_image"
+      }
+    ],
+    "output_url": "https://static-public-media.higgsfield.ai/ai-reels-presets/c32a7cb5-de2e-41c2-ad89-779429d4a5fb.mp4",
+    "source_url": "https://higgsfield.ai/shorts-studio",
+    "likes": 14538,
+    "views": 436789,
+    "metric_scope": "reference_social_video",
+    "title_source": "original",
+    "reference_source_url": "https://www.instagram.com/reel/Dd4KtqrMRXr/",
+    "detail_api_url": "https://fnf-api-gw.higgsfield.ai/fnf-cms-api/ai-reels-presets/new-27-10-79-storm-to-summer",
+    "script": null
+  },
+  "folder": "C:\\Users\\张锦鹏\\Desktop\\AI视频平台爬虫结果汇总\\higgs爬虫结果\\Storm to Summer",
+  "downloads": [
+    {
+      "file": "C:\\Users\\张锦鹏\\Desktop\\AI视频平台爬虫结果汇总\\higgs爬虫结果\\Storm to Summer\\Input reference\\01_reference_video.mp4",
+      "url": "https://static-public-media.higgsfield.ai/ai-reels-presets/5ace71ec-12d6-485e-9eb1-4c42799e77b0.mp4",
+      "bytes": 5949625,
+      "sha256": "2e321d0781a96eae9897d61e4fcac493323ccb546365c588a2b7b293d42b1609",
+      "kind": "video"
+    },
+    {
+      "file": "C:\\Users\\张锦鹏\\Desktop\\AI视频平台爬虫结果汇总\\higgs爬虫结果\\Storm to Summer\\Input reference\\02_character_image.png",
+      "url": "https://static-public-media.higgsfield.ai/ai-reels-presets/51973d90-1b85-4109-bdfd-c7ff65b5aea8.png",
+      "bytes": 3410845,
+      "sha256": "8dc4f3be7112ed4837a80bf06f51fceb211fb36b3e0b1316988d97def9b4fd56",
+      "kind": "image"
+    },
+    {
+      "file": "C:\\Users\\张锦鹏\\Desktop\\AI视频平台爬虫结果汇总\\higgs爬虫结果\\Storm to Summer\\生成视频成品.mp4",
+      "url": "https://static-public-media.higgsfield.ai/ai-reels-presets/c32a7cb5-de2e-41c2-ad89-779429d4a5fb.mp4",
+      "bytes": 13850345,
+      "sha256": "30b1ae176da760d15be3f4f2fa3cc81001df9d60aa9aa59476f38968cab72a1f",
+      "kind": "video"
+    }
+  ]
+}

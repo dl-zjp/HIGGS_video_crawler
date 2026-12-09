@@ -1,0 +1,30 @@
+{
+  "record": {
+    "id": "7adefa72-f99a-4f6b-b3d2-321fc4739d10",
+    "title": "Yellow Beanie and Blue Mug Cafe Portrait",
+    "title_source": "generated_description_from_prompt",
+    "kind": "image",
+    "prompt": "Close-up side profile of a young man, seated at an outdoor café table, wearing a white oversized sweatshirt and a yellow knitted beanie, holding a bright blue ceramic mug raised to his lips. Expression is neutral and thoughtful, subtly bored. The background shows an urban sidewalk street with a small blackboard sign and plain concrete buildings—mildly messy air conditioning units and wires overhead. Lighting is hard direct on-camera flash, creating uniform brightness and a washed-out look typical of an early 2000s point-and-shoot digital snapshot. Soft, pastel-inspired color palette dominated by mellow neutrals, cobalt blue accent, and pale yellow. Candid and mundane urban moment, lo-fi 90s/2000s fashion editorial mood.",
+    "prompt_source": "params.prompt",
+    "input_references": [],
+    "input_note": "原始生成参数未列出参考图（文生图）；没有使用封面或成品代替 Input reference。",
+    "output_url": "https://d8j0ntlcm91z4.cloudfront.net/user_36Hwty94QweUxs82UEGsxmReIrf/hf_20260218_184556_0e4b2d2d-e4b7-4d49-91e8-a67ed83fb932.png",
+    "source_url": "https://higgsfield.ai/publications/7adefa72-f99a-4f6b-b3d2-321fc4739d10",
+    "likes": 912,
+    "views": 71748,
+    "metric_scope": "Higgsfield publication",
+    "model": "text2image_soul_v2",
+    "collected_at": "2026-11-22T09:34:03.219Z",
+    "original_prompt_excerpt": "Close-up side profile of a young man, seated at an outdoor café table, wearing a white"
+  },
+  "folder": "C:\\Users\\张锦鹏\\Desktop\\AI视频平台爬虫结果汇总\\higgs爬虫结果\\Yellow Beanie and Blue Mug Cafe Portrait",
+  "downloads": [
+    {
+      "file": "C:\\Users\\张锦鹏\\Desktop\\AI视频平台爬虫结果汇总\\higgs爬虫结果\\Yellow Beanie and Blue Mug Cafe Portrait\\生成图片成品.png",
+      "url": "https://d8j0ntlcm91z4.cloudfront.net/user_36Hwty94QweUxs82UEGsxmReIrf/hf_20260218_184556_0e4b2d2d-e4b7-4d49-91e8-a67ed83fb932.png",
+      "bytes": 3338945,
+      "sha256": "4e7894e091a7abda636428369bbcefa2b5b8bbdc6a434372d0719fd9106ceef0",
+      "kind": "image"
+    }
+  ]
+}

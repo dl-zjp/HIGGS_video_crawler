@@ -1,0 +1,34 @@
+{
+  "record": {
+    "id": "b450407c-efa4-4f25-8bc5-443eae5a35c3",
+    "publication_id": "7f16e274-46a9-493a-a3e4-5e1856c19805",
+    "title": "Martial Arts Fight on a Moving Train",
+    "title_source": "generated_description_from_prompt",
+    "kind": "video",
+    "prompt": "Dramatic low-angle tracking shot speeding along rain-slicked train tracks through a narrow mountain gorge. Dark rocky cliff walls rise on both sides, with overhead bridges and power lines crossing above. Moody overcast sky. The camera rushes forward at high speed. Two women — one with pink hair in all-black tactical gear, the other in a white bodysuit — fight on top of the moving train, exchanging martial arts blows as sparks fly. Dynamic action choreography, dark teal-grey color grade, cinematic speed and motion blur, sci-fi action film aesthetic.",
+    "prompt_source": "params.prompt",
+    "enhanced_prompt": null,
+    "input_references": [],
+    "input_reference_status": "No input reference URLs published in params.medias/reference_elements",
+    "input_note": "公开数据未提供可下载的 Input reference；未使用封面或成品帧替代。",
+    "output_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3AvFCf0aoS6DTSHhwoX3QgsDzIR/hf_20260331_203131_aeff7dbb-d41a-4bb9-b743-1222bbbe1b5b.mp4",
+    "source_url": "https://higgsfield.ai/publications/7f16e274-46a9-493a-a3e4-5e1856c19805",
+    "source_api": "https://fnf-api-gw.higgsfield.ai/fnf/publications/community/approved",
+    "job_set_type": "seedance_2_0",
+    "likes": 192,
+    "views": 23531,
+    "metric_scope": "Higgsfield generated video publication",
+    "popularity_rank_in_video_pool": 78,
+    "original_prompt_excerpt": "Dramatic low-angle tracking shot speeding along rain-slicked train tracks through a narrow mountain "
+  },
+  "folder": "C:\\Users\\张锦鹏\\Desktop\\AI视频平台爬虫结果汇总\\higgs爬虫结果\\Martial Arts Fight on a Moving Train",
+  "downloads": [
+    {
+      "file": "C:\\Users\\张锦鹏\\Desktop\\AI视频平台爬虫结果汇总\\higgs爬虫结果\\Martial Arts Fight on a Moving Train\\生成视频成品.mp4",
+      "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3AvFCf0aoS6DTSHhwoX3QgsDzIR/hf_20260331_203131_aeff7dbb-d41a-4bb9-b743-1222bbbe1b5b.mp4",
+      "bytes": 17476285,
+      "sha256": "24d68940e47613d00a340ceb5146b0b1e86f2d639cc75821dfd7e97d00391c88",
+      "kind": "video"
+    }
+  ]
+}

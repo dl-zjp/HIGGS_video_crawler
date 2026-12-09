@@ -1,0 +1,46 @@
+{
+  "record": {
+    "id": "816bc5fd-ea64-42ed-9c0c-d70e666a148f",
+    "publication_id": "fcbcd586-fe49-43ec-a1b0-881b0b0f8aa6",
+    "title": "Lone Fighter Surrounded in a Japanese Alley",
+    "title_source": "generated_description_from_prompt",
+    "kind": "video",
+    "prompt": "A dynamic street fight unfolds in daylight, against a backdrop of a typical Japanese alleyway—low-rise houses, hedges, and light-colored asphalt. A man in a white shirt and loose tie faces a group of men in dark suits, who attack him from all sides. He fiercely and skillfully fights them all—dodges, blocks, counterattacks, and parries, taking down his attackers one by one. The action is fast, hard-hitting, and realistic: punches, kicks, leaps, opponents sent flying, suits and hair flying, sweat splattering. Waves of attackers surge forward, and he spins and maneuvers in the center of the melee, holding his ground.\n\nThe camera is dynamic, handheld—the lively shakiness and rapid capture of movement weave and dive among the fighters, following each punch, quickly recomposing and panning to create a documentary-style action filming feel amidst the chaos. Medium and close-ups delve into the heart of the action.\n\nShot using a Panavision Millennium DXL2 camera with a Panavision G-series anamorphic widescreen lens—slight distortion, oval bokeh, shallow depth of field, no lens flare. Daylight, natural light, cinematic color grading, slight film grain. 8K. Audio: No music, only sound effects—dull thumping sounds, shouts, footsteps, the sound of asphalt rubbing, heavy breathing, the sound of clothes rustling, ambient street sounds.",
+    "prompt_source": "params.prompt",
+    "enhanced_prompt": null,
+    "input_references": [
+      {
+        "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3Bu4J9LdRqhDHpwVUmDuiPIuIy0/bc5a5b9e-554b-4269-894e-c7a53cfe3b19_resize.jpg",
+        "role": "image"
+      }
+    ],
+    "input_reference_status": "published",
+    "input_note": null,
+    "output_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3FRnqOjr7P4vUmrsWyEzZbKAqVU/77406d67-d5db-4b1d-81e2-9e0139b39249_hs_wm.mp4",
+    "source_url": "https://higgsfield.ai/publications/fcbcd586-fe49-43ec-a1b0-881b0b0f8aa6",
+    "source_api": "https://fnf-api-gw.higgsfield.ai/fnf/publications/community/approved",
+    "job_set_type": "seedance_2_5",
+    "likes": 236,
+    "views": 55947,
+    "metric_scope": "Higgsfield generated video publication",
+    "popularity_rank_in_video_pool": 49,
+    "original_prompt_excerpt": "A dynamic street fight unfolds in daylight, against a backdrop of a typical Japanese alleyway—low-ri"
+  },
+  "folder": "C:\\Users\\张锦鹏\\Desktop\\AI视频平台爬虫结果汇总\\higgs爬虫结果\\Lone Fighter Surrounded in a Japanese Alley",
+  "downloads": [
+    {
+      "file": "C:\\Users\\张锦鹏\\Desktop\\AI视频平台爬虫结果汇总\\higgs爬虫结果\\Lone Fighter Surrounded in a Japanese Alley\\Input reference\\01_image.jpg",
+      "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3Bu4J9LdRqhDHpwVUmDuiPIuIy0/bc5a5b9e-554b-4269-894e-c7a53cfe3b19_resize.jpg",
+      "bytes": 444501,
+      "sha256": "e2bff88e323930b9aaade2ac1e42ce721a2c07f8912688f1e8bfbf9fcdbc6636",
+      "kind": "image"
+    },
+    {
+      "file": "C:\\Users\\张锦鹏\\Desktop\\AI视频平台爬虫结果汇总\\higgs爬虫结果\\Lone Fighter Surrounded in a Japanese Alley\\生成视频成品.mp4",
+      "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3FRnqOjr7P4vUmrsWyEzZbKAqVU/77406d67-d5db-4b1d-81e2-9e0139b39249_hs_wm.mp4",
+      "bytes": 3329862,
+      "sha256": "1be1b31c7daa4963d85831ec79afafd77e0b887363760ca081df904af8e90df1",
+      "kind": "video"
+    }
+  ]
+}

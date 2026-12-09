@@ -1,0 +1,51 @@
+{
+  "record": {
+    "id": "d66e2b94-e8c8-4b9f-82a9-e1ba8507076f",
+    "title": "Your First Solo Weekend",
+    "kind": "video",
+    "prompt": "A personal solo-travel story: choose one weekend and one city, leave room in the itinerary, and become comfortable exploring alone.",
+    "input_references": [
+      {
+        "url": "https://static-public-media.higgsfield.ai/ai-reels-presets/03915e6e-f9ec-4395-9899-360d0d08ee6e.mp4",
+        "role": "reference_video"
+      },
+      {
+        "url": "https://static-public-media.higgsfield.ai/ai-reels-presets/9e48d14f-72c3-4981-bd50-898b8f0aec41.png",
+        "role": "character_image"
+      }
+    ],
+    "output_url": "https://static-public-media.higgsfield.ai/ai-reels-presets/885803f8-dba7-4267-85a6-fba7456d80d2.mp4",
+    "source_url": "https://higgsfield.ai/shorts-studio",
+    "likes": 264181,
+    "views": 2613222,
+    "metric_scope": "reference_social_video",
+    "title_source": "original",
+    "reference_source_url": "https://www.instagram.com/reels/DdKae1xzRao/",
+    "detail_api_url": "https://fnf-api-gw.higgsfield.ai/fnf-cms-api/ai-reels-presets/your-first-solo-weekend",
+    "script": "I almost didn't go. Nobody could come with me, so I kept waiting for someone else's calendar to clear. That's the trap, right? You save places, you say maybe next month, and next month fills up. So on Tuesday, on my phone, I picked one weekend, one city, and four things I actually wanted to do.\n\nI checked the route, booked a small place near the water, and left the rest of the plan blank. Then I got on the plane and that was the hard part, honestly. The first night felt strange. A seat at the table, nobody to turn to and say look at this.\n\nI kept checking my phone for an opinion that wasn't coming. But then it got good. I took the longer walk, sat with my coffee instead of leaving, and got ready for dinner without rushing anyone. I toasted the city alone, and it felt like a choice instead of a problem.\n\nI came home with a few good photos, one favorite memory, and the feeling that I could do it again. I'm already looking at the next one. So where would you take yourself first? One weekend, one city, nobody's calendar but yours."
+  },
+  "folder": "C:\\Users\\张锦鹏\\Desktop\\AI视频平台爬虫结果汇总\\higgs爬虫结果\\Your First Solo Weekend",
+  "downloads": [
+    {
+      "file": "C:\\Users\\张锦鹏\\Desktop\\AI视频平台爬虫结果汇总\\higgs爬虫结果\\Your First Solo Weekend\\Input reference\\01_reference_video.mp4",
+      "url": "https://static-public-media.higgsfield.ai/ai-reels-presets/03915e6e-f9ec-4395-9899-360d0d08ee6e.mp4",
+      "bytes": 7129168,
+      "sha256": "2e0881495b8be962a763263113c057ed17c2691919749f28a9b448fba62851a3",
+      "kind": "video"
+    },
+    {
+      "file": "C:\\Users\\张锦鹏\\Desktop\\AI视频平台爬虫结果汇总\\higgs爬虫结果\\Your First Solo Weekend\\Input reference\\02_character_image.png",
+      "url": "https://static-public-media.higgsfield.ai/ai-reels-presets/9e48d14f-72c3-4981-bd50-898b8f0aec41.png",
+      "bytes": 4511213,
+      "sha256": "d5400f22ad9db4b9133d2eb7adf340068c6bc70f8d7dd50774d1e59f7976200e",
+      "kind": "image"
+    },
+    {
+      "file": "C:\\Users\\张锦鹏\\Desktop\\AI视频平台爬虫结果汇总\\higgs爬虫结果\\Your First Solo Weekend\\生成视频成品.mp4",
+      "url": "https://static-public-media.higgsfield.ai/ai-reels-presets/885803f8-dba7-4267-85a6-fba7456d80d2.mp4",
+      "bytes": 31426401,
+      "sha256": "c3edd2e5be34e37770362022ec7784e098fc3914a9e75b23da235b57b47ce028",
+      "kind": "video"
+    }
+  ]
+}

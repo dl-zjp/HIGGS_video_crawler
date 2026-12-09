@@ -1,0 +1,40 @@
+{
+  "record": {
+    "id": "8c107a29-e669-45f0-a327-a68732e14899",
+    "title": "Phone Battery Habits",
+    "kind": "video",
+    "prompt": "Which everyday phone battery habits help, hurt, or make little difference.",
+    "input_references": [
+      {
+        "url": "https://static-public-media.higgsfield.ai/ai-reels-presets/583de9ee-2619-40ef-9e2f-7ea9121bfdbb.mp4",
+        "role": "reference_video"
+      }
+    ],
+    "output_url": "https://static-public-media.higgsfield.ai/ai-reels-presets/8946c8e8-8120-4cef-b734-89de37795d3f.mp4",
+    "source_url": "https://higgsfield.ai/shorts-studio",
+    "likes": 5217,
+    "views": 228766,
+    "metric_scope": "reference_social_video",
+    "title_source": "original",
+    "reference_source_url": "https://www.instagram.com/reel/DerUfgZBVZQ/",
+    "detail_api_url": "https://fnf-api-gw.higgsfield.ai/fnf-cms-api/ai-reels-presets/new-27-10-89-phone-battery-habits",
+    "script": null
+  },
+  "folder": "C:\\Users\\张锦鹏\\Desktop\\AI视频平台爬虫结果汇总\\higgs爬虫结果\\Phone Battery Habits",
+  "downloads": [
+    {
+      "file": "C:\\Users\\张锦鹏\\Desktop\\AI视频平台爬虫结果汇总\\higgs爬虫结果\\Phone Battery Habits\\Input reference\\01_reference_video.mp4",
+      "url": "https://static-public-media.higgsfield.ai/ai-reels-presets/583de9ee-2619-40ef-9e2f-7ea9121bfdbb.mp4",
+      "bytes": 4987867,
+      "sha256": "004902edb6ebd9658dca5587ef7eed8a0dd0db4d2c53ae3d748808bebabd2c4e",
+      "kind": "video"
+    },
+    {
+      "file": "C:\\Users\\张锦鹏\\Desktop\\AI视频平台爬虫结果汇总\\higgs爬虫结果\\Phone Battery Habits\\生成视频成品.mp4",
+      "url": "https://static-public-media.higgsfield.ai/ai-reels-presets/8946c8e8-8120-4cef-b734-89de37795d3f.mp4",
+      "bytes": 15714538,
+      "sha256": "f2cc70c9a178551458700afd7f65880bddc3e0ffc8c92ecd17d6a94af306bbe4",
+      "kind": "video"
+    }
+  ]
+}

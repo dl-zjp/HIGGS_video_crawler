@@ -1,0 +1,51 @@
+{
+  "record": {
+    "id": "2f6a2299-6b02-4f9f-b56c-907554e1093e",
+    "title": "One Hour of Focus",
+    "kind": "video",
+    "prompt": "Stopping doomscrolling and reclaiming one focused hour without your phone.",
+    "input_references": [
+      {
+        "url": "https://static-public-media.higgsfield.ai/ai-reels-presets/4b80e783-2567-4c08-93e4-e74bfd6748ed.mp4",
+        "role": "reference_video"
+      },
+      {
+        "url": "https://static-public-media.higgsfield.ai/ai-reels-presets/4de066fc-2560-4bb2-b1af-3efc47988ab5.png",
+        "role": "character_image"
+      }
+    ],
+    "output_url": "https://static-public-media.higgsfield.ai/ai-reels-presets/747273a8-42c8-4f09-8ead-a75d5974bfdf.mp4",
+    "source_url": "https://higgsfield.ai/shorts-studio",
+    "likes": 6662,
+    "views": 79323,
+    "metric_scope": "reference_social_video",
+    "title_source": "original",
+    "reference_source_url": "https://www.instagram.com/reel/Dec0iaURLpD/",
+    "detail_api_url": "https://fnf-api-gw.higgsfield.ai/fnf-cms-api/ai-reels-presets/new-27-10-107-one-hour-of-focus",
+    "script": null
+  },
+  "folder": "C:\\Users\\张锦鹏\\Desktop\\AI视频平台爬虫结果汇总\\higgs爬虫结果\\One Hour of Focus",
+  "downloads": [
+    {
+      "file": "C:\\Users\\张锦鹏\\Desktop\\AI视频平台爬虫结果汇总\\higgs爬虫结果\\One Hour of Focus\\Input reference\\01_reference_video.mp4",
+      "url": "https://static-public-media.higgsfield.ai/ai-reels-presets/4b80e783-2567-4c08-93e4-e74bfd6748ed.mp4",
+      "bytes": 10327767,
+      "sha256": "364fa4e8279084bd76338da042c1f4f5306cc5f78fa3e4ceeecb39c054bc2ace",
+      "kind": "video"
+    },
+    {
+      "file": "C:\\Users\\张锦鹏\\Desktop\\AI视频平台爬虫结果汇总\\higgs爬虫结果\\One Hour of Focus\\Input reference\\02_character_image.png",
+      "url": "https://static-public-media.higgsfield.ai/ai-reels-presets/4de066fc-2560-4bb2-b1af-3efc47988ab5.png",
+      "bytes": 3145952,
+      "sha256": "96096324ee8ada45dc02a3ff6e24a0df505af3917110a1b5282efc6b015a441b",
+      "kind": "image"
+    },
+    {
+      "file": "C:\\Users\\张锦鹏\\Desktop\\AI视频平台爬虫结果汇总\\higgs爬虫结果\\One Hour of Focus\\生成视频成品.mp4",
+      "url": "https://static-public-media.higgsfield.ai/ai-reels-presets/747273a8-42c8-4f09-8ead-a75d5974bfdf.mp4",
+      "bytes": 15788405,
+      "sha256": "91b0802c2ab587608fe833b5f6ffd411b98d278982a732d0afcb54e5f5016654",
+      "kind": "video"
+    }
+  ]
+}

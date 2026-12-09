@@ -1,0 +1,46 @@
+{
+  "record": {
+    "id": "e674bc76-e8c5-4099-bd5c-f871a9345cda",
+    "publication_id": "61c93124-57cd-46b5-8162-eee579f0e644",
+    "title": "Dropped Ice Cream Sparks Laughter in Tokyo",
+    "title_source": "generated_description_from_prompt",
+    "kind": "video",
+    "prompt": "CAMERA: slow tracking shot moving backwards, holding a constant medium framing (waist-up) as she walks toward the lens down the middle of a Tokyo street. Smooth gimbal glide, one unbroken take, no cuts. Focus stays locked on her face and upper body for the entire 15 seconds — it never racks away to the ice cream or the background.\nA young East Asian woman with orange-copper shaggy hair and blunt bangs, bright cyan beanie with a white star graphic, heavy blush across her cheeks and nose, bleached blonde brows, grey layered oversized tee with a purple spray-paint graphic over a long-sleeve, baggy camo cargo pants covered in neon graffiti print, two plush teddy bear charms (one blue, one brown) clipped to her belt loops, red-and-white sneakers with lilac laces. Loose confident stride.\nBeat 1 (0–3s): she walks casually, holding a soft-serve ice cream cone up near her face, licking it, eyes half-lidded and unbothered.\nBeat 2 (at 3s): the scoop slips off and drops out of frame — she freezes mid-step, mouth open, staring down at the empty cone in her hand, a beat of pure disbelief.\nBeat 3 (4–8s): she bursts into genuine loud laughter, head tipping back, eyes squeezing shut, shoulders shaking.\nBeat 4 (8–10s): still laughing, she tosses the empty cone away with a careless flick of her wrist, out of frame.\nBeat 5 (10–15s): she wipes her eye with her wrist, shakes her head, keeps walking toward camera, laughter fading into a wide grin, hands sliding into her pockets.\nSetting: the middle of central Tokyo — Shibuya-style street, dense neon signage and Japanese kanji billboards, crosswalk, blurred crowds and traffic behind her, all heavily defocused.\nShot on ARRI Alexa 65 with anamorphic lens at f/1.6 — very shallow depth of field, creamy oval bokeh, horizontal blue lens flares, anamorphic edge distortion, fine 65mm grain. Soft overcast daylight with neon spill, punchy saturated color grade, photorealistic live-action.\nNegative: focus pull to background, focus on ice cream, static camera, shaky handheld, wide shot, sharp background, cuts, cartoon, CGI plastic look, distorted hands, extra fingers, deformed mouth, text overlay, watermark.",
+    "prompt_source": "params.prompt",
+    "enhanced_prompt": null,
+    "input_references": [
+      {
+        "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3HrUZEqvogBOowmw1C0BIb3oNDN/1b408d89-4f98-4981-a9a7-9fff3263af39.png",
+        "role": "image"
+      }
+    ],
+    "input_reference_status": "published",
+    "input_note": null,
+    "output_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3HrUZEqvogBOowmw1C0BIb3oNDN/hf_20260814_040418_e674bc76-e8c5-4099-bd5c-f871a9345cda_wm3.mp4",
+    "source_url": "https://higgsfield.ai/publications/61c93124-57cd-46b5-8162-eee579f0e644",
+    "source_api": "https://fnf-api-gw.higgsfield.ai/fnf/publications/community/approved",
+    "job_set_type": "seedance_2_5",
+    "likes": 165,
+    "views": 39739,
+    "metric_scope": "Higgsfield generated video publication",
+    "popularity_rank_in_video_pool": 69,
+    "original_prompt_excerpt": "CAMERA: slow tracking shot moving backwards, holding a constant medium framing (waist-up) as she wal"
+  },
+  "folder": "C:\\Users\\张锦鹏\\Desktop\\AI视频平台爬虫结果汇总\\higgs爬虫结果\\Dropped Ice Cream Sparks Laughter in Tokyo",
+  "downloads": [
+    {
+      "file": "C:\\Users\\张锦鹏\\Desktop\\AI视频平台爬虫结果汇总\\higgs爬虫结果\\Dropped Ice Cream Sparks Laughter in Tokyo\\Input reference\\01_image.png",
+      "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3HrUZEqvogBOowmw1C0BIb3oNDN/1b408d89-4f98-4981-a9a7-9fff3263af39.png",
+      "bytes": 1750545,
+      "sha256": "3c31845f7e79e4e3bddf88d78f02ad793a2d182904e356e3255ba27bea9ae1c0",
+      "kind": "image"
+    },
+    {
+      "file": "C:\\Users\\张锦鹏\\Desktop\\AI视频平台爬虫结果汇总\\higgs爬虫结果\\Dropped Ice Cream Sparks Laughter in Tokyo\\生成视频成品.mp4",
+      "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3HrUZEqvogBOowmw1C0BIb3oNDN/hf_20260814_040418_e674bc76-e8c5-4099-bd5c-f871a9345cda_wm3.mp4",
+      "bytes": 10320326,
+      "sha256": "c1e2b5dad37143e376addc0d9216b4f0dd1474cd54b294708fdc1f8b380a049a",
+      "kind": "video"
+    }
+  ]
+}

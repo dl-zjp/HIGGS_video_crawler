@@ -1,0 +1,68 @@
+{
+  "record": {
+    "id": "a60ef591-46a4-49a2-b01a-607dad928ede",
+    "publication_id": "37d1961f-d4ca-4af1-83d0-21bce4f11bf0",
+    "title": "Brooklyn Grocery Walk in One Continuous Take",
+    "title_source": "generated_description_from_prompt",
+    "kind": "video",
+    "prompt": "Cinematic shot in continuous motion, captured in ONE unbroken take — no cuts, no transitions, no editing whatsoever, a single continuous camera from start to finish.\n\nThe girl from <<<5cbfc1ae-3348-41f4-8153-30d5543ef018>>> is walking straight ahead along the wide stone-slab sidewalk of a quiet Brooklyn brownstone street, location <<<fd200adc-9037-46a7-b0e5-326d028875d4>>> — a row of red-brick brownstone townhouses with tall front stoops and black wrought-iron railings, cast-iron fences overgrown with ivy, cars parked along the curb, old plane trees forming a green canopy over the sidewalk, soft warm daylight filtering through the leaves with dappled light and shadow on the pavement, a fire hydrant at the curb, cracked stone sidewalk slabs, a couple of distant pedestrians far down the street. With one arm she hugs a kraft paper grocery bag with the groceries from <<<b7e7edc7-3c58-455f-a5bf-bcf96134d6ff>>> sticking out — a baguette, green lettuce, carrots, a bunch of basil, a bottle of milk, a jar of honey. In her other hand she holds an iPhone 17 Pro, glancing at the screen as she walks.\n\nACTION: she simply walks forward at a calm, even pace, straight along the sidewalk — nothing else happens. Natural gait with real weight transfer, heel to toe, hips and shoulders working, hair swaying slightly with each step, the paper bag shifting a little in her arm, the groceries rocking inside it, her thumb occasionally moving on the phone screen. Her expression is relaxed and unbothered, eyes mostly on the screen, once or twice lifting to look ahead. Dappled light slides across her face and over the stone slabs at her feet as she passes under the plane trees.\n\nCAMERA: one smooth continuous move. The camera films her in a medium shot from a 3/4 front-side angle, tracking backward at exactly her walking speed, holding a constant distance and a constant frame — steady, level horizon, gentle organic float. No zoom: the focal length is fixed, a prime lens, framing never changes through cropping. The camera drifts slowly from the left front quarter toward center-front and back again across the shot, staying ahead of her the entire time.\n\nTECHNIQUE: shot on a Panavision Millennium DXL2 camera with Panavision C, G and T series anamorphic prime lenses — slight anamorphic distortion at the frame edges, oval bokeh, shallow depth of field, no flares, no horizontal streaks, no lens flare. Soft warm daylight through the foliage, cinematic color grade, subtle film grain. 8K.\n\nSOUND: no music, SFX only — footsteps on stone slabs, rustling leaves, quiet breathing, the soft creak of the paper bag, a muffled city hum in the distance, birds.\n\nNegative locks: no cuts or transitions, no zoom, no digital punch-in, the frame never tilts or flips, the horizon is always level; she does not fall, does not stop, does not turn around, does not drop anything; no second character, no text or titles.",
+    "prompt_source": "params.prompt",
+    "enhanced_prompt": null,
+    "input_references": [
+      {
+        "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3H8EAjd4lvlOfCDCxt4J3ZVPr1c/2e159027-b463-4912-ae04-0bd58de4dce9.png",
+        "role": "reference_element"
+      },
+      {
+        "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3H8EAjd4lvlOfCDCxt4J3ZVPr1c/5b5b93eb-dc81-4b61-8647-394dcd653022.png",
+        "role": "reference_element"
+      },
+      {
+        "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3H8EAjd4lvlOfCDCxt4J3ZVPr1c/1d881222-e1df-41db-8a9b-a41d848b8f2b.png",
+        "role": "reference_element"
+      }
+    ],
+    "input_reference_status": "published",
+    "input_note": null,
+    "output_url": "https://d8j0ntlcm91z4.cloudfront.net/user_2urRVI1bCfxGUsP28tBUphocCbh/507bc86d-a335-48fb-8732-06695a749350_hs_wm.mp4",
+    "source_url": "https://higgsfield.ai/publications/37d1961f-d4ca-4af1-83d0-21bce4f11bf0",
+    "source_api": "https://fnf-api-gw.higgsfield.ai/fnf/publications/community/approved",
+    "job_set_type": "seedance_2_5",
+    "likes": 293,
+    "views": 56763,
+    "metric_scope": "Higgsfield generated video publication",
+    "popularity_rank_in_video_pool": 43,
+    "original_prompt_excerpt": "Cinematic shot in continuous motion, captured in ONE unbroken take — no cuts, no transitions, no edi"
+  },
+  "folder": "C:\\Users\\张锦鹏\\Desktop\\AI视频平台爬虫结果汇总\\higgs爬虫结果\\Brooklyn Grocery Walk in One Continuous Take",
+  "downloads": [
+    {
+      "file": "C:\\Users\\张锦鹏\\Desktop\\AI视频平台爬虫结果汇总\\higgs爬虫结果\\Brooklyn Grocery Walk in One Continuous Take\\Input reference\\01_reference_element.png",
+      "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3H8EAjd4lvlOfCDCxt4J3ZVPr1c/2e159027-b463-4912-ae04-0bd58de4dce9.png",
+      "bytes": 13969849,
+      "sha256": "9307809d07d059d6a0d01a3a9e8f4e56766a46486d8dcd6f9f85ef7aec41f682",
+      "kind": "image"
+    },
+    {
+      "file": "C:\\Users\\张锦鹏\\Desktop\\AI视频平台爬虫结果汇总\\higgs爬虫结果\\Brooklyn Grocery Walk in One Continuous Take\\Input reference\\02_reference_element.png",
+      "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3H8EAjd4lvlOfCDCxt4J3ZVPr1c/5b5b93eb-dc81-4b61-8647-394dcd653022.png",
+      "bytes": 4939317,
+      "sha256": "a979d30913835fc5fa001f2d4d4f08f5449e43d89a3c7e2d53a80b92d57c323e",
+      "kind": "image"
+    },
+    {
+      "file": "C:\\Users\\张锦鹏\\Desktop\\AI视频平台爬虫结果汇总\\higgs爬虫结果\\Brooklyn Grocery Walk in One Continuous Take\\Input reference\\03_reference_element.png",
+      "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3H8EAjd4lvlOfCDCxt4J3ZVPr1c/1d881222-e1df-41db-8a9b-a41d848b8f2b.png",
+      "bytes": 3561220,
+      "sha256": "a55953a7ef38df85ccdadf99bbabfc628ec9c8f3deda63f5a3c900674ac1d506",
+      "kind": "image"
+    },
+    {
+      "file": "C:\\Users\\张锦鹏\\Desktop\\AI视频平台爬虫结果汇总\\higgs爬虫结果\\Brooklyn Grocery Walk in One Continuous Take\\生成视频成品.mp4",
+      "url": "https://d8j0ntlcm91z4.cloudfront.net/user_2urRVI1bCfxGUsP28tBUphocCbh/507bc86d-a335-48fb-8732-06695a749350_hs_wm.mp4",
+      "bytes": 2821617,
+      "sha256": "c6ff9538c8d4daf0f4373ca53c47e46c6595113e59d79cb820fcabfac0528de6",
+      "kind": "video"
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "record": {
+    "id": "d65ebc21-7309-4822-8489-0e4aea0c3ad1",
+    "title": "A candid street portrait of a young woman in open space under bold daylight, standing on",
+    "title_source": "prompt_excerpt",
+    "kind": "image",
+    "prompt": "A candid street portrait of a young woman in open space under bold daylight, standing on a sunlit city sidewalk with faint crosswalk paint and scattered asphalt grit, head slightly turned and eyes naturally squinting from the sun, jawline caught by side-light and direct on-camera flash, casual low-rise denim and snug pastel tank top, soft windblown hair, relaxed posture and playful energy, point-and-shoot wide angle shot from close range in the street, blue sky overhead and urban edges in the background, deep sidewalk shadow and flash fill highlights on her skin, slight film grain and blue-red color pop, bold Y2K daylight flash street-style portrait energy.",
+    "prompt_source": "params.prompt",
+    "input_references": [],
+    "input_note": "原始生成参数未列出参考图（文生图）；没有使用封面或成品代替 Input reference。",
+    "output_url": "https://d8j0ntlcm91z4.cloudfront.net/user_35h9Zqn0Bk5qurQOPUM7laOSfXO/hf_20260218_164027_da6e0b74-2c5d-404c-9cf5-30ba1933cfcc.png",
+    "source_url": "https://higgsfield.ai/publications/d65ebc21-7309-4822-8489-0e4aea0c3ad1",
+    "likes": 724,
+    "views": 35112,
+    "metric_scope": "Higgsfield publication",
+    "model": "text2image_soul_v2",
+    "collected_at": "2026-11-22T09:34:03.219Z",
+    "original_prompt_excerpt": "A candid street portrait of a young woman in open space under bold daylight, standing on"
+  },
+  "folder": "C:\\Users\\张锦鹏\\Desktop\\AI视频平台爬虫结果汇总\\higgs爬虫结果\\A candid street portrait of a young woman in open space under bold daylight, standing on",
+  "downloads": [
+    {
+      "file": "C:\\Users\\张锦鹏\\Desktop\\AI视频平台爬虫结果汇总\\higgs爬虫结果\\A candid street portrait of a young woman in open space under bold daylight, standing on\\生成图片成品.png",
+      "url": "https://d8j0ntlcm91z4.cloudfront.net/user_35h9Zqn0Bk5qurQOPUM7laOSfXO/hf_20260218_164027_da6e0b74-2c5d-404c-9cf5-30ba1933cfcc.png",
+      "bytes": 4720636,
+      "sha256": "0ba6faabd3694a3eeb34fbf5832d0901ba94d75350568483c5b8400486b9e813",
+      "kind": "image"
+    }
+  ]
+}

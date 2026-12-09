@@ -1,0 +1,57 @@
+{
+  "record": {
+    "id": "3ab96fbf-b3d9-47c9-94a0-ef9f0d53d977",
+    "publication_id": "6b8fed5d-2fb4-4e13-b308-0555a4806077",
+    "title": "Seaside Reggaeton Festival with Tropical Stage",
+    "title_source": "generated_description_from_prompt",
+    "kind": "video",
+    "prompt": "Scene: Massive seaside Latin music festival, sunny summer afternoon — azure sky, turquoise sea, palm silhouettes on the horizon, 100,000+ spectators in bright colors stretching to the coastline. A male and female reggaeton singer perform on a giant tropical main stage. Multi-shot, fast-paced, hard-cut sequence emphasizing epic scale and summer heat.\n\nReference Locks:\n\nFemale singer (@image_2): Long sun-lit deep caramel curls, bronze skin, large gold hoops, bright orange satin halter top, white low-waist cargo pants with gold chain belt, layered gold coin-pendant necklace, gold bracelets/waist chain, black wired mic. 100% match to reference.\nMale singer (@image_1): Short dark hair, faded sideburns, trimmed beard, open turquoise tropical-print silk shirt over white vest, beige linen wide-leg trousers with woven belt, matching gold coin necklace, gold watch/ring, amber sunglasses, black mic. 100% match to reference.\n\nLocation: Multi-layered steel tower stage with tropical foliage, reflective steel frame. Central LED screen (~30m) shows bright abstract tropical colors (orange/turquoise/sunset pink); two secondary LED towers flank it. Extended platform runs into the crowd. Foreground: platform, CO2 jets, ribbon cannons. Midground: performers. Background: LED wall, blue sky, distant sea/palms. Fan-shaped crowd in bright summer clothing waving hats, towels, flags.\n\nFirst Frame: High-speed FPV shot skimming over the crowd toward the stage — no static or slow-motion buildup. Female singer stage-left, male stage-right, both at the platform's end, facing the crowd, moving to the reggae beat.\n\nFormat: Hard cuts only, no fades/dissolves, real-time speed throughout.\n\nShot 1 — Explosive Opening: FPV (107°) rockets over the crowd's heads toward the stage, passing hats and towels, sun flaring on the lens. As it reaches the singers, CO2 jets erupt in white plumes and orange/turquoise smoke grenades burst simultaneously.\nHard Cut\nShot 2 — Female Close-up: 29° portrait — she sings into the mic, fierce gaze at camera, curls whipping in the sea breeze, jewelry glinting, hips swaying against a soft-focus crowd and smoke backdrop.\nHard Cut\nShot 3 — Epic Reverse: 84° wide, high angle from behind both singers — arms raised, backs to camera, facing the endless crowd, flags waving, blue sky, shimmering sea beyond.\nHard Cut\nShot 4 — Male Close-up: 29° — he sings one-handed on the mic, shirt fluttering with highlights, other hand waving confidently to the crowd, relaxed smile.\nHard Cut\nShot 5 — Duet Dance: 47° medium shot from the platform front — the two face each other, dancing in sync, sharp sunlit shadows, camera panning gently with the beat.\nHard Cut\nShot 6 — Aerial Surround: Drone (107°) arcs around the full stage tower — sunlight, vapor columns, colored smoke, the crowd, and the turquoise sea beyond.\nHard Cut\nShot 7 — Crowd Interlude: Handheld 47° through the audience — people singing, jumping, riding shoulders with flags; water-spray guns catch golden light with slight flare.\nHard Cut\nShot 8 — Climax: 107° frontal wide — singers back-to-back center-stage, arms raised, as golden ribbon cannons fire CO2 columns skyward; gold/orange confetti fills the frame against blue sky, drifting down over the crowd.\nHard Cut\nShot 9 — Closing: Rapid pull-back to super-high aerial view — full stage, falling confetti, the colorful crowd to the coastline, turquoise sea, swaying palms.\n\nPhysics: Realistic weight in all movement — heel strikes, weight shifts, hip inertia in dance; delayed inertial swing in hair and chains; silk sways with wind/motion; flags and towels flutter; confetti falls under gravity, dispersed by breeze; CO2 disperses quickly; water follows parabolic arcs; mic cables drag with movement. No floating or teleporting figures.\n\nLighting: Intense late-midday tropical sun from upper right, sharp defined shadows. LED screen adds orange-cyan ambient glow against sunlight. CO2/confetti catch bright highlights; sea shimmers; sky is deep clear blue. Exposure keyed to sunlight — bright, not blown out; bronzed skin glowing. Saturated, vibrant color, sharp subjects, creamy blurred backgrounds — top-tier daytime festival look.\n\nAudio: High-energy reggae — dembow beat, heavy bass, Latin percussion syncopation, 100,000-person cheers/sing-along, CO2 hiss, confetti cannon bursts. Singers perform in sync with the music; no dialogue, no subtitles.\n\nPositive Lock: Only the two named singers appear on stage — no other performers or dancers. Faces, hair, clothing, and accessories 100% locked to reference images throughout, no drift. No brand logos, printed text, or cross ornaments. No on-screen text, logos, watermarks, or UI elements.",
+    "prompt_source": "params.prompt",
+    "enhanced_prompt": null,
+    "input_references": [
+      {
+        "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3FDrk2xCynoyTb5RML4Rn1NhZD8/0db241a4-db4c-4d52-af4b-cc213571981d.png",
+        "role": "image"
+      },
+      {
+        "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3FDrk2xCynoyTb5RML4Rn1NhZD8/dca36300-8133-4b98-b300-d2c3268ab246.png",
+        "role": "image"
+      }
+    ],
+    "input_reference_status": "published",
+    "input_note": null,
+    "output_url": "https://d8j0ntlcm91z4.cloudfront.net/user_31pJJCbFi9TDUg1r2uM3IJ1jDUj/4ee20e9e-cd29-4539-b49d-92e28837157a_hs_wm.mp4",
+    "source_url": "https://higgsfield.ai/publications/6b8fed5d-2fb4-4e13-b308-0555a4806077",
+    "source_api": "https://fnf-api-gw.higgsfield.ai/fnf/publications/community/approved",
+    "job_set_type": "seedance_2_5",
+    "likes": 171,
+    "views": 27426,
+    "metric_scope": "Higgsfield generated video publication",
+    "popularity_rank_in_video_pool": 76,
+    "original_prompt_excerpt": "Scene: Massive seaside Latin music festival, sunny summer afternoon — azure sky, turquoise sea, palm"
+  },
+  "folder": "C:\\Users\\张锦鹏\\Desktop\\AI视频平台爬虫结果汇总\\higgs爬虫结果\\Seaside Reggaeton Festival with Tropical Stage",
+  "downloads": [
+    {
+      "file": "C:\\Users\\张锦鹏\\Desktop\\AI视频平台爬虫结果汇总\\higgs爬虫结果\\Seaside Reggaeton Festival with Tropical Stage\\Input reference\\01_image.png",
+      "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3FDrk2xCynoyTb5RML4Rn1NhZD8/0db241a4-db4c-4d52-af4b-cc213571981d.png",
+      "bytes": 5361770,
+      "sha256": "a7f46d1ad899edf3735909dc03e00d4ab28b81191744532a771f5053960fc047",
+      "kind": "image"
+    },
+    {
+      "file": "C:\\Users\\张锦鹏\\Desktop\\AI视频平台爬虫结果汇总\\higgs爬虫结果\\Seaside Reggaeton Festival with Tropical Stage\\Input reference\\02_image.png",
+      "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3FDrk2xCynoyTb5RML4Rn1NhZD8/dca36300-8133-4b98-b300-d2c3268ab246.png",
+      "bytes": 5158253,
+      "sha256": "5d3958cfdf0a588ee81912b92776000c443ae968be5722b9f756a3879a5dd52e",
+      "kind": "image"
+    },
+    {
+      "file": "C:\\Users\\张锦鹏\\Desktop\\AI视频平台爬虫结果汇总\\higgs爬虫结果\\Seaside Reggaeton Festival with Tropical Stage\\生成视频成品.mp4",
+      "url": "https://d8j0ntlcm91z4.cloudfront.net/user_31pJJCbFi9TDUg1r2uM3IJ1jDUj/4ee20e9e-cd29-4539-b49d-92e28837157a_hs_wm.mp4",
+      "bytes": 18661043,
+      "sha256": "353f1ec704e7777bad2b680bf6855dc850868d744a6c2c9171035f0c112479e6",
+      "kind": "video"
+    }
+  ]
+}

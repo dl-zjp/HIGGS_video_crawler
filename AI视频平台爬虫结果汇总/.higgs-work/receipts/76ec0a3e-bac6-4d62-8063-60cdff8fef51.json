@@ -1,0 +1,51 @@
+{
+  "record": {
+    "id": "76ec0a3e-bac6-4d62-8063-60cdff8fef51",
+    "title": "Build Your Keyboard",
+    "kind": "video",
+    "prompt": "Designing a custom mechanical keyboard by choosing colors, parts, and the right sound profile.",
+    "input_references": [
+      {
+        "url": "https://static-public-media.higgsfield.ai/ai-reels-presets/760fe3e0-d76f-4c2e-9d97-ebbd565b8d8d.mp4",
+        "role": "reference_video"
+      },
+      {
+        "url": "https://static-public-media.higgsfield.ai/ai-reels-presets/7ec00a94-58b9-4ac0-bd7d-b3c91f5da788.png",
+        "role": "character_image"
+      }
+    ],
+    "output_url": "https://static-public-media.higgsfield.ai/ai-reels-presets/5abd9b16-d7af-41e8-8a5e-b0c4fa0511f9.mp4",
+    "source_url": "https://higgsfield.ai/shorts-studio",
+    "likes": 1298,
+    "views": 118414,
+    "metric_scope": "reference_social_video",
+    "title_source": "original",
+    "reference_source_url": "https://www.instagram.com/reel/DeHPI4xTN8c/",
+    "detail_api_url": "https://fnf-api-gw.higgsfield.ai/fnf-cms-api/ai-reels-presets/new-27-10-82-build-your-keyboard",
+    "script": null
+  },
+  "folder": "C:\\Users\\张锦鹏\\Desktop\\AI视频平台爬虫结果汇总\\higgs爬虫结果\\Build Your Keyboard",
+  "downloads": [
+    {
+      "file": "C:\\Users\\张锦鹏\\Desktop\\AI视频平台爬虫结果汇总\\higgs爬虫结果\\Build Your Keyboard\\Input reference\\01_reference_video.mp4",
+      "url": "https://static-public-media.higgsfield.ai/ai-reels-presets/760fe3e0-d76f-4c2e-9d97-ebbd565b8d8d.mp4",
+      "bytes": 8580344,
+      "sha256": "b4a17faee43b01e0fa4e0517006f3e6afcd1c02aa8f3ec52245e6af7b79781f8",
+      "kind": "video"
+    },
+    {
+      "file": "C:\\Users\\张锦鹏\\Desktop\\AI视频平台爬虫结果汇总\\higgs爬虫结果\\Build Your Keyboard\\Input reference\\02_character_image.png",
+      "url": "https://static-public-media.higgsfield.ai/ai-reels-presets/7ec00a94-58b9-4ac0-bd7d-b3c91f5da788.png",
+      "bytes": 3165738,
+      "sha256": "56e1503df6849aa7c95b868b75116893a4d86021edc85bb4b3f7ae6248ef35e6",
+      "kind": "image"
+    },
+    {
+      "file": "C:\\Users\\张锦鹏\\Desktop\\AI视频平台爬虫结果汇总\\higgs爬虫结果\\Build Your Keyboard\\生成视频成品.mp4",
+      "url": "https://static-public-media.higgsfield.ai/ai-reels-presets/5abd9b16-d7af-41e8-8a5e-b0c4fa0511f9.mp4",
+      "bytes": 15595091,
+      "sha256": "0d2d406f2245855b42e9cdb9e6c212d590e9e844b3771a08f203267f0d412662",
+      "kind": "video"
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "record": {
+    "id": "e32de215-055e-4ea0-8900-75010040ec06",
+    "title": "Supermarket Bouquet Upgrade",
+    "kind": "video",
+    "prompt": "Transform supermarket flowers into a thoughtful bouquet by cutting stems at an angle, arranging a rounded shape, and adding greenery.",
+    "input_references": [
+      {
+        "url": "https://static-public-media.higgsfield.ai/ai-reels-presets/6a7703b6-f8e8-4ea3-af8e-7e4e894bc8f4.mp4",
+        "role": "reference_video"
+      },
+      {
+        "url": "https://static-public-media.higgsfield.ai/ai-reels-presets/30063554-0c6f-4f5a-b52d-4ecb8ec13755.png",
+        "role": "character_image"
+      }
+    ],
+    "output_url": "https://static-public-media.higgsfield.ai/ai-reels-presets/2fc0f210-12c3-45ea-b654-1fe8cb37689b.mp4",
+    "source_url": "https://higgsfield.ai/shorts-studio",
+    "likes": 28724,
+    "views": 532664,
+    "metric_scope": "reference_social_video",
+    "title_source": "original",
+    "reference_source_url": "https://www.instagram.com/reels/DZOe04cJdw_/",
+    "detail_api_url": "https://fnf-api-gw.higgsfield.ai/fnf-cms-api/ai-reels-presets/supermarket-bouquet-upgrade",
+    "script": "Did you notice how expensive this bouquet looks? It's from the supermarket. $10. Straight out of the plastic, honestly, it looks a little boring. Same flowers, same price, it just doesn't look like money yet. An easy way to make cheap flowers look expensive is three florist tricks.\n\nCut every stem at an angle, not straight across, so more of the stem sits in water and the flowers drink properly and hold up longer. Then don't bundle them like a broom. Add one stem at a time, turning the bunch as you go, so it opens into a dome and every flower gets room.\n\nAnd mix in greenery, eucalyptus, or anything leafy because bare flowers and cellophane read as a grocery purchase, and greenery is what turns it into a bouquet. That's the whole difference. A bouquet like this looks way more thoughtful than anything sitting on the shelf, which makes people feel special, and it gets you more compliments than the same stems ever did in their plastic.\n\nThis is one of the tricks that made me stop overpaying for flowers. Follow for the next part of this series, comment flowers, and I'll send you the free bouquet guide."
+  },
+  "folder": "C:\\Users\\张锦鹏\\Desktop\\AI视频平台爬虫结果汇总\\higgs爬虫结果\\Supermarket Bouquet Upgrade",
+  "downloads": [
+    {
+      "file": "C:\\Users\\张锦鹏\\Desktop\\AI视频平台爬虫结果汇总\\higgs爬虫结果\\Supermarket Bouquet Upgrade\\Input reference\\01_reference_video.mp4",
+      "url": "https://static-public-media.higgsfield.ai/ai-reels-presets/6a7703b6-f8e8-4ea3-af8e-7e4e894bc8f4.mp4",
+      "bytes": 8764611,
+      "sha256": "95da19f973070ce0cd233b11bc79ff693092870da80c59d0ed428ae35e91398a",
+      "kind": "video"
+    },
+    {
+      "file": "C:\\Users\\张锦鹏\\Desktop\\AI视频平台爬虫结果汇总\\higgs爬虫结果\\Supermarket Bouquet Upgrade\\Input reference\\02_character_image.png",
+      "url": "https://static-public-media.higgsfield.ai/ai-reels-presets/30063554-0c6f-4f5a-b52d-4ecb8ec13755.png",
+      "bytes": 4485103,
+      "sha256": "6287ca19bef09ccb664571a27a6c9957d16aa2637403e4520af52c12222ee065",
+      "kind": "image"
+    },
+    {
+      "file": "C:\\Users\\张锦鹏\\Desktop\\AI视频平台爬虫结果汇总\\higgs爬虫结果\\Supermarket Bouquet Upgrade\\生成视频成品.mp4",
+      "url": "https://static-public-media.higgsfield.ai/ai-reels-presets/2fc0f210-12c3-45ea-b654-1fe8cb37689b.mp4",
+      "bytes": 66832068,
+      "sha256": "cbaa047b78255d11e3c857af37b4e87f9902266342ebdbeca8ddf0005a14772b",
+      "kind": "video"
+    }
+  ]
+}

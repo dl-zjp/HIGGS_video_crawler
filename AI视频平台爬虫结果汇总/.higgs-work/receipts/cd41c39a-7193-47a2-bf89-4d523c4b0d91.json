@@ -1,0 +1,51 @@
+{
+  "record": {
+    "id": "cd41c39a-7193-47a2-bf89-4d523c4b0d91",
+    "title": "Faceless Content Page",
+    "kind": "video",
+    "prompt": "Building a faceless social media page with AI content, reusable templates, and vertical videos.",
+    "input_references": [
+      {
+        "url": "https://static-public-media.higgsfield.ai/ai-reels-presets/4c7c2fc3-748e-4f68-95c1-ddc91e418783.mp4",
+        "role": "reference_video"
+      },
+      {
+        "url": "https://static-public-media.higgsfield.ai/ai-reels-presets/3ceb6ff8-2076-41ff-a76a-025c29f31114.png",
+        "role": "character_image"
+      }
+    ],
+    "output_url": "https://static-public-media.higgsfield.ai/ai-reels-presets/35551a5a-bfa3-46b2-9b67-5824158497ff.mp4",
+    "source_url": "https://higgsfield.ai/shorts-studio",
+    "likes": 804,
+    "views": 89714,
+    "metric_scope": "reference_social_video",
+    "title_source": "original",
+    "reference_source_url": "https://www.instagram.com/reel/Dd_ES53TUPP/",
+    "detail_api_url": "https://fnf-api-gw.higgsfield.ai/fnf-cms-api/ai-reels-presets/new-27-10-83-faceless-content-page",
+    "script": null
+  },
+  "folder": "C:\\Users\\张锦鹏\\Desktop\\AI视频平台爬虫结果汇总\\higgs爬虫结果\\Faceless Content Page",
+  "downloads": [
+    {
+      "file": "C:\\Users\\张锦鹏\\Desktop\\AI视频平台爬虫结果汇总\\higgs爬虫结果\\Faceless Content Page\\Input reference\\01_reference_video.mp4",
+      "url": "https://static-public-media.higgsfield.ai/ai-reels-presets/4c7c2fc3-748e-4f68-95c1-ddc91e418783.mp4",
+      "bytes": 9741251,
+      "sha256": "8b3e35fc9078919d360933f28b94054592ca83882de7c5e698d38ec29f3d3a80",
+      "kind": "video"
+    },
+    {
+      "file": "C:\\Users\\张锦鹏\\Desktop\\AI视频平台爬虫结果汇总\\higgs爬虫结果\\Faceless Content Page\\Input reference\\02_character_image.png",
+      "url": "https://static-public-media.higgsfield.ai/ai-reels-presets/3ceb6ff8-2076-41ff-a76a-025c29f31114.png",
+      "bytes": 1780103,
+      "sha256": "1e2e340d93e75b7691d45b01525dd2e1590431840f3a592370ac4391e638562a",
+      "kind": "image"
+    },
+    {
+      "file": "C:\\Users\\张锦鹏\\Desktop\\AI视频平台爬虫结果汇总\\higgs爬虫结果\\Faceless Content Page\\生成视频成品.mp4",
+      "url": "https://static-public-media.higgsfield.ai/ai-reels-presets/35551a5a-bfa3-46b2-9b67-5824158497ff.mp4",
+      "bytes": 11385466,
+      "sha256": "8256153cd9e9b50c6aeebf33ee18456a852e89edc70877cee8377239b902bcee",
+      "kind": "video"
+    }
+  ]
+}

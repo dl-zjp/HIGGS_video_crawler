@@ -1,0 +1,30 @@
+{
+  "record": {
+    "id": "38d8ca7f-86a9-406b-9aa6-0a8d5e95dec6",
+    "title": "Handmade Blue Jellyfish Lamp",
+    "title_source": "generated_description_from_prompt",
+    "kind": "image",
+    "prompt": "A straight-on medium shot captures a handmade jellyfish-shaped lamp sitting on a light green tabletop, against a cluttered indoor background. The lamp features a textured blue fabric shade with intricate patterns and dangling, translucent strands resembling seaweed, embellished with colorful sequins and faux pearls. It emits a soft, cool blue glow that highlights its wavy, organic shapes. The base combines blue and green textured materials, lending a natural, oceanic aesthetic. The environment includes various small objects and decorations, creating a busy, personal workspace atmosphere. The lighting is even, with a focus on the lamp's illumination, setting a whimsical and creative mood.\nHEX VALUES: [\"#1c3633\", \"#0f2221\", \"#051111\", \"#9cd2c2\", \"#8db4a3\", \"#3a5142\", \"#709284\", \"#50715d\", \"#09bad2\", \"#14a3b4\", \"#0c838f\", \"#0a5d5e\", \"#1ad0e2\", \"#55d0d9\", \"#cbe3d8\"]",
+    "prompt_source": "params.prompt",
+    "input_references": [],
+    "input_note": "原始生成参数未列出参考图（文生图）；没有使用封面或成品代替 Input reference。",
+    "output_url": "https://d8j0ntlcm91z4.cloudfront.net/user_35h9Zqn0Bk5qurQOPUM7laOSfXO/hf_20260217_184432_7af6e3df-a5ad-4e8a-a3b4-c6d8637ce85c.png",
+    "source_url": "https://higgsfield.ai/publications/38d8ca7f-86a9-406b-9aa6-0a8d5e95dec6",
+    "likes": 364,
+    "views": 40020,
+    "metric_scope": "Higgsfield publication",
+    "model": "text2image_soul_v2",
+    "collected_at": "2026-11-22T09:34:03.219Z",
+    "original_prompt_excerpt": "A straight-on medium shot captures a handmade jellyfish-shaped lamp sitting on a light"
+  },
+  "folder": "C:\\Users\\张锦鹏\\Desktop\\AI视频平台爬虫结果汇总\\higgs爬虫结果\\Handmade Blue Jellyfish Lamp",
+  "downloads": [
+    {
+      "file": "C:\\Users\\张锦鹏\\Desktop\\AI视频平台爬虫结果汇总\\higgs爬虫结果\\Handmade Blue Jellyfish Lamp\\生成图片成品.png",
+      "url": "https://d8j0ntlcm91z4.cloudfront.net/user_35h9Zqn0Bk5qurQOPUM7laOSfXO/hf_20260217_184432_7af6e3df-a5ad-4e8a-a3b4-c6d8637ce85c.png",
+      "bytes": 5233349,
+      "sha256": "0838e9272959952d7d8acc126973cafd12bde53e732681f3b54dd09fa522eb8f",
+      "kind": "image"
+    }
+  ]
+}

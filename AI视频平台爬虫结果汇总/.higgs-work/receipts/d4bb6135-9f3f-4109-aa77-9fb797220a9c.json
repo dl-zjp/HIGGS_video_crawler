@@ -1,0 +1,30 @@
+{
+  "record": {
+    "id": "d4bb6135-9f3f-4109-aa77-9fb797220a9c",
+    "title": "Afternoon Reading Under a Tree",
+    "title_source": "generated_description_from_prompt",
+    "kind": "image",
+    "prompt": "{\"Caption\": \"A late-afternoon slice of quiet: a young woman leans against a tree in deep shade, legs outstretched, absorbed in a book while warm sunlight filters through a leafy canopy and paints dappled highlights across the grass; a lone cyclist drifts through the sunlit meadow in the midground, creating a slow cinematic rhythm between stillness and motion.\", \"STYLE\": {\"Artistic Medium\": \"Live-action, cinematic photography\", \"Aesthetic Movement / Genre\": \"Indie Art House / Contemporary Neo-Realism (A24-adjacent)\", \"Cultural / Historical Influence\": \"European urban park life, pastoral summer studies with a touch of 1970s film sensibilities\"}, \"COMPOSITION\": {\"Framing\": \"Wide shot (wide horizontal frame) with strong foreground framing from the tree canopy and trunk on the right; subject positioned on the lower-right intersection (rule of thirds).\", \"Layout\": \"Foreground: textured grass and deep shade under canopy. Midground: sunlit meadow with cyclist traversing left-to-right. Background: soft tree line and distant figures as scale. Visual negative space emphasizes sky and lawn.\", \"Perspective\": \"Eye-level camera slightly crouched (~1.2m), giving intimacy to the seated figure while preserving expansive depth across the field; layered depth cues (sharp near, softer mid, hazy far).\"}, \"SCENE\": {\"Subject Characteristics\": \"A solitary young woman in casual summer clothing, barefoot, relaxed posture, reading a paperback\\u2014natural, unposed expression; a single bicyclist passes slowly in the sunlit meadow, casual city park attire.\", \"Setting\": \"Urban public park on a warm late-afternoon \\u2014 large open meadow bordered by mature deciduous trees, a well-trodden grassy field, scattered distant park-goers, strong overhead canopy providing patchy shade.\", \"Geographic / Cultural Context\": \"Generic European/temperate-city park (think London/Paris/Berlin summer green), calm late-summer weekend atmosphere, human-scaled public space rather than wild nature.\"}, \"CINEMATOGRAPHY_AND_LIGHTING\": {\"Lighting Style\": \"Naturalistic backlight with rim light and dappled shade \\u2014 key sun from high-left creating warm rim on subject's hair and limbs; fill from reflected sky and subtle warm bounce in shadowed areas. Use flags to shape light and preserve highlight detail in sky.\", \"Color Palette\": \"Emerald and warm gold: saturated yet natural greens, warm sunlit ambers in highlights, muted earth tones in shadows to keep cinematic restraint.\", \"Overall Color Tone\": \"Warm highlights with slightly cool, verdant shadows (mild teal-green lift in shadow channel) \\u2014 filmic, nostalgic color grade with preserved skin warmth.\", \"Tone & Mood\": \"Quiet, contemplative, mildly nostalgic; balance between serenity and subtle life (the cyclist) to suggest the flow of ordinary time.\"}, \"CAMERA_AND_LENS\": {\"Camera Type and Era\": \"Modern digital cinema with filmic emulation (current high-end digital cinema cameras)\", \"Camera model\": \"Arri Alexa Mini LF (or Alexa Mini) for organic color rendition and highlight latitude\", \"Lens model\": \"Cooke / Zeiss Super Speed primes (modern vintage character) or a slightly wider anamorphic prime set for gentle oval bokeh\", \"Lens size\": \"35mm equivalent prime for a natural-wide field (between 24mm\\u201335mm depending on final framing preference)\", \"Lens Effects\": \"Softened highlights with gentle organic veiling; subtle lens micro-contrast to reproduce delicate midtone textures and light bloom on sunlit grass.\", \"Depth of Field\": \"Moderate depth of field \\u2014 subject remains isolated with softly resolving midground and a gradually softer background; keep cyclist readable but slightly less sharp than foreground.\", \"Film Grain / Noise\": \"Very fine film grain emulation (35mm film scan style) to add texture without losing fine shadow detail.\"}, \"PHYSICAL_ATTRIBUTES\": {\"Material & Texture\": \"Detailed grass blades with crushed/flattened patches, rough tree bark texture, lightweight cotton fabric of subject's clothing, natural skin pores and subtle perspiration highlights.\", \"Physics & Effects\": \"Airborne pollen/haze visible in backlight (very subtle), gentle heat shimmer over the sunlit lawn, crisp shadow edge definition under the tree canopy.\", \"Execution Style\": \"Photoreal, tactile photography \\u2014 practical location shoot using natural sunlight augmented with negative fill and controlled bounce; minimal VFX limited to gentle haze and grain.\"}, \"HEX VALUES\": [\"#010201\", \"#081405\", \"#15260b\", \"#263816\", \"#9eaa63\", \"#b2bc73\", \"#3d481c\", \"#8a9750\", \"#496751\", \"#56612e\", \"#6f7b41\", \"#375136\", \"#dae1d1\", \"#748a6b\"]}",
+    "prompt_source": "params.prompt",
+    "input_references": [],
+    "input_note": "原始生成参数未列出参考图（文生图）；没有使用封面或成品代替 Input reference。",
+    "output_url": "https://d8j0ntlcm91z4.cloudfront.net/user_35h9Zqn0Bk5qurQOPUM7laOSfXO/hf_20260311_130530_2a625748-3ec7-411d-98b8-ee4fc1cf4c8c.png",
+    "source_url": "https://higgsfield.ai/publications/d4bb6135-9f3f-4109-aa77-9fb797220a9c",
+    "likes": 469,
+    "views": 54383,
+    "metric_scope": "Higgsfield publication",
+    "model": "soul_cinematic",
+    "collected_at": "2026-11-22T09:34:03.219Z",
+    "original_prompt_excerpt": "A late-afternoon slice of quiet: a young woman leans against a tree in deep shade, legs"
+  },
+  "folder": "C:\\Users\\张锦鹏\\Desktop\\AI视频平台爬虫结果汇总\\higgs爬虫结果\\Afternoon Reading Under a Tree",
+  "downloads": [
+    {
+      "file": "C:\\Users\\张锦鹏\\Desktop\\AI视频平台爬虫结果汇总\\higgs爬虫结果\\Afternoon Reading Under a Tree\\生成图片成品.png",
+      "url": "https://d8j0ntlcm91z4.cloudfront.net/user_35h9Zqn0Bk5qurQOPUM7laOSfXO/hf_20260311_130530_2a625748-3ec7-411d-98b8-ee4fc1cf4c8c.png",
+      "bytes": 3574499,
+      "sha256": "f722cad654ccc5c20aeb50a8ec2d6282ef387bf9234e4bea82d2d496f5333bc8",
+      "kind": "image"
+    }
+  ]
+}

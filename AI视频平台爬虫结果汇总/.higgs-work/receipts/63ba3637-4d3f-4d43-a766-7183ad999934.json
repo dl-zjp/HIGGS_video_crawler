@@ -1,0 +1,46 @@
+{
+  "record": {
+    "id": "63ba3637-4d3f-4d43-a766-7183ad999934",
+    "publication_id": "66c436c9-401a-42b6-ad75-2caa1a181400",
+    "title": "Rainy Police Chase Ends in a Car Flip",
+    "title_source": "generated_description_from_prompt",
+    "kind": "video",
+    "prompt": "A cinematic, high-speed car chase at night on a wet city street during a rainstorm. The camera is mounted on the front hood of a police car, capturing the flashing red and orange emergency lights in the foreground.\nA silver sedan is seen speeding away through traffic, splashing through puddles. The police car accelerates, weaving through the wet streets to catch up. The chase reaches a climax when the silver sedan loses control, clips another vehicle, and flips over spectacularly in mid-air, spinning toward the camera amidst a spray of water and debris. The lighting is dramatic, with city neon and streetlights reflecting off the wet pavement.",
+    "prompt_source": "params.prompt",
+    "enhanced_prompt": null,
+    "input_references": [
+      {
+        "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3709hEjL37V5u3gPiUc1pSGtMwx/20c420f8-63cd-4108-a989-9ba3d3d06aed.jpg",
+        "role": "start_image"
+      }
+    ],
+    "input_reference_status": "published",
+    "input_note": null,
+    "output_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3709hEjL37V5u3gPiUc1pSGtMwx/hf_20260204_182725_63ba3637-4d3f-4d43-a766-7183ad999934.mp4",
+    "source_url": "https://higgsfield.ai/publications/66c436c9-401a-42b6-ad75-2caa1a181400",
+    "source_api": "https://fnf-api-gw.higgsfield.ai/fnf/publications/community/approved",
+    "job_set_type": "kling3_0",
+    "likes": 328,
+    "views": 48918,
+    "metric_scope": "Higgsfield generated video publication",
+    "popularity_rank_in_video_pool": 45,
+    "original_prompt_excerpt": "A cinematic, high-speed car chase at night on a wet city street during a rainstorm."
+  },
+  "folder": "C:\\Users\\张锦鹏\\Desktop\\AI视频平台爬虫结果汇总\\higgs爬虫结果\\Rainy Police Chase Ends in a Car Flip",
+  "downloads": [
+    {
+      "file": "C:\\Users\\张锦鹏\\Desktop\\AI视频平台爬虫结果汇总\\higgs爬虫结果\\Rainy Police Chase Ends in a Car Flip\\Input reference\\01_start_image.jpg",
+      "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3709hEjL37V5u3gPiUc1pSGtMwx/20c420f8-63cd-4108-a989-9ba3d3d06aed.jpg",
+      "bytes": 241503,
+      "sha256": "037c35708f1334035a8f7281900db6eeab27201b930280c94f678ab16c0ca93b",
+      "kind": "image"
+    },
+    {
+      "file": "C:\\Users\\张锦鹏\\Desktop\\AI视频平台爬虫结果汇总\\higgs爬虫结果\\Rainy Police Chase Ends in a Car Flip\\生成视频成品.mp4",
+      "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3709hEjL37V5u3gPiUc1pSGtMwx/hf_20260204_182725_63ba3637-4d3f-4d43-a766-7183ad999934.mp4",
+      "bytes": 28576709,
+      "sha256": "fca7914c3505ad3296d43749bccfab468532fb37d6fbb5a0ee51b7506353b1f8",
+      "kind": "video"
+    }
+  ]
+}

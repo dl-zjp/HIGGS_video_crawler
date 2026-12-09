@@ -1,0 +1,270 @@
+[
+  {
+    "data": {
+      "manifest": {
+        "routes": {
+          "__root__": {
+            "preloads": [
+              "https://assets.higgsfield.ai/tanstack/assets/ae0a6d00-bT-mIXo3YNi2z95C.js",
+              "https://assets.higgsfield.ai/tanstack/assets/ae0a6d00-68LFohOZyn_YyZSZ.js",
+              "https://assets.higgsfield.ai/tanstack/assets/ae0a6d00-ogOdE30g8Jc45kfx.js",
+              "https://assets.higgsfield.ai/tanstack/assets/ae0a6d00-o51RIh0QJNTX8Kl3.js",
+              "https://assets.higgsfield.ai/tanstack/assets/ae0a6d00-6j-ad2sxYVZdyvPK.js",
+              "https://assets.higgsfield.ai/tanstack/assets/ae0a6d00-ESM-3CGyUWYIDylp.js",
+              "https://assets.higgsfield.ai/tanstack/assets/ae0a6d00-3PNaFEkNhCdEdeGW.js",
+              "https://assets.higgsfield.ai/tanstack/assets/ae0a6d00-28vn4SEA7LfZiLFJ.js",
+              "https://assets.higgsfield.ai/tanstack/assets/ae0a6d00-KU0w7JKDOlWsRzXR.js",
+              "https://assets.higgsfield.ai/tanstack/assets/ae0a6d00-Iy54l9bd2sWSB0s9.js",
+              "https://assets.higgsfield.ai/tanstack/assets/ae0a6d00-e2LnO6fSemQmYNL9.js",
+              "https://assets.higgsfield.ai/tanstack/assets/ae0a6d00-CZTcyjXGKLLkVNB6.js",
+              "https://assets.higgsfield.ai/tanstack/assets/ae0a6d00-K05qTLywJSkby7-8.js",
+              "https://assets.higgsfield.ai/tanstack/assets/ae0a6d00-ngRtvHwJXGF2HNpx.js",
+              "https://assets.higgsfield.ai/tanstack/assets/ae0a6d00-q5Ly2ee3a1VIlcz3.js",
+              "https://assets.higgsfield.ai/tanstack/assets/ae0a6d00-jKsRfSUqnI_pqvs4.js",
+              "https://assets.higgsfield.ai/tanstack/assets/ae0a6d00-oL0f4TcasaoT9L_l.js",
+              "https://assets.higgsfield.ai/tanstack/assets/ae0a6d00-BTltZ9rdPUZLeJQy.js",
+              "https://assets.higgsfield.ai/tanstack/assets/ae0a6d00-1HynQRT6HCsCaCmi.js",
+              "https://assets.higgsfield.ai/tanstack/assets/ae0a6d00-vJ1zOh0Y0djrjtAU.js",
+              "https://assets.higgsfield.ai/tanstack/assets/ae0a6d00-kYRHeopfZ1a4nE92.js",
+              "https://assets.higgsfield.ai/tanstack/assets/ae0a6d00-0T6RdfVJYP3nNTEj.js",
+              "https://assets.higgsfield.ai/tanstack/assets/ae0a6d00-5VCC8AFL3OgfR89f.js",
+              "https://assets.higgsfield.ai/tanstack/assets/ae0a6d00-g5gkvx4Ll5wZVuXR.js",
+              "https://assets.higgsfield.ai/tanstack/assets/ae0a6d00-ejnMGE1LYb4nKLJ3.js"
+            ],
+            "scripts": [
+              {
+                "attrs": {
+                  "type": "module",
+                  "async": true,
+                  "src": "https://assets.higgsfield.ai/tanstack/assets/ae0a6d00-bT-mIXo3YNi2z95C.js"
+                }
+              }
+            ],
+            "css": [
+              "https://assets.higgsfield.ai/tanstack/assets/ae0a6d00-DNAdhICWcqEffErA.css",
+              "https://assets.higgsfield.ai/tanstack/assets/ae0a6d00-o-hPt896m9C3qPKH.css",
+              "https://assets.higgsfield.ai/tanstack/assets/ae0a6d00-zM9QPZoSNIqF158t.css",
+              "https://assets.higgsfield.ai/tanstack/assets/ae0a6d00-ToKbkaO1wU9U6WLA.css",
+              "https://assets.higgsfield.ai/tanstack/assets/ae0a6d00-GYRii0PXhlZv4Kkk.css",
+              "https://assets.higgsfield.ai/tanstack/assets/ae0a6d00-suzCcs1AZgSxFgOO.css",
+              "https://assets.higgsfield.ai/tanstack/assets/ae0a6d00-c5ZoLSTdx4BjoViz.css",
+              "https://assets.higgsfield.ai/tanstack/assets/ae0a6d00-msQivme9P9FQW5-N.css",
+              "https://assets.higgsfield.ai/tanstack/assets/ae0a6d00-bmGReqNvftLMoIwc.css",
+              "https://assets.higgsfield.ai/tanstack/assets/ae0a6d00-ZDiAb1uL-CD52e-y.css"
+            ]
+          },
+          "/(public)/motion/$motionId": {
+            "preloads": [
+              "https://assets.higgsfield.ai/tanstack/assets/ae0a6d00-H6IUiJuoSePsk1v6.js"
+            ]
+          },
+          "/(public)/motion/$motionId/": {
+            "preloads": [
+              "https://assets.higgsfield.ai/tanstack/assets/ae0a6d00-09P7GbLc3hpH-fJd.js"
+            ]
+          }
+        }
+      },
+      "matches": [
+        {
+          "i": "__root__#",
+          "u": 1795339731060,
+          "s": "success",
+          "b": {
+            "locale": "en",
+            "shellPathname": "/motion/70e490b9-26b7-4572-8d9c-2ac8dcc9adc0/",
+            "shellIsNotFound": false,
+            "newMobileAccess": {
+              "auth": {
+                "status": "ready",
+                "userId": null
+              },
+              "userAgent": "curl/8.22.0",
+              "environment": "production",
+              "route": "/motion/70e490b9-26b7-4572-8d9c-2ac8dcc9adc0",
+              "access": {
+                "status": "outside",
+                "reason": "device-ineligible"
+              }
+            },
+            "i18nPathname": "/motion/70e490b9-26b7-4572-8d9c-2ac8dcc9adc0",
+            "i18nScope": "all",
+            "i18nRouteHints": {
+              "en": {
+                "root": "root.762630a2d1.json",
+                "routes": {
+                  "__root__": null,
+                  "/(public)/motion/$motionId": null,
+                  "/(public)/motion/$motionId/": "delta.bcb0ee69fc.json"
+                }
+              }
+            },
+            "featureFlags": {
+              "userId": null,
+              "flags": {},
+              "payloads": {}
+            }
+          },
+          "l": {
+            "initialEnterprise": false,
+            "clerkProxyUrl": "https://higgsfield.ai/_clerk"
+          },
+          "ssr": true
+        },
+        {
+          "i": "#(public)#motion#$motionId#motion#70e490b9-26b7-4572-8d9c-2ac8dcc9adc0",
+          "u": 1795339731060,
+          "s": "success",
+          "ssr": true
+        },
+        {
+          "i": "#(public)#motion#$motionId##motion#70e490b9-26b7-4572-8d9c-2ac8dcc9adc0#",
+          "u": 1795339731625,
+          "s": "success",
+          "l": {
+            "preset": {
+              "id": "70e490b9-26b7-4572-8d9c-2ac8dcc9adc0",
+              "name": "Earth Zoom Out",
+              "description": "The camera pulls back rapidly from the subject to reveal their city, then the continent, and finally the entire Earth. Epic and cinematic—perfect for transitions, scale, or storytelling.",
+              "priority": -350,
+              "preview": {
+                "type": "animated",
+                "source": "https://d1xarpci4ikg0w.cloudfront.net/8fbf0cbb-67cd-4390-9bc2-d3f6c0693bf3.webp",
+                "width": 320,
+                "height": 486
+              },
+              "settings": {
+                "steps": 20,
+                "frames": 81,
+                "strength": 1,
+                "guide_scale": 6
+              },
+              "presetFamily": "higgsfield",
+              "isNew": false,
+              "isTopChoice": true,
+              "isMix": false,
+              "isUltimate": false,
+              "isPaid": false,
+              "flags": {}
+            },
+            "samples": {
+              "samples": {
+                "total": 5,
+                "items": [
+                  {
+                    "id": "32fe360d-1568-4fb6-af4c-6ad904f4d691",
+                    "priority": 1,
+                    "preview": {
+                      "type": "animated",
+                      "source": "https://d1xarpci4ikg0w.cloudfront.net/83d55772-5d2f-48ed-baaa-386d064323b2.webp",
+                      "width": 320,
+                      "height": 236
+                    }
+                  },
+                  {
+                    "id": "9e5c8ba6-4842-4dde-ae64-72749256884c",
+                    "priority": 2,
+                    "preview": {
+                      "type": "animated",
+                      "source": "https://d1xarpci4ikg0w.cloudfront.net/49e5d3f0-edce-485b-8392-fac01eb7af3e.webp",
+                      "width": 320,
+                      "height": 242
+                    }
+                  },
+                  {
+                    "id": "f7d12759-7e8f-459e-bdb5-6ee27bfe4fbe",
+                    "priority": 3,
+                    "preview": {
+                      "type": "animated",
+                      "source": "https://d1xarpci4ikg0w.cloudfront.net/b9550695-10b5-4aa4-a211-9f1a635ffecf.webp",
+                      "width": 320,
+                      "height": 210
+                    }
+                  },
+                  {
+                    "id": "0c9ab87d-4171-4721-8b8a-be99d66e8d57",
+                    "priority": 4,
+                    "preview": {
+                      "type": "animated",
+                      "source": "https://d1xarpci4ikg0w.cloudfront.net/6796220e-d9d3-4585-be0e-107de068a404.webp",
+                      "width": 320,
+                      "height": 486
+                    }
+                  },
+                  {
+                    "id": "62ba3477-410d-4984-ac22-c8022c5653af",
+                    "priority": 5,
+                    "preview": {
+                      "type": "animated",
+                      "source": "https://d1xarpci4ikg0w.cloudfront.net/adad7749-116a-4dbd-9e86-7113eb0d0d37.webp",
+                      "width": 320,
+                      "height": 486
+                    }
+                  }
+                ],
+                "cursor": null,
+                "hasMore": false
+              },
+              "isPublications": false,
+              "model": "wan2_5_video",
+              "presetName": "Earth Zoom Out"
+            },
+            "head": {
+              "meta": [
+                {
+                  "title": "Earth Zoom Out — Higgsfield AI Video Effect | Higgsfield"
+                },
+                {
+                  "name": "description",
+                  "content": "The camera pulls back rapidly from the subject to reveal their city, then the continent, and finally the entire Earth."
+                },
+                {
+                  "property": "og:title",
+                  "content": "Earth Zoom Out — Higgsfield AI Video Effect | Higgsfield"
+                },
+                {
+                  "property": "og:description",
+                  "content": "The camera pulls back rapidly from the subject to reveal their city, then the continent, and finally the entire Earth."
+                },
+                {
+                  "property": "og:url",
+                  "content": "https://higgsfield.ai/motion/70e490b9-26b7-4572-8d9c-2ac8dcc9adc0"
+                },
+                {
+                  "property": "og:image",
+                  "content": "https://static.higgsfield.ai/70e490b9-26b7-4572-8d9c-2ac8dcc9adc0.webp"
+                },
+                {
+                  "name": "twitter:title",
+                  "content": "Earth Zoom Out — Higgsfield AI Video Effect | Higgsfield"
+                },
+                {
+                  "name": "twitter:description",
+                  "content": "The camera pulls back rapidly from the subject to reveal their city, then the continent, and finally the entire Earth."
+                },
+                {
+                  "name": "twitter:image",
+                  "content": "https://static.higgsfield.ai/70e490b9-26b7-4572-8d9c-2ac8dcc9adc0.webp"
+                }
+              ],
+              "links": [
+                {
+                  "rel": "canonical",
+                  "href": "https://higgsfield.ai/motion/70e490b9-26b7-4572-8d9c-2ac8dcc9adc0"
+                }
+              ]
+            }
+          },
+          "ssr": true
+        }
+      ],
+      "dehydratedData": {
+        "serverTimeSnapshotMs": 1795339731060,
+        "queryStream": null
+      }
+    },
+    "warnings": [
+      "skipped:CallExpression"
+    ]
+  }
+]

@@ -1,0 +1,34 @@
+{
+  "record": {
+    "id": "61b9fb78-2e54-44d2-bcea-ed0aae4cc707",
+    "publication_id": "be34a882-e189-40a1-b330-8d02811005c3",
+    "title": "Rooftop Sunglasses Reveal as a Helicopter Approaches",
+    "title_source": "generated_description_from_prompt",
+    "kind": "video",
+    "prompt": "A man in a sharp dark suit and aviator sunglasses stands on a rooftop overlooking the Los Angeles skyline on a bright hazy afternoon. A helicopter approaches from behind. The camera pushes in from a wide silhouette shot to an extreme close-up as he removes his sunglasses, revealing steely blue eyes. Golden hour light, action-thriller tone, cinematic widescreen framing.",
+    "prompt_source": "params.prompt",
+    "enhanced_prompt": null,
+    "input_references": [],
+    "input_reference_status": "No input reference URLs published in params.medias/reference_elements",
+    "input_note": "公开数据未提供可下载的 Input reference；未使用封面或成品帧替代。",
+    "output_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3AvFCf0aoS6DTSHhwoX3QgsDzIR/hf_20260409_094501_61b9fb78-2e54-44d2-bcea-ed0aae4cc707.mp4",
+    "source_url": "https://higgsfield.ai/publications/be34a882-e189-40a1-b330-8d02811005c3",
+    "source_api": "https://fnf-api-gw.higgsfield.ai/fnf/publications/community/approved",
+    "job_set_type": "seedance_2_0",
+    "likes": 268,
+    "views": 45608,
+    "metric_scope": "Higgsfield generated video publication",
+    "popularity_rank_in_video_pool": 54,
+    "original_prompt_excerpt": "A man in a sharp dark suit and aviator sunglasses stands on a rooftop overlooking the Los Angeles sk"
+  },
+  "folder": "C:\\Users\\张锦鹏\\Desktop\\AI视频平台爬虫结果汇总\\higgs爬虫结果\\Rooftop Sunglasses Reveal as a Helicopter Approaches",
+  "downloads": [
+    {
+      "file": "C:\\Users\\张锦鹏\\Desktop\\AI视频平台爬虫结果汇总\\higgs爬虫结果\\Rooftop Sunglasses Reveal as a Helicopter Approaches\\生成视频成品.mp4",
+      "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3AvFCf0aoS6DTSHhwoX3QgsDzIR/hf_20260409_094501_61b9fb78-2e54-44d2-bcea-ed0aae4cc707.mp4",
+      "bytes": 5634162,
+      "sha256": "714f91ca9b64b522abc5da31a4f2a3f4d076bf58847b5cd0dbac50294d16c8ce",
+      "kind": "video"
+    }
+  ]
+}

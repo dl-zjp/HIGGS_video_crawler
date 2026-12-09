@@ -1,0 +1,30 @@
+{
+  "record": {
+    "id": "e587f463-bad1-4726-a9ee-51885e40824c",
+    "title": "Pink Faux Fur Fashion on a Floral Rug",
+    "title_source": "generated_description_from_prompt",
+    "kind": "image",
+    "prompt": "A high-angle, full-body fashion editorial photograph of a young adult South Asian woman with medium brown skin and exceptionally long, thick dark hair tumbling naturally out behind her head, lying face-down with her arms flat at her sides on a large vintage-inspired, intricately patterned rug that evokes a painterly staged backdrop: oversized ornate floral motifs and a palette of dusty blush, taupe, sage, and cream. She wears a plush blush pink faux-fur cropped jacket layered atop a shiny, ruched, delicate peach-pink slip-dress, its wavy hem trimmed with white tulle ruffles, and creamy-taupe over-the-knee cossack boots. The scene is brightly illuminated by broad, directional daylight from the right, creating sculpted light blooming on the plush pile of the jacket and deep, translucent dimension to her lustrous extended hair, contrasted by diffuse deep shadows curving over the rug and body. Styling accents are artisanal: subtly tousled waves with Hellenic perfection, gently layered blush to highlight cheeks, and a delicate glass ring encircling her index finger. The full overhead composition is centered with her body diagonally placed for asymmetry, crisp focus throughout, and slight analog-style film halation for tactile texture, golden light, and a gently haunting, painterly mood that reimagines languid domesticity as an opulent staged fashion moment. Dominant colors: muted pink, blush, taupe, cream, mottled green, brown, brushed silver, and luminous white. Minimal film grain, shallow optical vignette, and soft rolling contrast for a softly surreal, sumptuous analog look.",
+    "prompt_source": "params.prompt",
+    "input_references": [],
+    "input_note": "原始生成参数未列出参考图（文生图）；没有使用封面或成品代替 Input reference。",
+    "output_url": "https://d8j0ntlcm91z4.cloudfront.net/user_36Hwty94QweUxs82UEGsxmReIrf/hf_20260218_182218_2cfc8314-b866-479e-a70e-b8f27b950e11.png",
+    "source_url": "https://higgsfield.ai/publications/e587f463-bad1-4726-a9ee-51885e40824c",
+    "likes": 548,
+    "views": 41566,
+    "metric_scope": "Higgsfield publication",
+    "model": "text2image_soul_v2",
+    "collected_at": "2026-11-22T09:34:03.219Z",
+    "original_prompt_excerpt": "A high-angle, full-body fashion editorial photograph of a young adult South Asian woman"
+  },
+  "folder": "C:\\Users\\张锦鹏\\Desktop\\AI视频平台爬虫结果汇总\\higgs爬虫结果\\Pink Faux Fur Fashion on a Floral Rug",
+  "downloads": [
+    {
+      "file": "C:\\Users\\张锦鹏\\Desktop\\AI视频平台爬虫结果汇总\\higgs爬虫结果\\Pink Faux Fur Fashion on a Floral Rug\\生成图片成品.png",
+      "url": "https://d8j0ntlcm91z4.cloudfront.net/user_36Hwty94QweUxs82UEGsxmReIrf/hf_20260218_182218_2cfc8314-b866-479e-a70e-b8f27b950e11.png",
+      "bytes": 4502281,
+      "sha256": "7411783dc665a209b0315b89586e166c666dfd68c3eb7f73a5be9a2900fe0877",
+      "kind": "image"
+    }
+  ]
+}

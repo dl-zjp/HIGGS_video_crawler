@@ -1,0 +1,30 @@
+{
+  "record": {
+    "id": "5499cfeb-b182-4c62-86f0-89cb46b6bbdd",
+    "title": "Red Energy Duel in a Foggy Forest",
+    "title_source": "generated_description_from_prompt",
+    "kind": "image",
+    "prompt": "A dramatic cinematic scene in a dark foggy forest where two hooded figures clash, one unleashing a burst of glowing red energy that lights up the trees, sparks flying, deep shadows, dense atmosphere, high-detail lighting and moody composition.",
+    "prompt_source": "params.prompt",
+    "input_references": [],
+    "input_note": "原始生成参数未列出参考图（文生图）；没有使用封面或成品代替 Input reference。",
+    "output_url": "https://d8j0ntlcm91z4.cloudfront.net/user_2vV68Ukpv101mL5Dprsk6JvfLMI/82e86e0d-db5a-4bcf-8f7b-142ff21f8442.png",
+    "source_url": "https://higgsfield.ai/publications/5499cfeb-b182-4c62-86f0-89cb46b6bbdd",
+    "likes": 420,
+    "views": 91718,
+    "metric_scope": "Higgsfield publication",
+    "model": "nano_banana_2",
+    "collected_at": "2026-11-22T09:34:03.219Z",
+    "original_prompt_excerpt": "A dramatic cinematic scene in a dark foggy forest where two hooded figures clash, one"
+  },
+  "folder": "C:\\Users\\张锦鹏\\Desktop\\AI视频平台爬虫结果汇总\\higgs爬虫结果\\Red Energy Duel in a Foggy Forest",
+  "downloads": [
+    {
+      "file": "C:\\Users\\张锦鹏\\Desktop\\AI视频平台爬虫结果汇总\\higgs爬虫结果\\Red Energy Duel in a Foggy Forest\\生成图片成品.png",
+      "url": "https://d8j0ntlcm91z4.cloudfront.net/user_2vV68Ukpv101mL5Dprsk6JvfLMI/82e86e0d-db5a-4bcf-8f7b-142ff21f8442.png",
+      "bytes": 8613581,
+      "sha256": "aa9bd02bf1f03389d286dea50538dd8fe26f51d7c21906e9966869a945a037ac",
+      "kind": "image"
+    }
+  ]
+}

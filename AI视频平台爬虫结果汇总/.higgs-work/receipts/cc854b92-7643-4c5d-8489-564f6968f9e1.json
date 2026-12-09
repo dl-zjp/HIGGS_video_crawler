@@ -1,0 +1,51 @@
+{
+  "record": {
+    "id": "cc854b92-7643-4c5d-8489-564f6968f9e1",
+    "title": "Learn to Draw",
+    "kind": "video",
+    "prompt": "Learning to draw from a reference photo using a grid, shapes, and tonal values.",
+    "input_references": [
+      {
+        "url": "https://static-public-media.higgsfield.ai/ai-reels-presets/01661228-f46d-4f0f-abc7-cb92cc03af46.mp4",
+        "role": "reference_video"
+      },
+      {
+        "url": "https://static-public-media.higgsfield.ai/ai-reels-presets/9672c845-0f19-49ee-a581-0aca74499cba.png",
+        "role": "character_image"
+      }
+    ],
+    "output_url": "https://static-public-media.higgsfield.ai/ai-reels-presets/1f57c30a-819f-4f93-9b29-9cce0322225c.mp4",
+    "source_url": "https://higgsfield.ai/shorts-studio",
+    "likes": 129181,
+    "views": 997296,
+    "metric_scope": "reference_social_video",
+    "title_source": "original",
+    "reference_source_url": "https://www.instagram.com/reels/Ddt4BBSuBtN/",
+    "detail_api_url": "https://fnf-api-gw.higgsfield.ai/fnf-cms-api/ai-reels-presets/new-27-10-116-learn-to-draw",
+    "script": null
+  },
+  "folder": "C:\\Users\\张锦鹏\\Desktop\\AI视频平台爬虫结果汇总\\higgs爬虫结果\\Learn to Draw",
+  "downloads": [
+    {
+      "file": "C:\\Users\\张锦鹏\\Desktop\\AI视频平台爬虫结果汇总\\higgs爬虫结果\\Learn to Draw\\Input reference\\01_reference_video.mp4",
+      "url": "https://static-public-media.higgsfield.ai/ai-reels-presets/01661228-f46d-4f0f-abc7-cb92cc03af46.mp4",
+      "bytes": 3514578,
+      "sha256": "7b8aaeca854e3e3e8b6965c58eb8650b28190dd31d297cbdf5da1f40d0d10e83",
+      "kind": "video"
+    },
+    {
+      "file": "C:\\Users\\张锦鹏\\Desktop\\AI视频平台爬虫结果汇总\\higgs爬虫结果\\Learn to Draw\\Input reference\\02_character_image.png",
+      "url": "https://static-public-media.higgsfield.ai/ai-reels-presets/9672c845-0f19-49ee-a581-0aca74499cba.png",
+      "bytes": 2768361,
+      "sha256": "cb0d732317311f7828ce65bf61b56f2efb0fd138c41d2b58c0626764c791b9f7",
+      "kind": "image"
+    },
+    {
+      "file": "C:\\Users\\张锦鹏\\Desktop\\AI视频平台爬虫结果汇总\\higgs爬虫结果\\Learn to Draw\\生成视频成品.mp4",
+      "url": "https://static-public-media.higgsfield.ai/ai-reels-presets/1f57c30a-819f-4f93-9b29-9cce0322225c.mp4",
+      "bytes": 22919772,
+      "sha256": "625285a14c94897d3aa936245bd5c39e2db2db8c788bcc7d4f6c9904417eb12e",
+      "kind": "video"
+    }
+  ]
+}

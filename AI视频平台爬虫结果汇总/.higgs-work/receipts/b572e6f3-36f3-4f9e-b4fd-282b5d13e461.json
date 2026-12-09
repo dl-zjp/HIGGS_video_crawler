@@ -1,0 +1,46 @@
+{
+  "record": {
+    "id": "b572e6f3-36f3-4f9e-b4fd-282b5d13e461",
+    "publication_id": "f969aa47-fea7-4a6e-bd18-16760a934e24",
+    "title": "Billiard Ball POV into a Corner Pocket",
+    "title_source": "generated_description_from_prompt",
+    "kind": "video",
+    "prompt": "POV video from the perspective of a billiard ball on a pool table inside a dim, smoky billiard club. A focused male player leans in and strikes the ball with a cue. At the moment of impact, the camera becomes the ball, rolling straight toward a corner pocket across the green felt. Realistic rolling motion with subtle vibration and spin, low table-level angle, natural edge motion blur. Warm overhead lamps stretch into soft light streaks as the camera advances. Strong parallax as table rails and background players slide past. The pocket rapidly fills the frame — then the ball drops into the pocket, brief darkness, soft impact, and muffled ambient sound implied.",
+    "prompt_source": "params.prompt",
+    "enhanced_prompt": null,
+    "input_references": [
+      {
+        "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3709hEjL37V5u3gPiUc1pSGtMwx/b67db56b-62bb-4c78-8176-a71b807ec018.jpg",
+        "role": "start_image"
+      }
+    ],
+    "input_reference_status": "published",
+    "input_note": null,
+    "output_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3709hEjL37V5u3gPiUc1pSGtMwx/hf_20260204_182710_b572e6f3-36f3-4f9e-b4fd-282b5d13e461.mp4",
+    "source_url": "https://higgsfield.ai/publications/f969aa47-fea7-4a6e-bd18-16760a934e24",
+    "source_api": "https://fnf-api-gw.higgsfield.ai/fnf/publications/community/approved",
+    "job_set_type": "kling3_0",
+    "likes": 480,
+    "views": 63496,
+    "metric_scope": "Higgsfield generated video publication",
+    "popularity_rank_in_video_pool": 24,
+    "original_prompt_excerpt": "POV video from the perspective of a billiard ball on a pool table inside a dim, smoky billiard club."
+  },
+  "folder": "C:\\Users\\张锦鹏\\Desktop\\AI视频平台爬虫结果汇总\\higgs爬虫结果\\Billiard Ball POV into a Corner Pocket",
+  "downloads": [
+    {
+      "file": "C:\\Users\\张锦鹏\\Desktop\\AI视频平台爬虫结果汇总\\higgs爬虫结果\\Billiard Ball POV into a Corner Pocket\\Input reference\\01_start_image.jpg",
+      "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3709hEjL37V5u3gPiUc1pSGtMwx/b67db56b-62bb-4c78-8176-a71b807ec018.jpg",
+      "bytes": 192020,
+      "sha256": "c0cbefce142c912aa1ea8f3133e1e3cc8161e63b85d974194757fb795c09561b",
+      "kind": "image"
+    },
+    {
+      "file": "C:\\Users\\张锦鹏\\Desktop\\AI视频平台爬虫结果汇总\\higgs爬虫结果\\Billiard Ball POV into a Corner Pocket\\生成视频成品.mp4",
+      "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3709hEjL37V5u3gPiUc1pSGtMwx/hf_20260204_182710_b572e6f3-36f3-4f9e-b4fd-282b5d13e461.mp4",
+      "bytes": 13706820,
+      "sha256": "9ab417e5b4df142fc8de76934537ce9037f3a7f6677f0865341359db097930d7",
+      "kind": "video"
+    }
+  ]
+}

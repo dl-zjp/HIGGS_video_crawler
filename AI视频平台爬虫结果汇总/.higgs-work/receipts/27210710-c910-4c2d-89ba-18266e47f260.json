@@ -1,0 +1,46 @@
+{
+  "record": {
+    "id": "27210710-c910-4c2d-89ba-18266e47f260",
+    "publication_id": "bb569f72-5ea1-46df-b1f4-c2b4db77c7cf",
+    "title": "Playful First Person Encounter on a City Bus",
+    "title_source": "generated_description_from_prompt",
+    "kind": "video",
+    "prompt": "First-person POV — the camera is the viewer's own eyes. Handheld human head-movement, natural sway and micro-jitter as if standing on a moving city bus in warm afternoon light. In front of us stands a young East Asian woman: soft bangs, long dark hair, grey knit cardigan over a light-blue striped shirt, white wired earphones in, one arm raised holding the overhead ring handle. She blinks often and naturally throughout — soft, frequent blinks that make her feel alive and present.\nBeat 1 (0–1s) — Crash zoom out: hard, fast zoom-out from a tight close-up of her face to a natural eye-level medium shot, lens breathing and slight shake, settling into how a person would actually see her. She blinks as the zoom lands.\nBeat 2 (1–4s) — POV begins: locked into our own first-person view. Subtle head-turn reframes, breathing motion. She looks directly into our eyes, blinking softly and often, breaks into a warm playful smile, tilts her head — she's talking to us, flirting, speaking softly in Japanese, teasing and cheerful.\nBeat 3 (4–6s) — Laugh + hand: she laughs, a little shy, blinks quickly a few times, and lifts her free hand to half-cover her mouth, still smiling at us over her fingers, eyes locked on ours.\nBeat 4 (6–7s) — Impact: sudden violent lateral vehicle impact from screen-RIGHT — a second bus slams into us, brutal sideways camera shake and motion blur, our POV whips hard to the left, harsh metal crunch, cut to black on the hit.\nStyle: natural documentary realism, first-person human POV (not a phone selfie), shallow depth of field, soft window bloom, subtle film grain, ambient bus sound, no music until the final impact. 16:9, ~7 seconds.\nFlirty Japanese lines she says to you (pick one or two):\nねえ、こっち見てよ — \"Hey, look at me\"\nふふっ、そんなに見つめないで〜 — \"Hehe, don't stare so much~\"\nもう、照れるじゃん — \"Ugh, you're making me blush",
+    "prompt_source": "params.prompt",
+    "enhanced_prompt": null,
+    "input_references": [
+      {
+        "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3BtsEcww7blE0e9EKFuXmUaobas/3e05ebbe-fe5f-48c8-b9ee-ca2738fd0b4b.png",
+        "role": "image"
+      }
+    ],
+    "input_reference_status": "published",
+    "input_note": null,
+    "output_url": "https://d8j0ntlcm91z4.cloudfront.net/user_2wDWm2YaJxebxmfrtCbM5DtoaOz/76b42d33-2d35-402d-9151-63e70b2099d6_hs_wm.mp4",
+    "source_url": "https://higgsfield.ai/publications/bb569f72-5ea1-46df-b1f4-c2b4db77c7cf",
+    "source_api": "https://fnf-api-gw.higgsfield.ai/fnf/publications/community/approved",
+    "job_set_type": "seedance_2_5",
+    "likes": 112,
+    "views": 18516,
+    "metric_scope": "Higgsfield generated video publication",
+    "popularity_rank_in_video_pool": 109,
+    "original_prompt_excerpt": "First-person POV — the camera is the viewer's own eyes."
+  },
+  "folder": "C:\\Users\\张锦鹏\\Desktop\\AI视频平台爬虫结果汇总\\higgs爬虫结果\\Playful First Person Encounter on a City Bus",
+  "downloads": [
+    {
+      "file": "C:\\Users\\张锦鹏\\Desktop\\AI视频平台爬虫结果汇总\\higgs爬虫结果\\Playful First Person Encounter on a City Bus\\Input reference\\01_image.png",
+      "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3BtsEcww7blE0e9EKFuXmUaobas/3e05ebbe-fe5f-48c8-b9ee-ca2738fd0b4b.png",
+      "bytes": 2754608,
+      "sha256": "775ee5d2c84613c7949a65c3f5ddf6f5c08f7db9af0edf0dfe9ec97b809705a4",
+      "kind": "image"
+    },
+    {
+      "file": "C:\\Users\\张锦鹏\\Desktop\\AI视频平台爬虫结果汇总\\higgs爬虫结果\\Playful First Person Encounter on a City Bus\\生成视频成品.mp4",
+      "url": "https://d8j0ntlcm91z4.cloudfront.net/user_2wDWm2YaJxebxmfrtCbM5DtoaOz/76b42d33-2d35-402d-9151-63e70b2099d6_hs_wm.mp4",
+      "bytes": 2614302,
+      "sha256": "0e8a8f25dbc644990e81bb00d79cdcceb056b8f991591ed27c1f366179b669e1",
+      "kind": "video"
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "record": {
+    "id": "e7276666-34df-4d0c-9f3b-b592090ee838",
+    "title": "Denim Corset and Faux Fur Street Portrait",
+    "title_source": "generated_description_from_prompt",
+    "kind": "image",
+    "prompt": "A medium shot captures a young Asian woman in a stylized outfit, standing against a textured, weathered wall. She wears a form-fitted, light denim corset with dark accents and oversized metallic grommets, paired with a short, matching denim skirt. Her ensemble includes dramatic, oversized hoop earrings and a chunky necklace. Her arms are draped in a brown faux fur jacket with voluminous sleeves. She carries a small, cream-colored handbag with decorative holes and a dangling key charm. Her stockings are lace-trimmed, complementing her knee-high, black heeled boots. The setting features an urban, distressed wall with visible cracks and wires. The image employs natural daylight, creating a warm, muted color palette that enhances the bohemian, fashion-forward mood and commemorates an offbeat, eclectic style.\nHEX VALUES: [\"#d2cbb3\", \"#dcd6be\", \"#c8bfa5\", \"#978a76\", \"#b9af96\", \"#a99c86\", \"#433b35\", \"#8d7760\", \"#0e0d10\", \"#79614d\", \"#282423\", \"#654e3d\", \"#717169\", \"#575751\", \"#e5e2d1\"]",
+    "prompt_source": "params.prompt",
+    "input_references": [],
+    "input_note": "原始生成参数未列出参考图（文生图）；没有使用封面或成品代替 Input reference。",
+    "output_url": "https://d8j0ntlcm91z4.cloudfront.net/user_35h9Zqn0Bk5qurQOPUM7laOSfXO/hf_20260213_201650_322c2e1d-2643-4f06-8c06-dfda0246b527.png",
+    "source_url": "https://higgsfield.ai/publications/e7276666-34df-4d0c-9f3b-b592090ee838",
+    "likes": 1035,
+    "views": 131149,
+    "metric_scope": "Higgsfield publication",
+    "model": "text2image_soul_v2",
+    "collected_at": "2026-11-22T09:34:03.219Z",
+    "original_prompt_excerpt": "A medium shot captures a young Asian woman in a stylized outfit, standing against a"
+  },
+  "folder": "C:\\Users\\张锦鹏\\Desktop\\AI视频平台爬虫结果汇总\\higgs爬虫结果\\Denim Corset and Faux Fur Street Portrait",
+  "downloads": [
+    {
+      "file": "C:\\Users\\张锦鹏\\Desktop\\AI视频平台爬虫结果汇总\\higgs爬虫结果\\Denim Corset and Faux Fur Street Portrait\\生成图片成品.png",
+      "url": "https://d8j0ntlcm91z4.cloudfront.net/user_35h9Zqn0Bk5qurQOPUM7laOSfXO/hf_20260213_201650_322c2e1d-2643-4f06-8c06-dfda0246b527.png",
+      "bytes": 5088946,
+      "sha256": "af28785368d0b55202186bf10ab8d81b21d3cb4478abd3f1733e63eee9e27bb1",
+      "kind": "image"
+    }
+  ]
+}

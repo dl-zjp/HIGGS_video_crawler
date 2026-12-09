@@ -1,0 +1,57 @@
+{
+  "record": {
+    "id": "b5f84d9d-a9db-472c-9ece-fed23857b096",
+    "publication_id": "69bb6480-4fa2-460d-93f8-03317dc7d45c",
+    "title": "Exhausted Treadmill Sprint in a Red Studio",
+    "title_source": "generated_description_from_prompt",
+    "kind": "video",
+    "prompt": "ONE UNBROKEN 15-SECOND TAKE, 16:9, no cuts — ONE camera, ONE location, ONE continuous movement from the first frame to the last.\n\n<<<image_1>>> = the location: an empty studio room with deep dusty-RED walls meeting at soft corners and a pale blush-grey floor, a broad soft pool of light spilling across the floor from a source above and outside frame; no furniture, no props, no windows — a bare, silent, minimal red box. INTO THIS ROOM, ADD ONE OBJECT: a BRIGHT WHITE TREADMILL standing alone in the center of the light pool — a clean white frame, white side rails and white deck panels with a light pale-grey running belt and a small blank console; the whole machine is light, glossy and bright, standing out crisply against the deep red walls. It is placed so that it FACES THE CAMERA HEAD-ON, the belt running toward the lens, nothing else in the room.\n<<<image_2>>> = the girl: mid-twenties, warm brown skin, a large voluminous curly brown afro with a soft fringe, brown eyes, natural brows, glossy nude lips, small silver hoop earrings and a fine silver chain; a cropped mustard-yellow polo sweatshirt with a royal-blue collar and cuffs, a black bubble-hem midi skirt, white ankle socks, blue running sneakers. Exactly this face and look.\n\nTHE SETUP: she runs on the white treadmill FACING THE CAMERA — body squared to the lens, feet driving forward toward the camera on the belt, the empty red room around and behind her, the light pool on the floor beneath the machine.\n\nSHE IS RUNNING HARD FROM THE VERY FIRST FRAME AND NEVER EASES OFF: the belt is already fast at 0.0s and stays fast for the entire clip; she is deep into the effort from the start — already out of breath, already sweating, already fighting for air — and the strain only accumulates as the clip goes on. There is no warm-up, no slow section, no recovery.\n\nTHE ONE MOVEMENT: the camera starts in an EXTREME CLOSE-UP of her face and pulls back along one slow, perfectly continuous straight dolly — never stopping, never jumping — until the WHOLE WHITE TREADMILL and the red room are in frame. That is the only camera motion in the whole clip: no pan, no tilt, no orbit, no reframing, no cuts. Anamorphic lens shot wide open: at the start a razor-thin plane of focus on her eyes with the room dissolved into wide oval bokeh, the space gradually resolving and opening up as the camera retreats; gentle anamorphic edge falloff, no exaggerated flare streaks.\n\nTHE ARC — exact beats and timings:\n0.0–3.5s — EXTREME CLOSE-UP, ALREADY SPENT: her face fills the frame, skin shining with sweat — visible droplets standing along her hairline and temples, one sliding down her cheek — mouth open, breathing in loud ragged pulls and pushing out hard audible exhales, nostrils flaring, damp curls stuck to her forehead, eyes squinting and blinking sweat away, jaw tight, but she keeps her gaze locked forward into the lens as her whole head bounces with the pounding rhythm of her stride.\n3.5–7.5s — pulled back to CHEST-UP: arms pumping fast, shoulders working, chest heaving in quick heavy breaths; her afro bouncing hard with every stride, the silver chain jumping at her collarbone, sweat darkening the collar of her polo, throat working between gasps.\n7.5–11.5s — pulled back to FULL BODY: the full machine of her running body on the bright white treadmill — feet hammering the pale belt in a fast rhythm, the skirt lifting with the airflow, elbows driving, hair flying with every impact; her breathing louder and more ragged, head tipping back for a beat to grab air before snapping forward again.\n11.5–15.0s — WIDE, THE WHOLE TREADMILL AND ROOM: she is sprinting flat out on the white machine in the middle of the empty red space, the belt roaring, curls whipping, shoulders lifting with each heaving breath, legs starting to feel heavy but never slowing — completely spent and still going, small and alone in the big red room, the white treadmill glowing bright against the red walls. The clip ends mid-stride on a hard exhale.\n\nTHE HAIR IS A KEY ELEMENT: her voluminous curls must react to every stride throughout — a heavy rhythmic bounce from the first frame, curls separating, springing, whipping and sticking to her damp forehead and temples, never a stiff or helmet-like mass.\n\nNATURAL SOUND: the hum and rhythmic slap of the treadmill belt at speed, her fast footfalls, loud ragged panting and hard exhales throughout, the faint room tone of an empty studio. No music.\n\nREALISM: photoreal studio footage, one soft overhead source only — warm light bouncing off the red walls onto her skin and glancing off the white machine, gentle falloff into the corners; natural color, fine natural grain, no grading, no presets, no filters. Real physics: her stride is short and quick at speed, sweat runs and drips, the skirt lifts with airflow, her body moves with true weight and impact; the exhaustion is physical and involuntary, never performed.\n\nHYPER-DETAILED, HUMAN FACE: real skin texture at all times — visible pores, fine peach fuzz, natural unevenness, real sweat droplets forming along the hairline and temples and sliding down her face and neck, damp curls clinging to the skin, individual lashes wet and clumping, true moisture on the lips and teeth, small muscles tensing around the eyes and jaw — absolutely no smoothing, no beauty filter, no plastic skin.\n\nShe is exactly the woman from <<<image_2>>> and the room is exactly <<<image_1>>> with the white treadmill added; correct anatomy, two arms, two legs, five fingers per hand, the same outfit throughout.\n\nNEGATIVE: no dark or black treadmill, no coloured treadmill, no cuts, no second camera movement, no pan, no tilt, no orbit, no reframing, no change of location, no other furniture or props in the room, no treadmill turned sideways, no running away from the camera, no walking, no slow jogging, no warm-up section, no stopping or slowing at any point, no dry or fresh-looking face, no calm or effortless expression, no music, no color presets or grading, no beauty filter, no smoothing, no slow motion, no speed ramps, no second person, no logos or lettering, no readable text on the treadmill console, no captions, no watermark, no exaggerated anamorphic flares, no stiff or frozen hair, no floating or weightless running, no exaggerated theatrical acting, no extra fingers, no warped hands, no morphing face, no glitch, no black frames.",
+    "prompt_source": "params.prompt",
+    "enhanced_prompt": null,
+    "input_references": [
+      {
+        "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3HrUZEqvogBOowmw1C0BIb3oNDN/a378d1de-ac1d-4dc6-8fd7-8b7762b362f7.png",
+        "role": "image"
+      },
+      {
+        "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3HrUZEqvogBOowmw1C0BIb3oNDN/62086f43-acac-4dbb-bcf9-124f0fd71045.png",
+        "role": "image"
+      }
+    ],
+    "input_reference_status": "published",
+    "input_note": null,
+    "output_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3HrUZEqvogBOowmw1C0BIb3oNDN/hf_20260814_041544_b5f84d9d-a9db-472c-9ece-fed23857b096_wm3.mp4",
+    "source_url": "https://higgsfield.ai/publications/69bb6480-4fa2-460d-93f8-03317dc7d45c",
+    "source_api": "https://fnf-api-gw.higgsfield.ai/fnf/publications/community/approved",
+    "job_set_type": "seedance_2_5",
+    "likes": 376,
+    "views": 95484,
+    "metric_scope": "Higgsfield generated video publication",
+    "popularity_rank_in_video_pool": 19,
+    "original_prompt_excerpt": "ONE UNBROKEN 15-SECOND TAKE, 16:9, no cuts — ONE camera, ONE location, ONE continuous movement from "
+  },
+  "folder": "C:\\Users\\张锦鹏\\Desktop\\AI视频平台爬虫结果汇总\\higgs爬虫结果\\Exhausted Treadmill Sprint in a Red Studio",
+  "downloads": [
+    {
+      "file": "C:\\Users\\张锦鹏\\Desktop\\AI视频平台爬虫结果汇总\\higgs爬虫结果\\Exhausted Treadmill Sprint in a Red Studio\\Input reference\\01_image.png",
+      "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3HrUZEqvogBOowmw1C0BIb3oNDN/a378d1de-ac1d-4dc6-8fd7-8b7762b362f7.png",
+      "bytes": 2305479,
+      "sha256": "71f480b05700fd5cfc9609418c40d84235bb4bd83f53f49f2ca2e9d58a463fcb",
+      "kind": "image"
+    },
+    {
+      "file": "C:\\Users\\张锦鹏\\Desktop\\AI视频平台爬虫结果汇总\\higgs爬虫结果\\Exhausted Treadmill Sprint in a Red Studio\\Input reference\\02_image.png",
+      "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3HrUZEqvogBOowmw1C0BIb3oNDN/62086f43-acac-4dbb-bcf9-124f0fd71045.png",
+      "bytes": 2887640,
+      "sha256": "db10b2abf6b4139e647d0f5de2ede396509b226b9a41db02b5ea7db314c9b908",
+      "kind": "image"
+    },
+    {
+      "file": "C:\\Users\\张锦鹏\\Desktop\\AI视频平台爬虫结果汇总\\higgs爬虫结果\\Exhausted Treadmill Sprint in a Red Studio\\生成视频成品.mp4",
+      "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3HrUZEqvogBOowmw1C0BIb3oNDN/hf_20260814_041544_b5f84d9d-a9db-472c-9ece-fed23857b096_wm3.mp4",
+      "bytes": 10712315,
+      "sha256": "cc492a1bead293adceae30b08d85c7392bf0dd664d0d110bb4f88577fc8c0ba3",
+      "kind": "video"
+    }
+  ]
+}

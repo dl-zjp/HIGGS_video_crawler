@@ -1,0 +1,30 @@
+{
+  "record": {
+    "id": "6291fa30-545f-40bc-be3f-317e0560d7cc",
+    "title": "Purple Satin Dress in a Tatami Room",
+    "title_source": "generated_description_from_prompt",
+    "kind": "image",
+    "prompt": "Medium shot of a young woman with long dark hair styled in soft waves, wearing a purple satin slip dress with a knotted scarf detail at the neck, deadpan expression. She is leaning back on her right arm on a tatami mat floor in a small Japanese-style room, soft wooden shoji panels and minimal painted nature motifs in background. Her left hand plays with the dress fabric, a small tray of bright red cherries and patterned cup on a low table beside her. Harsh on-camera flash with flat, high-key exposure mimics early 2000s digicam snapshot, hard shadow behind her, pastel yet muted palette of cream, soft green and purple, lo-fi editorial, subtle skin glow, artful clutter.",
+    "prompt_source": "params.prompt",
+    "input_references": [],
+    "input_note": "原始生成参数未列出参考图（文生图）；没有使用封面或成品代替 Input reference。",
+    "output_url": "https://d8j0ntlcm91z4.cloudfront.net/user_36Hwty94QweUxs82UEGsxmReIrf/hf_20260218_140038_120113cf-5b10-46ba-ba39-5d48cd88b4e2.png",
+    "source_url": "https://higgsfield.ai/publications/6291fa30-545f-40bc-be3f-317e0560d7cc",
+    "likes": 394,
+    "views": 13042,
+    "metric_scope": "Higgsfield publication",
+    "model": "text2image_soul_v2",
+    "collected_at": "2026-11-22T09:34:03.219Z",
+    "original_prompt_excerpt": "Medium shot of a young woman with long dark hair styled in soft waves, wearing a purple"
+  },
+  "folder": "C:\\Users\\张锦鹏\\Desktop\\AI视频平台爬虫结果汇总\\higgs爬虫结果\\Purple Satin Dress in a Tatami Room",
+  "downloads": [
+    {
+      "file": "C:\\Users\\张锦鹏\\Desktop\\AI视频平台爬虫结果汇总\\higgs爬虫结果\\Purple Satin Dress in a Tatami Room\\生成图片成品.png",
+      "url": "https://d8j0ntlcm91z4.cloudfront.net/user_36Hwty94QweUxs82UEGsxmReIrf/hf_20260218_140038_120113cf-5b10-46ba-ba39-5d48cd88b4e2.png",
+      "bytes": 3972081,
+      "sha256": "86b80691c3651231c034403ba51dfcf5e02e1395b3a4f9c780d6550162587ebf",
+      "kind": "image"
+    }
+  ]
+}

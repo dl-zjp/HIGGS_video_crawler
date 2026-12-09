@@ -1,0 +1,70 @@
+{
+  "record": {
+    "id": "cd92037e-b4eb-4a42-aca4-afa7b88a6271",
+    "publication_id": "b7fc4d2c-5959-48cf-baea-ef9e9ae06a7b",
+    "title": "Pitchup App Finds Local Pickup Soccer",
+    "title_source": "generated_description_from_prompt",
+    "kind": "video",
+    "prompt": "11-sec TikTok UGC, 9:16, iPhone\n0:00–0:03 | Selfie close-up, front camera, young man mid-twenties named Erik with tousled shoulder-length dirty-blonde curly hair falling around his face, light stubble, hazel eyes, natural skin, wearing a plain neutral charcoal-grey football jersey (short sleeves, crew neck, lightweight breathable fabric, no logos or branding) paired with matching plain black athletic shorts, standing on the edge of a turf soccer field. Behind him out of focus: tall black netting, steel floodlight pole, hazy Manhattan skyline catching golden-hour light. He pushes a curl out of his eyes, gives a half-smirk into the lens. Laid-back \"bro, listen\" energy.\n0:03–0:08 | Camera flips to iPhone screen showing <<<web_product:cfd0a971-e80e-421e-abd7-4d1dc92d539a>>>, static, no scrolling. His finger taps the \"TONIGHT — 12+ matches near you\" banner, then scrolls through the match list — \"Midweek Mashup\" at Hackney Marshes, 8/10 players — then taps into the match detail screen and selects the \"MID\" position button, finally hovering over the neon-green \"JOIN MATCH\" button. \"Okay real talk — I just moved here and had literally nobody to kick a ball with. Found this app called Pitchup, it shows you every pickup match near you tonight. Pick your level, pick your position, tap join. That's it — I had a game locked in within a day.\"\n0:08–0:11 | Camera flips back, handheld, now mid-field on the turf — Erik jogging backwards with a white soccer ball at his feet, wearing the same plain charcoal-grey unbranded football jersey and black shorts, now with a pair of plain black football cleats, grinning wide, a bit sweaty with jersey slightly clinging to him, the Manhattan skyline silhouetted behind him under a dusty pink and blue dusk sky, floodlights just coming on, other players small in the background. He flicks the ball up with his toe, catches it in his hand, points at the camera. \"Seriously. Download it. I'll see you on the pitch.\" He drops the ball and turns to sprint after it. End.\nOne take, golden-to-dusk outdoor setup — warm waning sunlight, soft haze over the skyline, live ambient sounds of distant shouts and ball kicks. No text overlays, no TikTok UI, raw footage. Chill confident guy-who-just-found-his-people tone that builds into genuine hype and joy. <<<web_product:cfd0a971-e80e-421e-abd7-4d1dc92d539a>>> <<<avatar:e572fd1d-eed1-4dff-b9ef-d48c2e652477>>>",
+    "prompt_source": "params.prompt",
+    "enhanced_prompt": "Use Image 1 as the primary visual reference for the character, wardrobe, soccer-field environment, lighting (golden hour fading to dusk), and the Pitchup UI look.\n\nShot vertically, handheld, as if filmed on an iPhone held in portrait for a TikTok/Reels-style UGC ad. Raw footage only: no text overlays, no TikTok UI, no subtitles.\n\nCast: One on-camera creator, Erik (mid-20s athletic guy; tousled shoulder-length dirty-blonde curly hair falling into his face, light stubble, hazel eyes, natural skin). Wardrobe: plain unbranded charcoal-grey football jersey (short sleeves, crew neck, lightweight fabric, no logos) + plain black athletic shorts; later also plain black football cleats. Setting: edge of a turf soccer field with tall black netting, a steel floodlight pole, and a hazy Manhattan skyline in the background; live ambient audio of distant shouts and ball kicks.\n\nArchetype/performance: laid-back “bro, listen” confidence that builds into genuine joy. Warm, casual voice; expressive eyebrows; half-smirk; easy head tilts; playful pointing; animated, athletic body language.\n\nStance: Erik performs as a confident, convinced advocate for Pitchup—he already uses it and is recommending it. No first-time-discovery reactions, no surprise/confusion aimed at the app, no skepticism.\n\nThe video opens on an unexpected hook in the very first moment—an extreme close handheld start where a white soccer ball suddenly pops up into frame near the lens and Erik quickly snatches it down with a grin, immediately breaking the scroll. No slow intro, no calm establishing shot.\n\nUI surface: The service’s UI is shown on a smartphone held in Erik’s hand.\n\nSelfie-framing invisibility: When the camera is in selfie framing on Erik’s face, the filming phone and Erik’s arm holding it are not visible inside the frame, matching how real TikTok/Reels selfie videos look.\n\nShot structure: One continuous handheld take with aggressive in-camera reframing (no fades). The framing changes quickly between: (1) selfie close-up at the sideline, (2) a tight POV on the UI phone held up to the lens with Erik’s face blurred behind it, (3) a wider handheld view mid-field as he jogs backward with the ball. No repeated angles back-to-back; no repeated gestures; keep the performance constantly active.\n\nAction beats:\n- Beat 1 (selfie close-up): Erik pushes a curl out of his eyes, half-smirks, and leans toward the lens like he’s about to let you in on something.\n- Beat 2 (show the UI phone close to lens): Erik snaps the camera down to the phone screen and emphatically points near the “TONIGHT — 12+ matches near you” area and the match list (without touching the screen), then looks past the phone toward the viewer with a knowing look.\n- Beat 3 (mid-field): Reframe wider as Erik jogs backward on the turf with the ball at his feet, grinning and slightly sweaty; he flicks the ball up with his toe, catches it in one hand, points straight at the camera, drops the ball, and turns to sprint after it. End abruptly on motion (no lingering hold).\n\nDialogue (deliver exactly as written below in double quotes—verbatim, word-for-word, with no paraphrasing, rewording, shortening, expanding, or substitution of any kind):\n- Erik says, \"Okay real talk — I just moved here and had literally nobody to kick a ball with. Found this app called Pitchup, it shows you every pickup match near you tonight. Pick your level, pick your position, tap join. That's it — I had a game locked in within a day.\"\n- Erik (mid-field, pointing) says, \"Seriously. Download it. I'll see you on the pitch.\"\n\nPacing/energy: visually fast-paced and continuously active with real UGC energy—animated facial shifts and gestures layered with the dialogue. Erik speaks like a real person (not robotic), with clear enunciation. No slow motion, no fades, no dramatic pauses, no dead air, no lingering frames, no repeated actions/lines/angles.\n\nUI rendering + static: Show the Pitchup app screen matching Image 1 (dark UI, “FIND YOUR MATCH” and the neon “TONIGHT” banner with nearby matches list). The UI on the phone screen stays completely static throughout the video—no scrolling, no animations, no loading, no notifications, no screen transitions, no cursor, nothing moving.\n\nUI interaction: No character taps, swipes, scrolls, types, or interacts with the interface in any way—Erik only holds the phone up and points/gestures around it while continuing to actively perform.\n\nDevice physicality: The phone is held naturally as a real physical object with correct proportions, weight, and perspective—no floating, no warping, no impossible angles, and the screen stays flat and rectangular within the device frame. At least once, a subtle realistic light reflection drifts across the phone glass screen as it tilts, without obscuring legibility (a surface glare, not a UI animation).",
+    "input_references": [
+      {
+        "url": "https://cdn.higgsfield.ai/marketing_studio_avatar/0e8cbf42-5353-4cab-856e-d91fced7caf8.webp",
+        "role": "avatar:e572fd1d-eed1-4dff-b9ef-d48c2e652477",
+        "evidence_field": "params.avatars[0].url"
+      },
+      {
+        "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3Cfdr00kbZ1hJCLpPQkaicInqxv/eabf5141-e61a-4bfd-906b-fbd021b220bc.png",
+        "role": "product:cfd0a971-e80e-421e-abd7-4d1dc92d539a",
+        "evidence_field": "params.products[0].images[0]"
+      },
+      {
+        "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3Cfdr00kbZ1hJCLpPQkaicInqxv/327d9d07-4c45-443e-9676-f3d03f3fb17e.png",
+        "role": "web_product:cfd0a971-e80e-421e-abd7-4d1dc92d539a",
+        "evidence_field": "params.web_products[0].medias[0].url"
+      }
+    ],
+    "input_reference_status": "public_input_assets_downloaded",
+    "output_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3Cfdr00kbZ1hJCLpPQkaicInqxv/hf_20260422_005308_cd92037e-b4eb-4a42-aca4-afa7b88a6271.mp4",
+    "source_url": "https://higgsfield.ai/publications/b7fc4d2c-5959-48cf-baea-ef9e9ae06a7b",
+    "source_api": "https://fnf-api-gw.higgsfield.ai/fnf/publications/community/approved",
+    "job_set_type": "marketing_studio_video",
+    "likes": 167,
+    "views": 24213,
+    "metric_scope": "Higgsfield generated video publication",
+    "popularity_rank_in_video_pool": 83,
+    "original_prompt_excerpt": "11-sec TikTok UGC, 9:16, iPhone 0:00–0:03 | Selfie close-up, front camera, young man mid-twenties na"
+  },
+  "folder": "C:\\Users\\张锦鹏\\Desktop\\AI视频平台爬虫结果汇总\\higgs爬虫结果\\Pitchup App Finds Local Pickup Soccer",
+  "downloads": [
+    {
+      "file": "C:\\Users\\张锦鹏\\Desktop\\AI视频平台爬虫结果汇总\\higgs爬虫结果\\Pitchup App Finds Local Pickup Soccer\\生成视频成品.mp4",
+      "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3Cfdr00kbZ1hJCLpPQkaicInqxv/hf_20260422_005308_cd92037e-b4eb-4a42-aca4-afa7b88a6271.mp4",
+      "bytes": 10917878,
+      "sha256": "e2de80ebbe8a21018a7f1461f2868c5c38380a51c968344620051fcdfac44de5",
+      "kind": "video"
+    },
+    {
+      "file": "C:\\Users\\张锦鹏\\Desktop\\AI视频平台爬虫结果汇总\\higgs爬虫结果\\Pitchup App Finds Local Pickup Soccer\\Input reference\\01_avatar.webp",
+      "url": "https://cdn.higgsfield.ai/marketing_studio_avatar/0e8cbf42-5353-4cab-856e-d91fced7caf8.webp",
+      "bytes": 428064,
+      "sha256": "f91f61e1c08492b316e5275e5cda40661f643f0b15b60d923f890954153d99f9",
+      "kind": "image"
+    },
+    {
+      "file": "C:\\Users\\张锦鹏\\Desktop\\AI视频平台爬虫结果汇总\\higgs爬虫结果\\Pitchup App Finds Local Pickup Soccer\\Input reference\\02_product.png",
+      "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3Cfdr00kbZ1hJCLpPQkaicInqxv/eabf5141-e61a-4bfd-906b-fbd021b220bc.png",
+      "bytes": 6871798,
+      "sha256": "77bfb7b93251d79dde43940283ff505cb33529db94fdf4974c251a456534b7d9",
+      "kind": "image"
+    },
+    {
+      "file": "C:\\Users\\张锦鹏\\Desktop\\AI视频平台爬虫结果汇总\\higgs爬虫结果\\Pitchup App Finds Local Pickup Soccer\\Input reference\\03_web_product.png",
+      "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3Cfdr00kbZ1hJCLpPQkaicInqxv/327d9d07-4c45-443e-9676-f3d03f3fb17e.png",
+      "bytes": 6871798,
+      "sha256": "77bfb7b93251d79dde43940283ff505cb33529db94fdf4974c251a456534b7d9",
+      "kind": "image"
+    }
+  ]
+}

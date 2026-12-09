@@ -1,0 +1,46 @@
+{
+  "record": {
+    "id": "1fb8253c-0338-4648-933d-c1e53e84eeb7",
+    "publication_id": "ffa3da9e-feec-447d-9277-266c81ee27c7",
+    "title": "Japanese Chocolate Commercial with Animated Characters",
+    "title_source": "generated_description_from_prompt",
+    "kind": "video",
+    "prompt": "chocolate japanese style commercial, with chocolate crunching, pieces breaking, hands passing chocolate to each other, japanese happy people smiling while biting, and these little characters animated ",
+    "prompt_source": "params.prompt",
+    "enhanced_prompt": "Create a 12s premium CGI + live-action hybrid Japanese snack commercial (TVCM vibe), ultra-saturated candy colors, kawaii energy, crisp studio lighting with glossy specular highlights, subtle film grain, chromatic aberration accents, and meticulous macro food cinematography; Cut 1: wide establishing on a retro pastel neon grid set (lavender/yellow/blue), soft bokeh sparkles drifting, the exact product package from the reference image slides into frame and skids to a stop, camera doing a fast dolly-in with a tiny speed-ramp; Cut 2: extreme macro (100mm) on the wrapper’s print texture and ink dots as the illustrated girl, cat, and tiny mascots subtly blink and “inflate” into dimensional embossing, micro-glitter twinkling along the edges; Cut 3: a clean top-light blooms and the chocolate bar rises from the opened wrapper in a precise mechanical lift, each segment catching sharp rim light, camera tilt-up revealing the full bar with pristine edges; Cut 4: snap-cut to ultra slow-motion macro of a single segment being snapped off—perfect fracture line, shower of crunchy crumbs and micro flakes (high-detail particle sim) popping toward lens, with tactile, loud, dry “CRUNCH” foley emphasis; Cut 5: whip-pan to a hand-off—one hand passes the snapped piece to another hand across frame, motion blur streaks and a manga-style burst of abstract shapes (no readable text) trails the movement; Cut 6: match cut to live-action close-up of a smiling young adult in colorful Harajuku-inspired styling taking a bite, eyes bright, chocolate flecks catching the light as the bite lands with a satisfying crunch; Cut 7: cut to an even tighter macro of the bitten edge—teeth marks and layered crisp structure visible, crumbs tumbling in slow motion onto a glossy pastel surface, shallow depth of field; Cut 8: the wrapper’s illustrated characters fully hop out as tiny 3D mascots (same designs/colors as the packaging art), landing on the chocolate segment and waving as they surf the falling crumbs, camera doing a playful handheld-style micro-shake; Cut 9: rapid rhythmic cut montage—two hands break a second piece, then immediately pass it onward, then a third hand catches it (three beats in one cut via whip-pan stitching), each pass punctuated by crunchy shard particles; Cut 10: overhead shot of multiple chocolate segments arranged like a clock, hands enter from all sides and grab a piece at once, the mascots zip between fingers leaving glitter trails, lighting turns slightly more festival-like with soft volumetric rays; Cut 11: dynamic 360° orbit around a small group in a bright arcade-photo-booth environment as they share and bite in sequence (one after another), big genuine smiles, perfectly timed crunchy bites, confetti-like crumbs floating as if in low gravity; Cut 12: final hero pack shot—product package front and center perfectly sharp (exact artwork preserved), chocolate bar segments fanned behind with glossy highlights, the tiny mascots pose around the wrapper and wave, sparkles pulse in the background grid as the camera eases in and holds for a clean premium finish (no added end text).",
+    "input_references": [
+      {
+        "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3Bu8kApHUBmQcoBNUYoyCcOGJne/bc4090a9-5485-48ea-ada3-5d721ff608e6.png",
+        "role": "image"
+      }
+    ],
+    "input_reference_status": "published",
+    "input_note": null,
+    "output_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3Bu8kApHUBmQcoBNUYoyCcOGJne/hf_20260414_170749_3474b08b-9dc4-49e6-b6e2-4af862eff61d.mp4",
+    "source_url": "https://higgsfield.ai/publications/ffa3da9e-feec-447d-9277-266c81ee27c7",
+    "source_api": "https://fnf-api-gw.higgsfield.ai/fnf/publications/community/approved",
+    "job_set_type": "marketing_studio_video",
+    "likes": 618,
+    "views": 72149,
+    "metric_scope": "Higgsfield generated video publication",
+    "popularity_rank_in_video_pool": 13,
+    "original_prompt_excerpt": "chocolate japanese style commercial, with chocolate crunching, pieces breaking, hands passing chocol"
+  },
+  "folder": "C:\\Users\\张锦鹏\\Desktop\\AI视频平台爬虫结果汇总\\higgs爬虫结果\\Japanese Chocolate Commercial with Animated Characters",
+  "downloads": [
+    {
+      "file": "C:\\Users\\张锦鹏\\Desktop\\AI视频平台爬虫结果汇总\\higgs爬虫结果\\Japanese Chocolate Commercial with Animated Characters\\Input reference\\01_image.png",
+      "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3Bu8kApHUBmQcoBNUYoyCcOGJne/bc4090a9-5485-48ea-ada3-5d721ff608e6.png",
+      "bytes": 2722763,
+      "sha256": "01b133ebe11bb082f53193c424a18544de22eef2666810975f34055ac40e68f5",
+      "kind": "image"
+    },
+    {
+      "file": "C:\\Users\\张锦鹏\\Desktop\\AI视频平台爬虫结果汇总\\higgs爬虫结果\\Japanese Chocolate Commercial with Animated Characters\\生成视频成品.mp4",
+      "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3Bu8kApHUBmQcoBNUYoyCcOGJne/hf_20260414_170749_3474b08b-9dc4-49e6-b6e2-4af862eff61d.mp4",
+      "bytes": 7439894,
+      "sha256": "0748266a371d1fa643f34655fda5c96d2e5a6bbf75dc3425f442384ff28a88bb",
+      "kind": "video"
+    }
+  ]
+}

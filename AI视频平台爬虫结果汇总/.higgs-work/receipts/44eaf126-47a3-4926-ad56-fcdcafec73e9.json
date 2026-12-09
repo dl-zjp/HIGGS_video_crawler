@@ -1,0 +1,51 @@
+{
+  "record": {
+    "id": "44eaf126-47a3-4926-ad56-fcdcafec73e9",
+    "title": "Why Serifs Feel Trustworthy",
+    "kind": "video",
+    "prompt": "A typography explainer on the psychology and semiotics of serif typefaces, with historical and branding examples.",
+    "input_references": [
+      {
+        "url": "https://static-public-media.higgsfield.ai/ai-reels-presets/71ccee15-ecdc-47e1-9e97-6a1a3fead1a0.mp4",
+        "role": "reference_video"
+      },
+      {
+        "url": "https://static-public-media.higgsfield.ai/ai-reels-presets/f2d56a40-ad84-4c56-99ce-5794028b47a9.png",
+        "role": "character_image"
+      }
+    ],
+    "output_url": "https://static-public-media.higgsfield.ai/ai-reels-presets/cd3b581a-a426-4bae-910b-e5a8e8e3d631.mp4",
+    "source_url": "https://higgsfield.ai/shorts-studio",
+    "likes": 113758,
+    "views": 518601,
+    "metric_scope": "reference_social_video",
+    "title_source": "original",
+    "reference_source_url": "https://www.instagram.com/reel/Dc9Ll92szLk/",
+    "detail_api_url": "https://fnf-api-gw.higgsfield.ai/fnf-cms-api/ai-reels-presets/why-serifs-feel-trustworthy",
+    "script": "Why is the serif the face of the most trusted words ever? From Roman stone carvers to newspaper printers, every era chose it. It's the favorite for building luxury brands, and a famous online test found 45,000 readers believed a serif more. But why? Do we really know?\n\nWelcome to Chapter 1 of 7 of my new series, Typecast, where we break down the psychology and semiotics of a typeface and how it makes or breaks a brand. No font conspiracy theories. Okay, first I need to explain something. Psychology and semiotics are not the same.\n\nThe psychology of type is about perception. How a human receives and reads letter shapes through the nervous system. In other words, perception, human, brain, interpretation. Serifs usually mean tradition, trust, authority, and elegance. But careful, like any font, that changes depending on weight and contrast.\n\nA thin, high-contrast serif isn't a chunky slab, both are serifs, with totally different meanings. One says luxury, the other, strength, and the old west. So saying serifs just mean trust is staying on the surface. Semiotics, though, is about signs. What's available to your eyes?\n\nMeaning what we see, what we perceive, and what it makes us think. And serifs feel trustworthy because we've seen them all our lives, on stone carvings and old dictionaries. Talking about serifs means talking about permanence and memory. Serifs are also tied to storytelling.\n\nThat's why almost every novel you've ever read is set in one. Like this one, or this one. That's why so many brands use a serif as the backbone of their identity. A serif is a font of solid promises. Now you get why serifs are everywhere.\n\nWhat font should we talk about next week?"
+  },
+  "folder": "C:\\Users\\张锦鹏\\Desktop\\AI视频平台爬虫结果汇总\\higgs爬虫结果\\Why Serifs Feel Trustworthy",
+  "downloads": [
+    {
+      "file": "C:\\Users\\张锦鹏\\Desktop\\AI视频平台爬虫结果汇总\\higgs爬虫结果\\Why Serifs Feel Trustworthy\\Input reference\\01_reference_video.mp4",
+      "url": "https://static-public-media.higgsfield.ai/ai-reels-presets/71ccee15-ecdc-47e1-9e97-6a1a3fead1a0.mp4",
+      "bytes": 14863846,
+      "sha256": "69a026a84e55d8b7b4e41b58db5e9b2b9f73c5720c834e0856c6c100f620a578",
+      "kind": "video"
+    },
+    {
+      "file": "C:\\Users\\张锦鹏\\Desktop\\AI视频平台爬虫结果汇总\\higgs爬虫结果\\Why Serifs Feel Trustworthy\\Input reference\\02_character_image.png",
+      "url": "https://static-public-media.higgsfield.ai/ai-reels-presets/f2d56a40-ad84-4c56-99ce-5794028b47a9.png",
+      "bytes": 4608647,
+      "sha256": "a9506ae5520957e1434023b257ef8a69fdde33adb29273e390b6db96e4b20922",
+      "kind": "image"
+    },
+    {
+      "file": "C:\\Users\\张锦鹏\\Desktop\\AI视频平台爬虫结果汇总\\higgs爬虫结果\\Why Serifs Feel Trustworthy\\生成视频成品.mp4",
+      "url": "https://static-public-media.higgsfield.ai/ai-reels-presets/cd3b581a-a426-4bae-910b-e5a8e8e3d631.mp4",
+      "bytes": 63974757,
+      "sha256": "97a5cf6a7763c45f24e25319d5f27d91f578a7b65557dbba8aefe5c3fb78ade4",
+      "kind": "video"
+    }
+  ]
+}

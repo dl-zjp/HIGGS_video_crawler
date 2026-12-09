@@ -1,0 +1,51 @@
+{
+  "record": {
+    "id": "206e7238-93b7-4c23-847b-7bcce2b40472",
+    "title": "Talking Head Setup 006",
+    "kind": "video",
+    "prompt": "Travel essentials and a compact everyday carry setup.",
+    "input_references": [
+      {
+        "url": "https://static-public-media.higgsfield.ai/ai-reels-presets/c326661c-8775-4568-a23b-19116876160f.mp4",
+        "role": "reference_video"
+      },
+      {
+        "url": "https://static-public-media.higgsfield.ai/ai-reels-presets/a09185c0-63d4-433d-84f3-97a0eefc1757.png",
+        "role": "character_image"
+      }
+    ],
+    "output_url": "https://static-public-media.higgsfield.ai/ai-reels-presets/e47168b2-e109-4a77-911a-dd8517379f77.mp4",
+    "source_url": "https://higgsfield.ai/shorts-studio",
+    "likes": 17028,
+    "views": 440769,
+    "metric_scope": "reference_social_video",
+    "title_source": "original",
+    "reference_source_url": "https://www.instagram.com/reel/DeR89g6APZF/",
+    "detail_api_url": "https://fnf-api-gw.higgsfield.ai/fnf-cms-api/ai-reels-presets/new-27-10-006-talking-head-setup-006",
+    "script": null
+  },
+  "folder": "C:\\Users\\张锦鹏\\Desktop\\AI视频平台爬虫结果汇总\\higgs爬虫结果\\Talking Head Setup 006",
+  "downloads": [
+    {
+      "file": "C:\\Users\\张锦鹏\\Desktop\\AI视频平台爬虫结果汇总\\higgs爬虫结果\\Talking Head Setup 006\\Input reference\\01_reference_video.mp4",
+      "url": "https://static-public-media.higgsfield.ai/ai-reels-presets/c326661c-8775-4568-a23b-19116876160f.mp4",
+      "bytes": 4610583,
+      "sha256": "cb5a56f6fce5414c8b41ab5cc730a878017b4fef14fa29209896ad9d6e5c5952",
+      "kind": "video"
+    },
+    {
+      "file": "C:\\Users\\张锦鹏\\Desktop\\AI视频平台爬虫结果汇总\\higgs爬虫结果\\Talking Head Setup 006\\Input reference\\02_character_image.png",
+      "url": "https://static-public-media.higgsfield.ai/ai-reels-presets/a09185c0-63d4-433d-84f3-97a0eefc1757.png",
+      "bytes": 2768361,
+      "sha256": "cb0d732317311f7828ce65bf61b56f2efb0fd138c41d2b58c0626764c791b9f7",
+      "kind": "image"
+    },
+    {
+      "file": "C:\\Users\\张锦鹏\\Desktop\\AI视频平台爬虫结果汇总\\higgs爬虫结果\\Talking Head Setup 006\\生成视频成品.mp4",
+      "url": "https://static-public-media.higgsfield.ai/ai-reels-presets/e47168b2-e109-4a77-911a-dd8517379f77.mp4",
+      "bytes": 23734441,
+      "sha256": "d30f88cee442fbf471d415d5d161a7d1da334ca9bfc727fb8d9860ffc37789d4",
+      "kind": "video"
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "record": {
+    "id": "d583f9aa-f200-4ead-8aec-aa20c2ece44d",
+    "publication_id": "18d5e4b4-723d-4b26-9fb7-91d23c7819aa",
+    "title": "Black Top and Striped Skirt Try On",
+    "title_source": "generated_description_from_prompt",
+    "kind": "video",
+    "prompt": "<<<avatar:bcd9e6ee-c000-48e6-9f4b-a20fc2a674f7>>>Промт:\nA 15-second vertical (9:16) UGC try-on video filmed on a smartphone. A young East Asian woman with a short black bob haircut stands in front of a full-length mirror in a minimalist bedroom — neutral beige walls, natural daylight from a window. Handheld selfie-style camera, authentic influencer energy, slightly warm tones.\n0–3s: She faces the mirror camera wearing a simple white bathrobe or basic white tee and shorts. She holds up the outfit pieces on hangers — a black fitted top and a black-and-white striped mini skirt — showing them to camera with a \"watch this\" expression, raises an eyebrow playfully.\n3–5s: Quick jump cut — she's now wearing the fitted black short-sleeve top with a mock neckline, slightly structured and tailored at the waist. She adjusts the hem, smoothing it down, turns side to side checking the fit in the mirror. The top has a clean minimal look — matte black fabric, cap sleeves, a subtle peplum-like shape at the waist.\n5–8s: Another jump cut — she pulls on the black-and-white horizontal striped knit mini skirt, tugging it over her hips. The skirt is very short, body-con, sitting low on the waist just below the top's hem. She adjusts the waistband and does a quick spin to show the fit from all angles.\n8–11s: Jump cut — now the full outfit is complete. She's added bright neon yellow opaque tights covering her legs entirely, and matching neon yellow pointed-toe stiletto pumps. She puts on a pair of retro oval sunglasses with yellow-amber tinted lenses. She steps back from the mirror to show the full look head to toe — black top, striped mini, yellow tights, yellow heels, yellow shades. She does a confident slow turn, hand on hip.\n11–15s: She faces the mirror straight on, strikes a final pose — legs slightly apart, arms at her sides, chin slightly up, deadpan editorial expression through the yellow sunglasses. She holds the pose for a beat, then breaks into a small satisfied smile. She reaches toward the phone and the video cuts.\nStyle: Authentic UGC / TikTok try-on haul aesthetic. Quick jump cuts between each stage of getting dressed. Handheld slight camera shake. Natural bedroom lighting, no ring light. The outfit is the star — the contrast between the monochrome black-and-white top half and the bold neon yellow bottom half creates a striking graphic pop-art look. The vibe is effortlessly cool, editorial-meets-street, confident. No music specified. No text, no logos, no filters. <<<product:02b598d3-18eb-4ff3-ab82-bac2d011b3ba>>>",
+    "prompt_source": "params.prompt",
+    "enhanced_prompt": "@Image1 is the outfit reference. The person wears this exact outfit — matching color, pattern, fit, and details as shown in @Image1 throughout all worn shots: a matte black fitted short-sleeve mock-neck top with tailored seams, a black-and-white horizontal striped bodycon mini skirt, bright neon yellow opaque tights, and matching neon yellow pointed-toe stiletto pumps. @Image2 is the person reference. <<<avatar:bcd9e6ee-c000-48e6-9f4b-a20fc2a674f7>>> is the person. Style & Mood: 15-second vertical (9:16) authentic UGC / TikTok try-on haul aesthetic, filmed on an iPhone on a tripod (slightly imperfect angle like it’s propped on a dresser), warm natural daylight from a window, casual home vibe, slightly warm tones, quick hard cuts between stages, no filters. Narrative Summary: At home in a minimalist bedroom, she teases the outfit, then reveals the bold graphic look with neon yellow tights and matching heels, finishing with an editorial deadpan pose and a satisfied smile. Dynamic Description: Shot 1 (0–4s, own clothes): In a minimalist bedroom with beige walls and soft daylight, she’s in a simple white tee and shorts, holding the outfit pieces up close to the camera (the black fitted top and the black-and-white striped mini skirt), shifting her weight with a playful eyebrow raise and a “watch this” expression. HARD CUT. Shot 2 (4–8s, first reveal): She’s now already wearing the matte black fitted mock-neck top and the black-and-white striped mini skirt (no tights yet), looks down to check the fit then looks up with a surprised grin, gently smoothing the top hem once to show how tailored it sits at the waist. HARD CUT. Shot 3 (8–12s, full look pop-art moment): She’s now in the full outfit exactly as @Image1 (neon yellow opaque tights and matching neon yellow pointed-toe stiletto pumps added) plus retro oval sunglasses with yellow-amber tinted lenses; she does a quick 180 spin so the skirt and tights read clearly, hair swinging as she lands in a confident hip-pop stance with one hand on her hip. HARD CUT. Shot 4 (12–15s, final pose): Facing the camera straight on, legs slightly apart, arms relaxed at her sides, chin slightly up, she holds a deadpan editorial expression through the yellow sunglasses for a beat, then breaks into a small satisfied smile and leans forward to tap the phone to end. Static Description: Real minimalist bedroom setting, neutral beige walls, window daylight, slightly lived-in background with a chair and a full-length mirror leaning off to the side (camera never shoots into the mirror), no studio look, no extra people, no clutter props. Audio: She speaks to camera, iPhone microphone audio with natural room tone: \"Ok I had to try this set… watch this. Wait—why is the fit kinda perfect? The stripes with the yellow tights is such a vibe. Okay, I’m obsessed.\" Facial features clear and undistorted, consistent outfit throughout worn shots, shot on iPhone, natural lighting, social media aesthetic, slight natural handheld micro-shake. No on-screen text, no subtitles, no captions, no watermarks.",
+    "input_references": [
+      {
+        "url": "https://cdn.higgsfield.ai/marketing_studio_avatar/eadd09d6-7b7f-4bed-9196-b2142d1e1527.webp",
+        "role": "avatar:bcd9e6ee-c000-48e6-9f4b-a20fc2a674f7",
+        "evidence_field": "params.avatars[0].url"
+      },
+      {
+        "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_39acLUpaKDzX3Ox7Ekzzl7vlQ67/46142ab5-eee7-4599-8766-bfac23826a05.png",
+        "role": "product:02b598d3-18eb-4ff3-ab82-bac2d011b3ba",
+        "evidence_field": "params.products[0].images[0]"
+      }
+    ],
+    "input_reference_status": "public_input_assets_downloaded",
+    "output_url": "https://d8j0ntlcm91z4.cloudfront.net/user_39acLUpaKDzX3Ox7Ekzzl7vlQ67/hf_20260413_132040_3db6758b-7eef-4046-87e1-ec81097c126e.mp4",
+    "source_url": "https://higgsfield.ai/publications/18d5e4b4-723d-4b26-9fb7-91d23c7819aa",
+    "source_api": "https://fnf-api-gw.higgsfield.ai/fnf/publications/community/approved",
+    "job_set_type": "marketing_studio_video",
+    "likes": 485,
+    "views": 86011,
+    "metric_scope": "Higgsfield generated video publication",
+    "popularity_rank_in_video_pool": 14,
+    "original_prompt_excerpt": "<<<avatar:bcd9e6ee-c000-48e6-9f4b-a20fc2a674f7>>>Промт: A 15-second vertical (9:16) UGC try-on video"
+  },
+  "folder": "C:\\Users\\张锦鹏\\Desktop\\AI视频平台爬虫结果汇总\\higgs爬虫结果\\Black Top and Striped Skirt Try On",
+  "downloads": [
+    {
+      "file": "C:\\Users\\张锦鹏\\Desktop\\AI视频平台爬虫结果汇总\\higgs爬虫结果\\Black Top and Striped Skirt Try On\\生成视频成品.mp4",
+      "url": "https://d8j0ntlcm91z4.cloudfront.net/user_39acLUpaKDzX3Ox7Ekzzl7vlQ67/hf_20260413_132040_3db6758b-7eef-4046-87e1-ec81097c126e.mp4",
+      "bytes": 6828157,
+      "sha256": "af6c50de0b07a5d3b41c6c79bd9da9e7e4f7555375a9b4077937d450cca828db",
+      "kind": "video"
+    },
+    {
+      "file": "C:\\Users\\张锦鹏\\Desktop\\AI视频平台爬虫结果汇总\\higgs爬虫结果\\Black Top and Striped Skirt Try On\\Input reference\\01_avatar.webp",
+      "url": "https://cdn.higgsfield.ai/marketing_studio_avatar/eadd09d6-7b7f-4bed-9196-b2142d1e1527.webp",
+      "bytes": 499228,
+      "sha256": "fdece97bda7ab837a218500734cd82ab4f7f9bcac7e9aad19204e5e9aef225d2",
+      "kind": "image"
+    },
+    {
+      "file": "C:\\Users\\张锦鹏\\Desktop\\AI视频平台爬虫结果汇总\\higgs爬虫结果\\Black Top and Striped Skirt Try On\\Input reference\\02_product.png",
+      "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_39acLUpaKDzX3Ox7Ekzzl7vlQ67/46142ab5-eee7-4599-8766-bfac23826a05.png",
+      "bytes": 6169000,
+      "sha256": "7a9f3031f3ad8c62c54875bbf3121692142e23f5e0ec23f338ac178bbd5ee934",
+      "kind": "image"
+    }
+  ]
+}

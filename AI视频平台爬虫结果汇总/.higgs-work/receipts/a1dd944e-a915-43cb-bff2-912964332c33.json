@@ -1,0 +1,46 @@
+{
+  "record": {
+    "id": "a1dd944e-a915-43cb-bff2-912964332c33",
+    "publication_id": "a18c0361-e561-4b29-bb29-958ac66f11f5",
+    "title": "Race Car Pit Stop and Acceleration",
+    "title_source": "generated_description_from_prompt",
+    "kind": "video",
+    "prompt": "Use the provided image as the exact opening visual reference.Cinematic racing video, duration 8–12 seconds.SHOT 1 — ONBOARD GRIP (0–2 seconds)Camera is rigidly mounted to the race car chassis, identical angle and position as the reference image.Low, centered nose-mounted camera, wide-angle lens (16–24mm).The car enters the pit lane at speed, decelerating hard.Track lines and pit lane markings streak past with motion blur.Subtle mechanical vibration only, no handheld movement.SHOT 2 — PIT ENTRY IMPACT CUT (2–3 seconds)Hard cut to front three-quarter low angle as the car snaps into its pit box.Brakes glow faintly, tires screech, pit crew already in motion.Sound peaks: engine downshift, air guns spinning up.SHOT 3 — RAPID PIT STOP MONTAGE (3–7 seconds)Fast, aggressive editing. No slow motion.Extreme close-up: pneumatic wheel gun slams into lug nut, sparks and vibration.Macro shot: tire comes off, rubber dust and heat shimmer visible.Low side angle: fresh tire slammed on, mechanic’s gloved hands blur with speed.Top-down micro shot: jack lifts the car, carbon fiber flexing slightly.Wide pit crew shot: all four corners moving in perfect sync.Camera styles vary:macroultra-lowshoulder-height pit wallwhip pans between actionsLighting is harsh pit-lane daylight, high contrast, realistic shadows.SHOT 4 — RELEASE (7–9 seconds)Close-up on front jack dropping.Lollipop man or signal light snaps green.Engine revs spike violently.SHOT 5 — EXIT & FINAL CAMERA (9–12 seconds)Cut to static low rear-angle camera, placed near the ground in the pit lane.The car launches forward, blasting past the camera.Rear diffuser, spinning tires, heat distortion visible.The car drives away into the track, shrinking into the distance.Camera remains fixed, watching the car exit frame.",
+    "prompt_source": "params.prompt",
+    "enhanced_prompt": null,
+    "input_references": [
+      {
+        "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3709hEjL37V5u3gPiUc1pSGtMwx/92132f28-364f-4f58-9c49-a68bf83f8b84.jpg",
+        "role": "start_image"
+      }
+    ],
+    "input_reference_status": "published",
+    "input_note": null,
+    "output_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3709hEjL37V5u3gPiUc1pSGtMwx/hf_20260204_182705_a1dd944e-a915-43cb-bff2-912964332c33.mp4",
+    "source_url": "https://higgsfield.ai/publications/a18c0361-e561-4b29-bb29-958ac66f11f5",
+    "source_api": "https://fnf-api-gw.higgsfield.ai/fnf/publications/community/approved",
+    "job_set_type": "kling3_0",
+    "likes": 222,
+    "views": 40727,
+    "metric_scope": "Higgsfield generated video publication",
+    "popularity_rank_in_video_pool": 59,
+    "original_prompt_excerpt": "Use the provided image as the exact opening visual reference.Cinematic racing video, duration 8–12 s"
+  },
+  "folder": "C:\\Users\\张锦鹏\\Desktop\\AI视频平台爬虫结果汇总\\higgs爬虫结果\\Race Car Pit Stop and Acceleration",
+  "downloads": [
+    {
+      "file": "C:\\Users\\张锦鹏\\Desktop\\AI视频平台爬虫结果汇总\\higgs爬虫结果\\Race Car Pit Stop and Acceleration\\Input reference\\01_start_image.jpg",
+      "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3709hEjL37V5u3gPiUc1pSGtMwx/92132f28-364f-4f58-9c49-a68bf83f8b84.jpg",
+      "bytes": 167247,
+      "sha256": "b2757272370d95d15d3fa790dca786e0157a10457567ae5223d7a34d0c452060",
+      "kind": "image"
+    },
+    {
+      "file": "C:\\Users\\张锦鹏\\Desktop\\AI视频平台爬虫结果汇总\\higgs爬虫结果\\Race Car Pit Stop and Acceleration\\生成视频成品.mp4",
+      "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3709hEjL37V5u3gPiUc1pSGtMwx/hf_20260204_182705_a1dd944e-a915-43cb-bff2-912964332c33.mp4",
+      "bytes": 12625725,
+      "sha256": "421c2893ad23dda706282e118effa4cf80c9e7ce8f962a7bc57bc52ebbc3500c",
+      "kind": "video"
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "record": {
+    "id": "5e4782a0-5148-4832-9362-d17ba238b58b",
+    "publication_id": "782a8e9b-cd1b-48b0-acd7-7390a6f578e3",
+    "title": "PawTrack Pet Health App Review",
+    "title_source": "generated_description_from_prompt",
+    "kind": "video",
+    "prompt": "10-sec TikTok UGC, 9:16, iPhone\n0:00–0:02 | Selfie close-up, front camera, young Asian woman mid-twenties with messy short black pixie haircut and choppy fringe, small silver hoop nose ring, no-makeup look, oversized cream cotton t-shirt, sitting on a deep blue velvet tufted sofa, vintage art posters softly out of focus behind her (yellow peaches \"1999,\" black cat \"NINE LIVES NONE LEFT\"), warm afternoon sunlight from balcony window. She tilts her head, gives a soft excited smile straight into the lens. Gentle \"omg you guys\" energy.\n0:02–0:07 | Camera flips to iPhone screen showing <<<image_1>>>, static, no scrolling. Her finger with short unpainted nails taps the \"Activity monitoring\" and \"Nutrition\" sections of the PawTrack app. \"Okay so — I found this app that tracks literally everything about my dog. Activity, nutrition, GPS, sleep quality. And Buddy has never been healthier, look at his stats. This is actually life-changing for pet moms.\"\n0:07–0:10 | Camera flips back to face, now sitting on the beige patterned rug hugging her young German Shepherd puppy from the side, cheek pressed against his fluffy head, both looking into the camera. Puppy has perky ears, bright eyes, glossy golden-brown coat, pink tongue out, small black GPS collar with paw icon. She grins widely, scratching behind his ear. \"Go download it, I'm serious. My baby says hi.\" Dog licks her cheek. End.\nOne take, cozy afternoon setup — warm natural sunlight, sheer curtains glow, silver arc lamp and glass coffee table in frame. No text overlays, no TikTok UI, raw footage. Soft affectionate pet-mom tone that builds into genuine love and excitement. <<<web_product:9084b82f-6784-4cb2-94af-bb9a430d00b0>>> <<<avatar:cec35719-5848-4455-a9dc-e6df72e03b80>>>",
+    "prompt_source": "params.prompt",
+    "enhanced_prompt": "Shot vertically, handheld, as if filmed on an iPhone held in portrait for a real TikTok/Reels UGC vibe: warm afternoon sunlight through sheer curtains, lived-in living room with a deep blue velvet tufted sofa, a silver arc lamp, a glass coffee table, and softly out-of-focus vintage art posters in the background. No text overlays, no TikTok UI, raw natural footage and ambient room sound.\n\nCast: One creator on camera — a young Asian woman in her mid‑twenties with a messy short black pixie haircut with choppy fringe, small silver hoop nose ring, no-makeup look, oversized cream cotton t‑shirt. Plus her young German Shepherd puppy Buddy (perky ears, bright eyes, glossy golden-brown coat) wearing a small black GPS collar with a paw icon.\n\nThe character performs as a confident advocate who already uses PawTrack and is recommending it with conviction. No first-time-discovery reaction, no confusion or skepticism aimed at the app; any excitement is aimed at the problem being solved and the outcome.\n\nThe video opens on an unexpected hook in the very first moment — she suddenly leans close into the lens with a quick, conspiratorial wide-eyed look and a tiny “you-have-to-hear-this” inhale, then immediately launches into her pitch. No slow intro, no calm establishing shot, no fade-in.\n\nSelfie framing rule: whenever the camera is pointed at her face like a selfie, the filming phone and the arm holding it are NOT visible in-frame (only her face/body and free hand), matching real TikTok/Reels selfie video.\n\nFollowing the storyboard composition of Image 1, make it one continuous take (no cuts) with three distinct reframes and distances:\n1) Start tight selfie close-up of her on the blue sofa; she stays animated (eyebrows popping, soft excited smile, free hand doing small “wait wait” gestures).\n2) In the same take, she quickly swings the camera down and forward to a close-up of her other hand holding a smartphone that shows the PawTrack app map screen (as seen in Image 1: Buddy profile, “Live • Just now,” map route, “Near Green Park,” battery %). Her finger points near the bottom nav and feature areas but does NOT touch the screen.\n3) Still in the same take, she swings the camera down to the beige patterned rug where she’s hugging Buddy from the side, cheek pressed to his head, scratching behind his ear; Buddy licks her cheek.\n\nSpoken dialogue (deliver EXACTLY word-for-word as written, inside quotes, natural unhurried conversational cadence; do not paraphrase, shorten, or add words):\n- The woman (on sofa, then continuing over the app close-up) says, \"Okay so — I found this app that tracks literally everything about my dog. Activity, nutrition, GPS, sleep quality. And Buddy has never been healthier, look at his stats. This is actually life-changing for pet moms.\"\n- The woman (hugging Buddy on the rug) says, \"Go download it, I'm serious. My baby says hi.\"\n\nUI surface: The service’s UI is shown on a smartphone held in the character’s hand.\n\nUI static: The UI on the phone screen stays completely static throughout — no scrolling, no animations, no loading spinners, no notifications, no screen transitions, no text changing, no elements moving.\n\nUI interaction: No character taps, swipes, scrolls, types, or interacts with the interface in any way — she only holds the phone and shows the static screen while actively performing and gesturing around it.\n\nDevice physicality: The phone is held naturally as a real physical object with correct proportions and perspective; the screen stays flat and rectangular (no warping/floating). At least once, a subtle realistic light reflection drifts across the phone’s glass screen without obscuring legibility.\n\nEnergy/pacing: Visually fast-paced and continuously active with expressive gestures and animated facial shifts, while speech stays relaxed and conversational (not rushed). No slow motion, no fades, no dramatic pauses, no dead air, no lingering frames, no repeated gestures or repeated angles.",
+    "input_references": [
+      {
+        "url": "https://cdn.higgsfield.ai/marketing_studio_avatar/c7f92e84-48fb-43ea-b718-5fbec457e52f.webp",
+        "role": "avatar:cec35719-5848-4455-a9dc-e6df72e03b80",
+        "evidence_field": "params.avatars[0].url"
+      },
+      {
+        "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3Cfdr00kbZ1hJCLpPQkaicInqxv/9ba97f47-01bc-42b0-8ba7-3b0520089a0c.jpg",
+        "role": "product:9084b82f-6784-4cb2-94af-bb9a430d00b0",
+        "evidence_field": "params.products[0].images[0]"
+      }
+    ],
+    "input_reference_status": "public_input_assets_downloaded",
+    "output_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3Cfdr00kbZ1hJCLpPQkaicInqxv/hf_20260421_221116_5e4782a0-5148-4832-9362-d17ba238b58b.mp4",
+    "source_url": "https://higgsfield.ai/publications/782a8e9b-cd1b-48b0-acd7-7390a6f578e3",
+    "source_api": "https://fnf-api-gw.higgsfield.ai/fnf/publications/community/approved",
+    "job_set_type": "marketing_studio_video",
+    "likes": 253,
+    "views": 42468,
+    "metric_scope": "Higgsfield generated video publication",
+    "popularity_rank_in_video_pool": 58,
+    "original_prompt_excerpt": "10-sec TikTok UGC, 9:16, iPhone 0:00–0:02 | Selfie close-up, front camera, young Asian woman mid-twe"
+  },
+  "folder": "C:\\Users\\张锦鹏\\Desktop\\AI视频平台爬虫结果汇总\\higgs爬虫结果\\PawTrack Pet Health App Review",
+  "downloads": [
+    {
+      "file": "C:\\Users\\张锦鹏\\Desktop\\AI视频平台爬虫结果汇总\\higgs爬虫结果\\PawTrack Pet Health App Review\\生成视频成品.mp4",
+      "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3Cfdr00kbZ1hJCLpPQkaicInqxv/hf_20260421_221116_5e4782a0-5148-4832-9362-d17ba238b58b.mp4",
+      "bytes": 7741270,
+      "sha256": "bd7c048f1ff300f22175a6d561ffcb723eaae801196da4541675a5eff0c154ea",
+      "kind": "video"
+    },
+    {
+      "file": "C:\\Users\\张锦鹏\\Desktop\\AI视频平台爬虫结果汇总\\higgs爬虫结果\\PawTrack Pet Health App Review\\Input reference\\01_avatar.webp",
+      "url": "https://cdn.higgsfield.ai/marketing_studio_avatar/c7f92e84-48fb-43ea-b718-5fbec457e52f.webp",
+      "bytes": 604758,
+      "sha256": "741621c78e353f660bd1d6922544c43b7744dbe69255be18fbd807f0f7acb28e",
+      "kind": "image"
+    },
+    {
+      "file": "C:\\Users\\张锦鹏\\Desktop\\AI视频平台爬虫结果汇总\\higgs爬虫结果\\PawTrack Pet Health App Review\\Input reference\\02_product.jpg",
+      "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3Cfdr00kbZ1hJCLpPQkaicInqxv/9ba97f47-01bc-42b0-8ba7-3b0520089a0c.jpg",
+      "bytes": 93595,
+      "sha256": "75f4b417b4ddd65cb3a93335dc6b9eceab757eef4b2d79ed0c892821566d4ba9",
+      "kind": "image"
+    }
+  ]
+}

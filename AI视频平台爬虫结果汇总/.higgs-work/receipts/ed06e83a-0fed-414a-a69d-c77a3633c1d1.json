@@ -1,0 +1,40 @@
+{
+  "record": {
+    "id": "ed06e83a-0fed-414a-a69d-c77a3633c1d1",
+    "title": "Three Projects, Better Portfolio",
+    "kind": "video",
+    "prompt": "Present three selected design projects with a strong final image, the brief, a key decision, and enough process to explain it.",
+    "input_references": [
+      {
+        "url": "https://static-public-media.higgsfield.ai/ai-reels-presets/251a895d-75b9-4d4c-8652-5e690700fdb5.mp4",
+        "role": "reference_video"
+      }
+    ],
+    "output_url": "https://static-public-media.higgsfield.ai/ai-reels-presets/3831464d-a334-4651-b581-c8dfa55de6c9.mp4",
+    "source_url": "https://higgsfield.ai/shorts-studio",
+    "likes": 24017,
+    "views": 693582,
+    "metric_scope": "reference_social_video",
+    "title_source": "original",
+    "reference_source_url": "https://www.instagram.com/reel/DbY25cVRzQl/",
+    "detail_api_url": "https://fnf-api-gw.higgsfield.ai/fnf-cms-api/ai-reels-presets/three-projects-better-portfolio",
+    "script": "30 pieces in your portfolio, can someone tell what you're actually good at? For this example, I'm choosing three projects that show the work I'd like to do next. Each one starts with the finished result. Big, clear, easy to see. Then comes the context.\n\nWhat was the brief? What did I do? And why did I make that choice? For this poster, the title needed to be readable from across the room. So I show the size tests beside the final design. The book cover and packaging get the same treatment.\n\nA result, a decision, and enough process to explain it. The rest can stay in an archive. Which three projects would you keep?"
+  },
+  "folder": "C:\\Users\\张锦鹏\\Desktop\\AI视频平台爬虫结果汇总\\higgs爬虫结果\\Three Projects, Better Portfolio",
+  "downloads": [
+    {
+      "file": "C:\\Users\\张锦鹏\\Desktop\\AI视频平台爬虫结果汇总\\higgs爬虫结果\\Three Projects, Better Portfolio\\Input reference\\01_reference_video.mp4",
+      "url": "https://static-public-media.higgsfield.ai/ai-reels-presets/251a895d-75b9-4d4c-8652-5e690700fdb5.mp4",
+      "bytes": 4731466,
+      "sha256": "b74960acfe1bc7dd9ad46ebc857f8ccf9abce59243e78087bc20189cf94a8083",
+      "kind": "video"
+    },
+    {
+      "file": "C:\\Users\\张锦鹏\\Desktop\\AI视频平台爬虫结果汇总\\higgs爬虫结果\\Three Projects, Better Portfolio\\生成视频成品.mp4",
+      "url": "https://static-public-media.higgsfield.ai/ai-reels-presets/3831464d-a334-4651-b581-c8dfa55de6c9.mp4",
+      "bytes": 16136650,
+      "sha256": "7b52e1ab559874f2b3fba4bf47f4751cbca0e32f7077f86067b66db704908295",
+      "kind": "video"
+    }
+  ]
+}

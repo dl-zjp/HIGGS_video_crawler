@@ -1,0 +1,4 @@
+!function(){try{var e="undefined"!=typeof window?window:"undefined"!=typeof global?global:"undefined"!=typeof globalThis?globalThis:"undefined"!=typeof self?self:{},n=(new e.Error).stack;n&&(e._posthogChunkIds=e._posthogChunkIds||{},e._posthogChunkIds[n]="c5edfbf8-979a-5043-9460-60863c5528b5")}catch(e){}}();import{n as e}from"./ae0a6d00-ogOdE30g8Jc45kfx.js";import{as as t}from"./ae0a6d00-6j-ad2sxYVZdyvPK.js";var n,r;function i(){return(i=e((()=>{n=t(),r=({size:e=24,...t})=>(0,n.jsx)(`svg`,{width:e,height:e,viewBox:`0 0 24 24`,fill:`none`,xmlns:`http://www.w3.org/2000/svg`,...t,children:(0,n.jsx)(n.Fragment,{children:(0,n.jsx)(`path`,{stroke:`currentColor`,strokeLinecap:`round`,strokeLinejoin:`round`,strokeWidth:1.5,d:`M5.75 14.5 12 8.25l6.25 6.25`})})})})))()}function a(){return(a=e((()=>{i()})))()}export{r as n,i as r,a as t};
+//# debugId=c5edfbf8-979a-5043-9460-60863c5528b5
+
+//# chunkId=c5edfbf8-979a-5043-9460-60863c5528b5

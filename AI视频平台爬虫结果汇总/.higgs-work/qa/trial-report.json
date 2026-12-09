@@ -1,0 +1,164 @@
+{
+  "created_at_utc": "2026-11-22T09:36:02.296029+00:00",
+  "receipt_snapshot_count": 83,
+  "audited_count": 3,
+  "manifest_files": [
+    "C:\\Users\\张锦鹏\\Desktop\\AI视频平台爬虫结果汇总\\.higgs-work\\images-selected.json",
+    "C:\\Users\\张锦鹏\\Desktop\\AI视频平台爬虫结果汇总\\.higgs-work\\shorts-selected.json",
+    "C:\\Users\\张锦鹏\\Desktop\\AI视频平台爬虫结果汇总\\.higgs-work\\videos-selected.json"
+  ],
+  "manifest_conflicts": [],
+  "expected_manifest_count": 144,
+  "missing_manifest_ids": [],
+  "failed_count": 0,
+  "video_count": 1,
+  "image_count": 2,
+  "media_count": 5,
+  "duplicate_groups": [],
+  "duplicate_generated_outputs": [],
+  "unreceipted_folders": [],
+  "contact_sheets": [
+    "C:\\Users\\张锦鹏\\Desktop\\AI视频平台爬虫结果汇总\\.higgs-work\\qa\\video-contact-01.jpg",
+    "C:\\Users\\张锦鹏\\Desktop\\AI视频平台爬虫结果汇总\\.higgs-work\\qa\\image-contact-01.jpg"
+  ],
+  "results": [
+    {
+      "receipt": "C:\\Users\\张锦鹏\\Desktop\\AI视频平台爬虫结果汇总\\.higgs-work\\receipts\\0a69afb4-50d7-4ed7-aa39-48b16353f4e2.json",
+      "issues": [],
+      "media": [
+        {
+          "file": "C:\\Users\\张锦鹏\\Desktop\\AI视频平台爬虫结果汇总\\higgs爬虫结果\\Horizontal desktop landing page hero section for a fictional snowboard eyewear and\\生成图片成品.png",
+          "kind": "image",
+          "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3CgVhvaX3mV5mOxcjBTK96F6n03/hf_20260422_215112_09f9313d-4c93-40d5-8d5b-e6a502fa93c1.png",
+          "is_output": true,
+          "issues": [],
+          "bytes": 8537563,
+          "sha256": "4415016bb4f86e29234552f12c4eb46547a5fee16186ab086ab7f4512e51ea62",
+          "image_validation": {
+            "format": "PNG",
+            "width": 2688,
+            "height": 1520,
+            "mode": "RGB"
+          },
+          "preview_file": "C:\\Users\\张锦鹏\\Desktop\\AI视频平台爬虫结果汇总\\higgs爬虫结果\\Horizontal desktop landing page hero section for a fictional snowboard eyewear and\\生成图片成品.png"
+        }
+      ],
+      "id": "0a69afb4-50d7-4ed7-aa39-48b16353f4e2",
+      "title": "Horizontal desktop landing page hero section for a fictional snowboard eyewear and",
+      "kind": "image",
+      "folder": "C:\\Users\\张锦鹏\\Desktop\\AI视频平台爬虫结果汇总\\higgs爬虫结果\\Horizontal desktop landing page hero section for a fictional snowboard eyewear and",
+      "manifest_found": true,
+      "top_level_items": [
+        "Input reference.txt",
+        "Prompt.txt",
+        "标题.txt",
+        "生成图片成品.png"
+      ],
+      "ok": true
+    },
+    {
+      "receipt": "C:\\Users\\张锦鹏\\Desktop\\AI视频平台爬虫结果汇总\\.higgs-work\\receipts\\0bbfc974-900c-4a1e-8561-3d9ada80177a.json",
+      "issues": [],
+      "media": [
+        {
+          "file": "C:\\Users\\张锦鹏\\Desktop\\AI视频平台爬虫结果汇总\\higgs爬虫结果\\Vertical mobile-first landing page for a fictional streetwear brand called\\生成图片成品.png",
+          "kind": "image",
+          "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3CgVhvaX3mV5mOxcjBTK96F6n03/hf_20260422_215626_8f188629-c5bb-441a-a0fe-a0be4d976fc6.png",
+          "is_output": true,
+          "issues": [],
+          "bytes": 8865224,
+          "sha256": "4a05db883f16c9c1d7bb9a842a074b329935357fbcd616bc464773e1e311627e",
+          "image_validation": {
+            "format": "PNG",
+            "width": 1520,
+            "height": 2688,
+            "mode": "RGB"
+          },
+          "preview_file": "C:\\Users\\张锦鹏\\Desktop\\AI视频平台爬虫结果汇总\\higgs爬虫结果\\Vertical mobile-first landing page for a fictional streetwear brand called\\生成图片成品.png"
+        }
+      ],
+      "id": "0bbfc974-900c-4a1e-8561-3d9ada80177a",
+      "title": "Vertical mobile-first landing page for a fictional streetwear brand called",
+      "kind": "image",
+      "folder": "C:\\Users\\张锦鹏\\Desktop\\AI视频平台爬虫结果汇总\\higgs爬虫结果\\Vertical mobile-first landing page for a fictional streetwear brand called",
+      "manifest_found": true,
+      "top_level_items": [
+        "Input reference.txt",
+        "Prompt.txt",
+        "标题.txt",
+        "生成图片成品.png"
+      ],
+      "ok": true
+    },
+    {
+      "receipt": "C:\\Users\\张锦鹏\\Desktop\\AI视频平台爬虫结果汇总\\.higgs-work\\receipts\\0569e61d-ae45-48b9-8f60-67c06757a3ea.json",
+      "issues": [],
+      "media": [
+        {
+          "file": "C:\\Users\\张锦鹏\\Desktop\\AI视频平台爬虫结果汇总\\higgs爬虫结果\\Chase Your Dreams\\Input reference\\01_reference_video.mp4",
+          "kind": "video",
+          "url": "https://static-public-media.higgsfield.ai/ai-reels-presets/20a78ba2-a819-48c8-847c-fd1675a00355.mp4",
+          "is_output": false,
+          "issues": [],
+          "bytes": 603611,
+          "sha256": "99418bbfd219c586004627c8be72b6d77437f7a590d5c838f1a3bdbfbeb5cbca"
+        },
+        {
+          "file": "C:\\Users\\张锦鹏\\Desktop\\AI视频平台爬虫结果汇总\\higgs爬虫结果\\Chase Your Dreams\\Input reference\\02_character_image.png",
+          "kind": "image",
+          "url": "https://static-public-media.higgsfield.ai/ai-reels-presets/0807f5a2-2397-41e9-95f0-29c8a55c9ead.png",
+          "is_output": false,
+          "issues": [],
+          "bytes": 3016245,
+          "sha256": "896ff43076d1f7e1840d310438b543b94af1571b476be8c5dd8609f8516677f5",
+          "image_validation": {
+            "format": "PNG",
+            "width": 2048,
+            "height": 1152,
+            "mode": "RGB"
+          }
+        },
+        {
+          "file": "C:\\Users\\张锦鹏\\Desktop\\AI视频平台爬虫结果汇总\\higgs爬虫结果\\Chase Your Dreams\\生成视频成品.mp4",
+          "kind": "video",
+          "url": "https://static-public-media.higgsfield.ai/ai-reels-presets/1f093f54-fbe0-4ee2-8992-1aac53e8b320.mp4",
+          "is_output": true,
+          "issues": [],
+          "bytes": 2488842,
+          "sha256": "6a08a7c5a245aa49e39fe0c8e375a6b118827093a44434dbdf1ea35a5b62248b",
+          "full_decode": {
+            "returncode": 0,
+            "frames": 344,
+            "decoded_time": "00:00:14.333333",
+            "progress": "end",
+            "stderr": ""
+          },
+          "first_frame": {
+            "file": "C:\\Users\\张锦鹏\\Desktop\\AI视频平台爬虫结果汇总\\.higgs-work\\qa\\frames\\0569e61d-ae45-48b9-8f60-67c06757a3ea.png",
+            "width": 270,
+            "height": 480,
+            "grayscale_stddev": 29.85023890313515,
+            "grayscale_extrema": [
+              0,
+              148
+            ]
+          },
+          "preview_file": "C:\\Users\\张锦鹏\\Desktop\\AI视频平台爬虫结果汇总\\.higgs-work\\qa\\frames\\0569e61d-ae45-48b9-8f60-67c06757a3ea.png"
+        }
+      ],
+      "id": "0569e61d-ae45-48b9-8f60-67c06757a3ea",
+      "title": "Chase Your Dreams",
+      "kind": "video",
+      "folder": "C:\\Users\\张锦鹏\\Desktop\\AI视频平台爬虫结果汇总\\higgs爬虫结果\\Chase Your Dreams",
+      "manifest_found": true,
+      "top_level_items": [
+        "Input reference",
+        "Prompt.txt",
+        "标题.txt",
+        "生成视频成品.mp4"
+      ],
+      "ok": true
+    }
+  ],
+  "ok": true
+}

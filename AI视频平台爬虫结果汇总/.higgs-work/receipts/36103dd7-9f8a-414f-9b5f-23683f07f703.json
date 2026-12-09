@@ -1,0 +1,58 @@
+{
+  "record": {
+    "id": "36103dd7-9f8a-414f-9b5f-23683f07f703",
+    "publication_id": "cba27c7d-46e6-4aec-a7db-f8b471883495",
+    "title": "DEWSKIN Skincare Website Selfie Review",
+    "title_source": "generated_description_from_prompt",
+    "kind": "video",
+    "prompt": "<<<web_product:0a825a9f-48c1-4135-9813-9da894e5c3e6>>> <<<avatar:bcd9e6ee-c000-48e6-9f4b-a20fc2a674f7>>> 0:00–0:04 | Selfie handheld, <<<avatar:bcd9e6ee-c000-48e6-9f4b-a20fc2a674f7>>> close-up facing front camera — dark hair with flower hair clip, white knit top, clean dewy skin, soft makeup. She's sitting at a desk, MacBook open behind her with <<<web_product:0a825a9f-48c1-4135-9813-9da894e5c3e6>>>(DEWSKIN website, pink UI) visible and slightly out of focus over her shoulder. Wireless lav mic clipped to her top. She holds the mic receiver in one hand casually. Excited but soft energy: \"I've been using this skincare brand for two weeks now and I have to talk about it.\"\n0:04–0:09 | She flips camera to show the MacBook screen — <<<web_product:0a825a9f-48c1-4135-9813-9da894e5c3e6>>>clearly visible, pink-coral DEWSKIN website, product grid, editorial beauty photos, \"Your skin, but better\" tagline. Her hand enters frame pointing at products on screen. \"It's called Dewskin, look — everything is clean beauty, the packaging is gorgeous, and the glow serum actually works. My skin has never been this dewy.\"\n0:09–0:12 | Camera flips back to her face. She touches her cheek with one finger, tilting her face to show her skin in the natural light. \"Like look at this. No filter.\" Slight smile, genuine.\n0:12–0:15 | She nods, calm satisfied expression. \"Honestly just go check it out.\" End.\nSelfie handheld, bright airy room with natural daylight, flowers/plants in background like in the ref video. Lav mic for clean audio. She talks at normal conversational speed — soft, genuine, not hype-y. Skincare creator energy, not tech bro energy. No text overlays, no TikTok UI, raw footage.",
+    "prompt_source": "params.prompt",
+    "enhanced_prompt": "Follow the storyboard composition of Image 1 as the visual reference for the performer, setting, and Dewskin site look.\n\nShot horizontally, handheld iPhone footage in landscape, natural window daylight in an airy apartment/desk area with plants in the background. Raw UGC feel: no studio lighting, no cinematic grading, no TikTok UI, no text overlays.\n\nCast (one person): A young woman like Image 1 (long dark brown hair, white flower hair clip, soft glam makeup, very dewy skin, white knit top). A wireless lav mic is clipped to her top; she casually holds the mic receiver in one hand.\n\nThe character performs as a confident, convinced advocate for Dewskin — she already uses it and is recommending it. No first-time-discovery reactions, no surprise/confusion aimed at the product, no hesitation or skepticism; any emphasis is directed at the skin outcome and the viewer’s pain point.\n\nThe video opens on an unexpected hook in the very first moment — an extreme close, mid-motion whip-in of her glowing cheek and wide eye into frame as if she “caught you scrolling,” then she instantly pulls back into a selfie close-up. No slow intro, no establishing shot, no fade-in.\n\nUI surface: The service’s UI is shown on the screen of her open laptop (MacBook) on the desk behind/next to her.\n\nFilming setup (desktop UI): She is filming herself on her handheld phone — alternating selfie-style shots of her face and POV shots pointed at the laptop screen with natural handheld sway and quick reframing. The filming phone is never showing the UI; it is purely the lens. She does not click, type, or interact with the laptop interface.\n\nSelfie framing: In all selfie shots, the filming phone and the arm holding it are not visible inside the frame (true selfie look). Only her face, body, and free hand(s) are on camera.\n\nThe video is made up of 4 distinct shots with varied angles and distances, with snappy instant cuts:\n1) Selfie close-up at the desk, laptop blurred behind her shoulder; she lifts the mic receiver into frame, eyebrows up, soft excited smile.\n2) Quick cut to POV aimed at the laptop screen: Dewskin website in pink-coral tones, product grid, editorial beauty photos, and the “Your skin, but better” tagline visible; her finger points at different product tiles without touching the trackpad.\n3) Cut back to a tighter selfie close-up: she touches her cheek with one finger and tilts her face toward the light to show the glow.\n4) Selfie medium shot: she nods with a calm satisfied expression, palm-up “go look” gesture toward the laptop in the background.\n\nSpoken dialogue is exactly as written below in double quotes — deliver verbatim, word-for-word, with no paraphrasing, rewording, shortening, expanding, substitution, or reassignment:\n- (Shot 1) She says, \"I've been using this skincare brand for two weeks now and I have to talk about it.\"\n- (Shot 2) She says, \"It's called Dewskin, look — everything is clean beauty, the packaging is gorgeous, and the glow serum actually works. My skin has never been this dewy.\"\n- (Shot 3) She says, \"Like look at this. No filter.\"\n- (Shot 4) She says, \"Honestly just go check it out.\"\n\nPerformance notes: Skincare creator energy, excited-but-soft and genuine (not hype-y). Keep her facial expressions animated (brow pops, little side-smirk, quick nods), but speech stays natural and unhurried.\n\nPacing/energy: Visually fast-paced and continuously active with real UGC energy; no slow motion, no fades, no dramatic pauses, no dead air, no lingering frames, no slow transitions. No blank stares or stiff presenting. No repeated actions/gestures/angles/lines — each shot adds a new beat.\n\nUI rules: The Dewskin UI on the laptop screen stays completely static throughout — no scrolling, no cursor movement, no animations, no loading, no notifications, no transitions, no changing text.\n\nDevice physicality: The laptop sits naturally on the desk as a real physical object with correct proportions, hinge angle, and a flat rectangular screen; no floating, warping, or impossible angles.\n\nInteraction rule: No character taps, clicks, scrolls, types, or interacts with the interface in any way — she only points toward the screen while actively performing around it.",
+    "input_references": [
+      {
+        "url": "https://cdn.higgsfield.ai/marketing_studio_avatar/eadd09d6-7b7f-4bed-9196-b2142d1e1527.webp",
+        "role": "avatar:bcd9e6ee-c000-48e6-9f4b-a20fc2a674f7",
+        "evidence_field": "params.avatars[0].url"
+      },
+      {
+        "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3851FRH7py0ic3Lz4LK4KAl7UWy/e6cde9b1-9b9d-41e7-9b06-65bdeab9242e.png",
+        "role": "product:0a825a9f-48c1-4135-9813-9da894e5c3e6",
+        "evidence_field": "params.products[0].images[0]"
+      }
+    ],
+    "input_reference_status": "public_input_assets_downloaded",
+    "output_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3851FRH7py0ic3Lz4LK4KAl7UWy/hf_20260422_001333_36103dd7-9f8a-414f-9b5f-23683f07f703.mp4",
+    "source_url": "https://higgsfield.ai/publications/cba27c7d-46e6-4aec-a7db-f8b471883495",
+    "source_api": "https://fnf-api-gw.higgsfield.ai/fnf/publications/community/approved",
+    "job_set_type": "marketing_studio_video",
+    "likes": 223,
+    "views": 24787,
+    "metric_scope": "Higgsfield generated video publication",
+    "popularity_rank_in_video_pool": 71,
+    "original_prompt_excerpt": "<<<web_product:0a825a9f-48c1-4135-9813-9da894e5c3e6>>> <<<avatar:bcd9e6ee-c000-48e6-9f4b-a20fc2a674f"
+  },
+  "folder": "C:\\Users\\张锦鹏\\Desktop\\AI视频平台爬虫结果汇总\\higgs爬虫结果\\DEWSKIN Skincare Website Selfie Review",
+  "downloads": [
+    {
+      "file": "C:\\Users\\张锦鹏\\Desktop\\AI视频平台爬虫结果汇总\\higgs爬虫结果\\DEWSKIN Skincare Website Selfie Review\\生成视频成品.mp4",
+      "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3851FRH7py0ic3Lz4LK4KAl7UWy/hf_20260422_001333_36103dd7-9f8a-414f-9b5f-23683f07f703.mp4",
+      "bytes": 10191585,
+      "sha256": "3ed4016c9ef09465417a84d6985153446e189822aa392415ee8196c59b9d2873",
+      "kind": "video"
+    },
+    {
+      "file": "C:\\Users\\张锦鹏\\Desktop\\AI视频平台爬虫结果汇总\\higgs爬虫结果\\DEWSKIN Skincare Website Selfie Review\\Input reference\\01_avatar.webp",
+      "url": "https://cdn.higgsfield.ai/marketing_studio_avatar/eadd09d6-7b7f-4bed-9196-b2142d1e1527.webp",
+      "bytes": 499228,
+      "sha256": "fdece97bda7ab837a218500734cd82ab4f7f9bcac7e9aad19204e5e9aef225d2",
+      "kind": "image"
+    },
+    {
+      "file": "C:\\Users\\张锦鹏\\Desktop\\AI视频平台爬虫结果汇总\\higgs爬虫结果\\DEWSKIN Skincare Website Selfie Review\\Input reference\\02_product.png",
+      "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3851FRH7py0ic3Lz4LK4KAl7UWy/e6cde9b1-9b9d-41e7-9b06-65bdeab9242e.png",
+      "bytes": 8496830,
+      "sha256": "e30374f2eb58dc892728db74a7b0402d794e44a15bd079ab57312f5783401556",
+      "kind": "image"
+    }
+  ]
+}

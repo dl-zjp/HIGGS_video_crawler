@@ -1,0 +1,42 @@
+{
+  "record": {
+    "id": "2f589a2f-cc4e-422c-9285-97d65fd49540",
+    "title": "Playful Ceramic Mugs Store Landing Page",
+    "title_source": "generated_description_from_prompt",
+    "kind": "image",
+    "prompt": "Horizontal desktop landing page hero section for a fictional playful homeware store called \"kiln & co.\" (placeholder). Minimalist editorial layout combined with whimsical character-driven ceramic product renders on a warm pink background. Oversized lowercase wordmark, refined e-commerce structure, joyful-but-premium mood.\nCanvas: Full-width horizontal 16:9 desktop composition. Soft warm blush-pink background (#F5D6CC) with subtle paper grain.\nTop navigation:\nFar left: Small minimalist glyph of two overlapping outlined circles in charcoal.\nCenter-left: Three nav links in small medium-weight sans-serif: \"Collection · Story · Stockists\".\nFar right: Small circular account icon and shopping bag icon with \"(0)\".\nMassive hero wordmark (dominant, spanning ~95% width, centered): Lowercase \"ceramics\" in bold modern sans-serif (like Aeonik Bold or Söhne Bold), deep charcoal (#1A1A1A). Tight tracking, clean and confident.\nFloating 3D character mug renders (5 playful ceramic mugs with expressive painted faces, arranged diagonally from upper-right to lower-left, overlapping the wordmark):\nEach mug is a hand-thrown stoneware vessel with a painted illustrated character face on the front — rendered in a folk-art / naive illustration style (not anime, not chibi, more like 1970s Scandinavian children's book illustration meets Eastern European folk ceramics). Characters are charming, slightly irregular, hand-painted with visible brushstroke texture. Each has a different emotion and color palette:\nTop-right — The Curious One: A round mug in warm terracotta-orange glaze with a painted face showing raised eyebrows and a small \"o\"-shaped mouth. Eyes drawn as simple almond shapes looking upward, as if asking a question. Two small tulip-like flower accents painted on the rim in yellow and green. Tilted at 35°.\nUpper-middle — The Sleepy One: A taller mug in soft sage-green glaze with a painted face showing closed-eye crescents (suggesting a gentle sleep or contentment), a small peaceful smile. A tiny painted moon symbol on the cheek. Rosy dot-cheeks hand-painted on. Drifting down-left.\nCenter-middle — The Mischievous One: A larger mug in deep cobalt-blue glaze with a painted face showing one winking eye and a small crooked grin. A tiny painted star floating next to the eye. Hand-drawn eyebrow tilted playfully. Most prominent in the composition, rotated to show the handle clearly.\nLower-middle — The Shy One: A medium mug in dusty-pink glaze with a painted face showing soft looking-down eyes (long lashes visible), a gentle bashful smile, heavy rosy blushes on both cheeks. A small hand-painted heart on the side of the mug. Tilted sideways.\nLower-left — The Confident One: A smaller mug in creamy butter-yellow glaze with a painted face showing bold big eyes looking straight ahead, a wide smile with visible teeth, eyebrows raised in a confident lift. A small painted crown detail above the face. Floating at the lowest position, almost horizontal.\nAll characters share a consistent illustration style — simple hand-painted linework with a slightly rustic feel, subtle color variations in the paint, visible ceramic texture showing through the glaze. The faces feel like they're painted by the same artist. Cute but not childish — the quality suggests \"artisan studio\" rather than \"novelty store.\"\nObjects float in space with soft cast shadows beneath, as if gently levitating. Photorealistic 3D rendering with soft studio lighting from upper-left, authentic glazed ceramic material behavior, fine brushwork visible on painted details.\nLeft content column (lower-left, below the \"c\" of \"ceramics\"):\nTop: Price in bold medium-weight sans-serif: \"from $42\".\nMiddle: Three-line description in warm muted brown-grey: \"A small family of mugs, each with their own mood. Because mornings are different, and your cup should understand.\"\nBottom: Pill-shaped outlined button: \"Meet the collection →\".\nBottom-right: \"01 / 08\" pagination and \"mood collection — fall 2026\" in tracked uppercase.\nBottom strip:\nLeft: \"free shipping over $120 · 30-day returns\"\n\n\nCenter: \"kiln & co. — homeware atelier since 2022\"\nPalette: soft blush-pink background (#F5D6CC), deep charcoal typography (#1A1A1A), terracotta-orange, sage-green, cobalt-blue, dusty-pink, butter-yellow (the five mug glazes), warm muted brown-grey body text (#6B5A52). Typography: bold modern sans-serif for wordmark, medium sans for body, small tracked uppercase for meta. Mood: joyful, emotionally playful, folk-art illustrated, artisan-but-polished, character-driven premium homeware. Not anime-kawaii, not chibi — more scandinavian children's book illustration meets eastern european folk pottery. Awwwards / Dribbble quality landing page, 4k.",
+    "prompt_source": "params.prompt",
+    "input_references": [
+      {
+        "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3CgVhvaX3mV5mOxcjBTK96F6n03/hf_20260422_211408_bef1398f-e4d6-4dd2-894c-842b5c6c5b42.png",
+        "role": "image"
+      }
+    ],
+    "input_note": null,
+    "output_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3CgVhvaX3mV5mOxcjBTK96F6n03/hf_20260422_212125_23fa9b40-6c58-4bb9-a831-ca4cf02c861c.png",
+    "source_url": "https://higgsfield.ai/publications/2f589a2f-cc4e-422c-9285-97d65fd49540",
+    "likes": 701,
+    "views": 63379,
+    "metric_scope": "Higgsfield publication",
+    "model": "imagegen_2_0",
+    "collected_at": "2026-11-22T09:34:03.219Z",
+    "original_prompt_excerpt": "Horizontal desktop landing page hero section for a fictional playful homeware store"
+  },
+  "folder": "C:\\Users\\张锦鹏\\Desktop\\AI视频平台爬虫结果汇总\\higgs爬虫结果\\Playful Ceramic Mugs Store Landing Page",
+  "downloads": [
+    {
+      "file": "C:\\Users\\张锦鹏\\Desktop\\AI视频平台爬虫结果汇总\\higgs爬虫结果\\Playful Ceramic Mugs Store Landing Page\\Input reference\\01_image.png",
+      "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3CgVhvaX3mV5mOxcjBTK96F6n03/hf_20260422_211408_bef1398f-e4d6-4dd2-894c-842b5c6c5b42.png",
+      "bytes": 6386801,
+      "sha256": "ff60b1d589f210fb638726e4a5b096e854c6c0e83500d7c33c2ae36d0fb4ca87",
+      "kind": "image"
+    },
+    {
+      "file": "C:\\Users\\张锦鹏\\Desktop\\AI视频平台爬虫结果汇总\\higgs爬虫结果\\Playful Ceramic Mugs Store Landing Page\\生成图片成品.png",
+      "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3CgVhvaX3mV5mOxcjBTK96F6n03/hf_20260422_212125_23fa9b40-6c58-4bb9-a831-ca4cf02c861c.png",
+      "bytes": 6799291,
+      "sha256": "34185bfcabc29056b2dcaf7026f5db3ab5d91de57c50f6d88d6a04ddec80d131",
+      "kind": "image"
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "record": {
+    "id": "d6d6369f-3f6c-4181-be19-bd13f8b81b63",
+    "title": "Scan Your Street",
+    "kind": "video",
+    "prompt": "Scanning a real street into a 3D scene and creating a cinematic day-to-night camera move.",
+    "input_references": [
+      {
+        "url": "https://static-public-media.higgsfield.ai/ai-reels-presets/95b196b3-4dfb-4d87-b6d8-6cb786e2c3a6.mp4",
+        "role": "reference_video"
+      }
+    ],
+    "output_url": "https://static-public-media.higgsfield.ai/ai-reels-presets/7d3dd345-0f15-43ed-a61d-93b4335c09e7.mp4",
+    "source_url": "https://higgsfield.ai/shorts-studio",
+    "likes": 15416,
+    "views": 329738,
+    "metric_scope": "reference_social_video",
+    "title_source": "original",
+    "reference_source_url": "https://www.instagram.com/reel/DbOCjKssdqT/",
+    "detail_api_url": "https://fnf-api-gw.higgsfield.ai/fnf-cms-api/ai-reels-presets/new-27-10-85-scan-your-street",
+    "script": null
+  },
+  "folder": "C:\\Users\\张锦鹏\\Desktop\\AI视频平台爬虫结果汇总\\higgs爬虫结果\\Scan Your Street",
+  "downloads": [
+    {
+      "file": "C:\\Users\\张锦鹏\\Desktop\\AI视频平台爬虫结果汇总\\higgs爬虫结果\\Scan Your Street\\Input reference\\01_reference_video.mp4",
+      "url": "https://static-public-media.higgsfield.ai/ai-reels-presets/95b196b3-4dfb-4d87-b6d8-6cb786e2c3a6.mp4",
+      "bytes": 11683330,
+      "sha256": "fccdf523078e739e08e97fe22bb6bd85e683d997f8a06311eab036e0c2c452b1",
+      "kind": "video"
+    },
+    {
+      "file": "C:\\Users\\张锦鹏\\Desktop\\AI视频平台爬虫结果汇总\\higgs爬虫结果\\Scan Your Street\\生成视频成品.mp4",
+      "url": "https://static-public-media.higgsfield.ai/ai-reels-presets/7d3dd345-0f15-43ed-a61d-93b4335c09e7.mp4",
+      "bytes": 24606617,
+      "sha256": "e47a818203f431a20b5114406638653d1774f2eff1bd06dc2cd6fb7671163339",
+      "kind": "video"
+    }
+  ]
+}

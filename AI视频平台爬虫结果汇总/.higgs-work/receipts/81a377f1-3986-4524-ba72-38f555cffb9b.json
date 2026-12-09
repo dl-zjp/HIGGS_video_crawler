@@ -1,0 +1,51 @@
+{
+  "record": {
+    "id": "81a377f1-3986-4524-ba72-38f555cffb9b",
+    "title": "Garden Storytime",
+    "kind": "video",
+    "prompt": "Building wealth through simple money habits: emergency savings, automation, patience, and consistency.",
+    "input_references": [
+      {
+        "url": "https://static-public-media.higgsfield.ai/ai-reels-presets/ba66ec4c-969a-4583-9348-2beb76269bd2.mp4",
+        "role": "reference_video"
+      },
+      {
+        "url": "https://static-public-media.higgsfield.ai/ai-reels-presets/0b51f343-21bb-417e-ae1a-d918c4c0e3d0.png",
+        "role": "character_image"
+      }
+    ],
+    "output_url": "https://static-public-media.higgsfield.ai/ai-reels-presets/3e502c1c-fe17-4d94-b0e1-10cd79709794.mp4",
+    "source_url": "https://higgsfield.ai/shorts-studio",
+    "likes": 5588,
+    "views": 87126,
+    "metric_scope": "reference_social_video",
+    "title_source": "original",
+    "reference_source_url": "https://www.instagram.com/reel/Dc9eLjnt223/",
+    "detail_api_url": "https://fnf-api-gw.higgsfield.ai/fnf-cms-api/ai-reels-presets/new-27-10-033-garden-storytime",
+    "script": "Every money guru online had a secret to sell me. A course, a signal group, a rented sports car in the background. And I was still broke by the twentieth of every month.\n\nThen it clicked. The only one getting rich from those courses was the person selling them.\n\nSo now I keep my money on four quiet pillars: cushion, autopilot, boring, and patience.\n\nCushion: three months of bills, untouched. Autopilot: savings leave on payday. Boring: broad, dull funds, no hot tips. Patience: let the years work.\n\nTogether, money finally got quiet. I check it once a month and sleep just fine.\n\nSo I put all four on one page, and it beat every course I almost bought. No secret made me calm. Boring habits did."
+  },
+  "folder": "C:\\Users\\张锦鹏\\Desktop\\AI视频平台爬虫结果汇总\\higgs爬虫结果\\Garden Storytime",
+  "downloads": [
+    {
+      "file": "C:\\Users\\张锦鹏\\Desktop\\AI视频平台爬虫结果汇总\\higgs爬虫结果\\Garden Storytime\\Input reference\\01_reference_video.mp4",
+      "url": "https://static-public-media.higgsfield.ai/ai-reels-presets/ba66ec4c-969a-4583-9348-2beb76269bd2.mp4",
+      "bytes": 10881036,
+      "sha256": "6d4536ad8fb11c9316b75ffbfd938fef6c81ee8b7614fc2d33fa049c70666b9a",
+      "kind": "video"
+    },
+    {
+      "file": "C:\\Users\\张锦鹏\\Desktop\\AI视频平台爬虫结果汇总\\higgs爬虫结果\\Garden Storytime\\Input reference\\02_character_image.png",
+      "url": "https://static-public-media.higgsfield.ai/ai-reels-presets/0b51f343-21bb-417e-ae1a-d918c4c0e3d0.png",
+      "bytes": 2875436,
+      "sha256": "2136eeb05e27001e029328a1b2b2a14e3702da46773c54d18470f7442a1a9bcd",
+      "kind": "image"
+    },
+    {
+      "file": "C:\\Users\\张锦鹏\\Desktop\\AI视频平台爬虫结果汇总\\higgs爬虫结果\\Garden Storytime\\生成视频成品.mp4",
+      "url": "https://static-public-media.higgsfield.ai/ai-reels-presets/3e502c1c-fe17-4d94-b0e1-10cd79709794.mp4",
+      "bytes": 14441959,
+      "sha256": "b63dff66c8ee1928f9798ea694a3ff191884e2e344feddd579fcb11e04fa18d2",
+      "kind": "video"
+    }
+  ]
+}

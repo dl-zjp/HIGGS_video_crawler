@@ -1,0 +1,51 @@
+{
+  "record": {
+    "id": "bc2c3138-9f1b-4751-928a-5a6069204f3d",
+    "title": "English That Matters",
+    "kind": "video",
+    "prompt": "Learning English through speaking, shadowing, real conversations, and accepting mistakes.",
+    "input_references": [
+      {
+        "url": "https://static-public-media.higgsfield.ai/ai-reels-presets/d7289ac4-f9c4-4c5c-8007-843a23d01fb5.mp4",
+        "role": "reference_video"
+      },
+      {
+        "url": "https://static-public-media.higgsfield.ai/ai-reels-presets/ae076b5b-8de3-4adf-bd26-40ca2bcdb726.png",
+        "role": "character_image"
+      }
+    ],
+    "output_url": "https://static-public-media.higgsfield.ai/ai-reels-presets/349ebbe5-3df0-4aa0-b695-2bde4be49562.mp4",
+    "source_url": "https://higgsfield.ai/shorts-studio",
+    "likes": 11944,
+    "views": 344959,
+    "metric_scope": "reference_social_video",
+    "title_source": "original",
+    "reference_source_url": "https://www.instagram.com/p/DerZtCLx8sB/",
+    "detail_api_url": "https://fnf-api-gw.higgsfield.ai/fnf-cms-api/ai-reels-presets/new-27-10-109-english-that-matters",
+    "script": null
+  },
+  "folder": "C:\\Users\\张锦鹏\\Desktop\\AI视频平台爬虫结果汇总\\higgs爬虫结果\\English That Matters",
+  "downloads": [
+    {
+      "file": "C:\\Users\\张锦鹏\\Desktop\\AI视频平台爬虫结果汇总\\higgs爬虫结果\\English That Matters\\Input reference\\01_reference_video.mp4",
+      "url": "https://static-public-media.higgsfield.ai/ai-reels-presets/d7289ac4-f9c4-4c5c-8007-843a23d01fb5.mp4",
+      "bytes": 1337057,
+      "sha256": "83a9a29e50536d7e6d7316e6676ae2a58e5ee6ee8fe2e0b683a9feca4e0e51a4",
+      "kind": "video"
+    },
+    {
+      "file": "C:\\Users\\张锦鹏\\Desktop\\AI视频平台爬虫结果汇总\\higgs爬虫结果\\English That Matters\\Input reference\\02_character_image.png",
+      "url": "https://static-public-media.higgsfield.ai/ai-reels-presets/ae076b5b-8de3-4adf-bd26-40ca2bcdb726.png",
+      "bytes": 2106129,
+      "sha256": "a62d4e2fa8ab5ab99cccd5f3807d5de33f4aa12e720fb744267a228bce7c2eb9",
+      "kind": "image"
+    },
+    {
+      "file": "C:\\Users\\张锦鹏\\Desktop\\AI视频平台爬虫结果汇总\\higgs爬虫结果\\English That Matters\\生成视频成品.mp4",
+      "url": "https://static-public-media.higgsfield.ai/ai-reels-presets/349ebbe5-3df0-4aa0-b695-2bde4be49562.mp4",
+      "bytes": 7667806,
+      "sha256": "8cd11674f56c3b03d3928ac08bff0f416c1bde5c6618f3991d76868f102398f3",
+      "kind": "video"
+    }
+  ]
+}

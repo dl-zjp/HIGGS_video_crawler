@@ -1,0 +1,51 @@
+{
+  "record": {
+    "id": "2251acbd-3ea4-422e-ab61-ae80d84f64fa",
+    "title": "Places That Look Unreal",
+    "kind": "video",
+    "prompt": "A presenter counts down ten surreal real-world landscapes using fast photo collages and numbered captions.",
+    "input_references": [
+      {
+        "url": "https://static-public-media.higgsfield.ai/ai-reels-presets/a2c3523a-cd9c-4a7c-ae46-84b2c3ca334b.mp4",
+        "role": "reference_video"
+      },
+      {
+        "url": "https://static-public-media.higgsfield.ai/ai-reels-presets/2fd3c71a-0c50-44c5-9f24-18b1665cf7ce.png",
+        "role": "character_image"
+      }
+    ],
+    "output_url": "https://static-public-media.higgsfield.ai/ai-reels-presets/2ea21af5-9c61-464d-af5c-3ddb80cc4571.mp4",
+    "source_url": "https://higgsfield.ai/shorts-studio",
+    "likes": 112662,
+    "views": 1739895,
+    "metric_scope": "reference_social_video",
+    "title_source": "original",
+    "reference_source_url": "https://www.instagram.com/reels/Dc4qwdBKjIT/",
+    "detail_api_url": "https://fnf-api-gw.higgsfield.ai/fnf-cms-api/ai-reels-presets/places-that-look-unreal",
+    "script": "Ten out of ten places on Earth that look fake. Salar de Uyuni, Pamukkale, Socotra, Lake Hillier, Rainbow Mountains, Zhangjiajie, Antelope Canyon, Spotted Lake, Glass Beach, Fly Geyser. Save and follow for part 2."
+  },
+  "folder": "C:\\Users\\张锦鹏\\Desktop\\AI视频平台爬虫结果汇总\\higgs爬虫结果\\Places That Look Unreal",
+  "downloads": [
+    {
+      "file": "C:\\Users\\张锦鹏\\Desktop\\AI视频平台爬虫结果汇总\\higgs爬虫结果\\Places That Look Unreal\\Input reference\\01_reference_video.mp4",
+      "url": "https://static-public-media.higgsfield.ai/ai-reels-presets/a2c3523a-cd9c-4a7c-ae46-84b2c3ca334b.mp4",
+      "bytes": 3057446,
+      "sha256": "bd44d376721f23a456f59289ad561a48d36282d33421a0dbbd3d337f680251c3",
+      "kind": "video"
+    },
+    {
+      "file": "C:\\Users\\张锦鹏\\Desktop\\AI视频平台爬虫结果汇总\\higgs爬虫结果\\Places That Look Unreal\\Input reference\\02_character_image.png",
+      "url": "https://static-public-media.higgsfield.ai/ai-reels-presets/2fd3c71a-0c50-44c5-9f24-18b1665cf7ce.png",
+      "bytes": 4797979,
+      "sha256": "9e691da797fc8f34484d630c3858fd67b77979f9cd56f9c09745933ca6fae9f0",
+      "kind": "image"
+    },
+    {
+      "file": "C:\\Users\\张锦鹏\\Desktop\\AI视频平台爬虫结果汇总\\higgs爬虫结果\\Places That Look Unreal\\生成视频成品.mp4",
+      "url": "https://static-public-media.higgsfield.ai/ai-reels-presets/2ea21af5-9c61-464d-af5c-3ddb80cc4571.mp4",
+      "bytes": 13526485,
+      "sha256": "a9e88d6d2eca5a9c36b335d96cfe9939622bfd4a32df3826834dc913392e22ab",
+      "kind": "video"
+    }
+  ]
+}

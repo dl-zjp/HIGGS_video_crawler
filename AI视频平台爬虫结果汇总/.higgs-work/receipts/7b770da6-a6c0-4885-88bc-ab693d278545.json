@@ -1,0 +1,30 @@
+{
+  "record": {
+    "id": "7b770da6-a6c0-4885-88bc-ab693d278545",
+    "title": "Two Women Relaxing Outside a Wood Paneled Home",
+    "title_source": "generated_description_from_prompt",
+    "kind": "image",
+    "prompt": "A straight-on, eye-level medium shot frames two young women reclining outdoors before a traditional, off-white wood-paneled home in what appears to be a contemporary documentary fashion photograph. The young woman on the left—a fair-skinned Caucasian with long brown curly hair in soft loose waves—wears a pale yellow polka-dot tank top and a textured gray skirt, her relaxed posture propped slightly above her companion, with hands quietly at her sides. Her subtle, natural makeup and neutral expression pair with the minimalist styling. To her right, a young East Asian woman with matte, smooth skin and long black hair wears a pale, muted purple dress in a crisp fabric, gazing thoughtfully off-camera while supporting her head with a hand, her body at ease and limbs arranged in a restful pose. The background is a minimal expanse of classic home siding, featuring a simple window and a flush-glazed glass door, which frame the young women with calm symmetry. The natural light is soft and even, with diffuse illumination and gentle specular highlights, lending a subtle, contemplative atmosphere to the composition. Dominant colors include off-whites and muted pastels, grays, and browns (with referenced HEX values #f1f2f5, #a09f96, #716e63, #e3e4e3, #d1aeb3, and #92918a). Modern digital photography is indicated by a high level of detail, clean deep focus, and subtle dynamic range, establishing a serene, reflective, and slightly nostalgic mood consistent with editorial fashion work or personal portraiture.",
+    "prompt_source": "params.prompt",
+    "input_references": [],
+    "input_note": "原始生成参数未列出参考图（文生图）；没有使用封面或成品代替 Input reference。",
+    "output_url": "https://d8j0ntlcm91z4.cloudfront.net/user_36Hwty94QweUxs82UEGsxmReIrf/hf_20260218_120631_b4bade9f-5e82-4e87-bc66-cea3e15d46de.png",
+    "source_url": "https://higgsfield.ai/publications/7b770da6-a6c0-4885-88bc-ab693d278545",
+    "likes": 370,
+    "views": 43950,
+    "metric_scope": "Higgsfield publication",
+    "model": "text2image_soul_v2",
+    "collected_at": "2026-11-22T09:34:03.219Z",
+    "original_prompt_excerpt": "A straight-on, eye-level medium shot frames two young women reclining outdoors before a"
+  },
+  "folder": "C:\\Users\\张锦鹏\\Desktop\\AI视频平台爬虫结果汇总\\higgs爬虫结果\\Two Women Relaxing Outside a Wood Paneled Home",
+  "downloads": [
+    {
+      "file": "C:\\Users\\张锦鹏\\Desktop\\AI视频平台爬虫结果汇总\\higgs爬虫结果\\Two Women Relaxing Outside a Wood Paneled Home\\生成图片成品.png",
+      "url": "https://d8j0ntlcm91z4.cloudfront.net/user_36Hwty94QweUxs82UEGsxmReIrf/hf_20260218_120631_b4bade9f-5e82-4e87-bc66-cea3e15d46de.png",
+      "bytes": 4487375,
+      "sha256": "1ce91fca15c57f72f12a48948faf433f3d4b3be2a783f51b3799c8dbdde411fd",
+      "kind": "image"
+    }
+  ]
+}

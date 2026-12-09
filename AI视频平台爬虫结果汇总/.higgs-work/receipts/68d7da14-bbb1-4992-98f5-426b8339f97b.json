@@ -1,0 +1,46 @@
+{
+  "record": {
+    "id": "68d7da14-bbb1-4992-98f5-426b8339f97b",
+    "publication_id": "c6aa7359-a899-404f-bfe8-08e6272642f5",
+    "title": "Vinyl Needle Drop and Groove Macro",
+    "title_source": "generated_description_from_prompt",
+    "kind": "video",
+    "prompt": "Use the provided image as the exact starting frame.\nCinematic video, single continuous shot, duration 5–7 seconds.\nSingle take. No cuts. No transitions.\n\nCAMERA & ACTION (CONTINUOUS MOTION)\nThe camera starts static, framing a turntable in warm analog studio light.\nA human hand lowers the tonearm onto a spinning vinyl record.\nThe record begins rotating smoothly.\nImmediately after contact, the camera accelerates forward in one continuous movement,\na fast, rigid robot-bolt push-in directly toward the stylus needle.\nNo easing. No cinematic zoom.\nPure mechanical forward motion.\nAs the camera reaches extreme macro distance, it locks onto the needle tip,\nas if physically bolted to it, without any cut.\nFrom this moment on, the camera moves together with the needle, perfectly synchronized.\n\nMACRO DETAIL (SAME SHOT)\nExtreme macro view shows:\nStylus tip vibrating microscopically\nVinyl grooves flowing beneath\nDust particles, micro scratches, groove texture\nSubtle vertical and lateral needle movement, physically accurate\nThe camera remains rigidly attached, only tiny micro-vibrations from groove friction.\n\nSOUND DESIGN (DOMINANT, CONTINUOUS)\nSound is uninterrupted and dominant:\nNeedle drop click\nLoud, authentic vinyl crackle and hiss\nStylus-on-groove friction\nLow mechanical hum of the turntable\nNo music clarity at first — raw analog texture only.\nNo score. No digital effects.\n\nVISUAL STYLE\nExtreme macro cinematography\nUltra-shallow depth of field\nWarm analog color grading\nNatural reflections on vinyl\nSubtle film grain\n\nCAMERA RULES\nOne continuous take\nNo cuts, no edits, no montage\nNo handheld shake\nNo floating camera\nRobo-cam, bolt-mounted feel only\n\nEND FRAME\nCamera stays locked to the needle,\nvinyl spinning endlessly beneath it,\nhypnotic, mechanical, intimate.",
+    "prompt_source": "params.prompt",
+    "enhanced_prompt": null,
+    "input_references": [
+      {
+        "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3709hEjL37V5u3gPiUc1pSGtMwx/dcadc0cf-3871-46e9-8e2b-cad78be6e4ce.jpg",
+        "role": "start_image"
+      }
+    ],
+    "input_reference_status": "published",
+    "input_note": null,
+    "output_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3709hEjL37V5u3gPiUc1pSGtMwx/hf_20260204_182730_68d7da14-bbb1-4992-98f5-426b8339f97b.mp4",
+    "source_url": "https://higgsfield.ai/publications/c6aa7359-a899-404f-bfe8-08e6272642f5",
+    "source_api": "https://fnf-api-gw.higgsfield.ai/fnf/publications/community/approved",
+    "job_set_type": "kling3_0",
+    "likes": 410,
+    "views": 41781,
+    "metric_scope": "Higgsfield generated video publication",
+    "popularity_rank_in_video_pool": 41,
+    "original_prompt_excerpt": "Use the provided image as the exact starting frame."
+  },
+  "folder": "C:\\Users\\张锦鹏\\Desktop\\AI视频平台爬虫结果汇总\\higgs爬虫结果\\Vinyl Needle Drop and Groove Macro",
+  "downloads": [
+    {
+      "file": "C:\\Users\\张锦鹏\\Desktop\\AI视频平台爬虫结果汇总\\higgs爬虫结果\\Vinyl Needle Drop and Groove Macro\\Input reference\\01_start_image.jpg",
+      "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3709hEjL37V5u3gPiUc1pSGtMwx/dcadc0cf-3871-46e9-8e2b-cad78be6e4ce.jpg",
+      "bytes": 162667,
+      "sha256": "c3324a06206ca87686676afbe9133899cf8843645dc61d9c06b8246a71026a9d",
+      "kind": "image"
+    },
+    {
+      "file": "C:\\Users\\张锦鹏\\Desktop\\AI视频平台爬虫结果汇总\\higgs爬虫结果\\Vinyl Needle Drop and Groove Macro\\生成视频成品.mp4",
+      "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3709hEjL37V5u3gPiUc1pSGtMwx/hf_20260204_182730_68d7da14-bbb1-4992-98f5-426b8339f97b.mp4",
+      "bytes": 11395386,
+      "sha256": "7cdca2d00cbe28cc8941117c3e7db976b19dee7443d4d654d0184d0d030c1d30",
+      "kind": "video"
+    }
+  ]
+}

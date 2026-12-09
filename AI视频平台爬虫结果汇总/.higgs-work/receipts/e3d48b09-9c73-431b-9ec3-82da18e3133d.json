@@ -1,0 +1,58 @@
+{
+  "record": {
+    "id": "e3d48b09-9c73-431b-9ec3-82da18e3133d",
+    "publication_id": "d17686cd-fbf2-4e0d-9837-a12133ba56cd",
+    "title": "FUNNY STEPS Toy Sole Sneaker Review",
+    "title_source": "generated_description_from_prompt",
+    "kind": "video",
+    "prompt": "Vertical 9:16 UGC sneaker unboxing and review, shot on iPhone front and back camera mix, bright natural daylight from a window, casual bedroom energy, handheld selfie perspective, real skin tones, no filters, fun and expressive creator vibe\nA bright casual bedroom or living room — natural daylight from the side, a clean floor space visible, the pair of FUNNY STEPS sneakers sitting on the floor or a surface in front of her — multicolor upper panels in blue mesh, orange, green, yellow and purple leather panels, white laces with multicolored eyelets, a FUNNY STEPS logo tab on the tongue and side, and a clear transparent air bubble sole filled with tiny 3D charms and confetti pieces — miniature teddy bears, stars, colorful shapes all visible floating inside the sole.\nAction and dialogue sequence:\nShe picks up one sneaker with both hands and holds it directly to the front camera lens, the clear sole facing the lens so all the tiny charms inside are visible through the transparent bubble: she tilts it slowly and the charms shift and tumble inside the sole. Her eyes go wide directly at camera: \"There are TOYS in the sole. Actual tiny toys.\" She tilts it the other way, the charms drifting again, the colored confetti pieces catching the daylight inside the bubble.\nShe switches to the back camera, holds the sneaker sole-up close to the lens — the clear bubble sole fills the vertical frame, all the tiny teddy bears and stars and colorful shapes sharp through the transparent material, pressing against the inside of the sole as she tips it: \"A little bear. There is a little bear in there.\" She taps the sole gently with one finger and the charms bounce inside.\nShe sets the phone down propped against something, sits on the floor and pulls both sneakers on — lacing them quickly, the multicolor panels and white laces visible on her feet. She stands up, picks the phone up and points the back camera down at her feet: both FUNNY STEPS sneakers on the floor, the clear charm-filled soles visible from above, the rainbow of blue orange green yellow purple panels bright in the daylight. She stomps one foot lightly and the charms bounce inside the sole.\nShe brings the front camera back up to face level, holds one sneaker up beside her face — the multicolor upper and the clear charm sole both visible — looks directly into the lens, completely genuine: \"I am twenty years old and these are my favorite shoes I have ever owned.\" She holds the sneaker up one final time so the clear sole faces the camera, tilts it once more slowly, the tiny toys drifting inside: \"You are welcome.\" <<<avatar:8d6d9263-140b-4637-b4c9-b8eda5af1e54>>>",
+    "prompt_source": "params.prompt",
+    "enhanced_prompt": "{\n  \"case\": \"talking-head\",\n  \"input_tier\": \"director\",\n  \"physics_analysis\": {\n    \"material\": \"fabric\",\n    \"applicator\": \"none\",\n    \"opening_sequence\": \"Hold-and-present only: both hands lift one sneaker from the pair, keep the sneaker in the same visible orientation as the reference image, bring it closer to the lens for detail, then gently tap the transparent sole with one finger to make the internal charms jiggle.\",\n    \"forbidden_actions\": \"rotate/turn/tilt/spin the sneaker to show new angles, pull laces taut or stretch the upper, squeeze/crush the clear sole, throw/drop/juggle the shoes, aggressive stomping\"\n  },\n  \"explanation\": \"UGC iPhone-style talking-head review of the FUNNY STEPS multicolor sneakers, featuring close-up detail on the transparent charm-filled sole and a quick on-feet reaction. Director mode: follows the user’s dialogue beats while keeping safe, realistic product handling and a consistent reference angle.\",\n  \"prompt\": \"@Image1 is the product reference. ANGLE LOCK: the sneakers may appear ONLY in the exact three-quarter side angle visible in @Image1 (same visible side and orientation) — this is the locked angle; no rotation/turning/tilting to reveal new sides, only moving closer/farther to the camera for detail",
+    "input_references": [
+      {
+        "url": "https://cdn.higgsfield.ai/marketing_studio_avatar/5e83e0e8-9e10-4cf0-84f5-60ec11e150a0.webp",
+        "role": "avatar:8d6d9263-140b-4637-b4c9-b8eda5af1e54",
+        "evidence_field": "params.avatars[0].url"
+      },
+      {
+        "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3CIezRC2bfkh5fn1Cl8MjaHdSlp/67347cfe-ce87-4711-8ba6-43576a2f0497.png",
+        "role": "product:b410d77f-5247-4fbf-a87b-2c9837dc4b5b",
+        "evidence_field": "params.products[0].images[0]"
+      }
+    ],
+    "input_reference_status": "public_input_assets_downloaded",
+    "output_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3CIezRC2bfkh5fn1Cl8MjaHdSlp/hf_20260415_012608_2c21b2ad-368a-4199-bde3-e2c648d78186.mp4",
+    "source_url": "https://higgsfield.ai/publications/d17686cd-fbf2-4e0d-9837-a12133ba56cd",
+    "source_api": "https://fnf-api-gw.higgsfield.ai/fnf/publications/community/approved",
+    "job_set_type": "marketing_studio_video",
+    "likes": 246,
+    "views": 65291,
+    "metric_scope": "Higgsfield generated video publication",
+    "popularity_rank_in_video_pool": 44,
+    "original_prompt_excerpt": "Vertical 9:16 UGC sneaker unboxing and review, shot on iPhone front and back camera mix, bright natu"
+  },
+  "folder": "C:\\Users\\张锦鹏\\Desktop\\AI视频平台爬虫结果汇总\\higgs爬虫结果\\FUNNY STEPS Toy Sole Sneaker Review",
+  "downloads": [
+    {
+      "file": "C:\\Users\\张锦鹏\\Desktop\\AI视频平台爬虫结果汇总\\higgs爬虫结果\\FUNNY STEPS Toy Sole Sneaker Review\\生成视频成品.mp4",
+      "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3CIezRC2bfkh5fn1Cl8MjaHdSlp/hf_20260415_012608_2c21b2ad-368a-4199-bde3-e2c648d78186.mp4",
+      "bytes": 9482876,
+      "sha256": "acf1d9598b395b150271b020eb43d0a71bbe6b3f18baab781bb1db4bb297da84",
+      "kind": "video"
+    },
+    {
+      "file": "C:\\Users\\张锦鹏\\Desktop\\AI视频平台爬虫结果汇总\\higgs爬虫结果\\FUNNY STEPS Toy Sole Sneaker Review\\Input reference\\01_avatar.webp",
+      "url": "https://cdn.higgsfield.ai/marketing_studio_avatar/5e83e0e8-9e10-4cf0-84f5-60ec11e150a0.webp",
+      "bytes": 475964,
+      "sha256": "afa2da6da4a530a28c399184e110c52317f80d1e993f9ff28ccd4c460d539e8a",
+      "kind": "image"
+    },
+    {
+      "file": "C:\\Users\\张锦鹏\\Desktop\\AI视频平台爬虫结果汇总\\higgs爬虫结果\\FUNNY STEPS Toy Sole Sneaker Review\\Input reference\\02_product.png",
+      "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3CIezRC2bfkh5fn1Cl8MjaHdSlp/67347cfe-ce87-4711-8ba6-43576a2f0497.png",
+      "bytes": 16291095,
+      "sha256": "f606f8729197f208141e8819cb18f4bea301854059253a69cf95992669aaa401",
+      "kind": "image"
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "record": {
+    "id": "6850c551-da96-4a99-b317-20002e5add29",
+    "title": "Starting a Clothing Brand",
+    "kind": "video",
+    "prompt": "The real costs, early profits, and persistence behind starting a clothing brand.",
+    "input_references": [
+      {
+        "url": "https://static-public-media.higgsfield.ai/ai-reels-presets/7c1ee4f3-e5af-4a27-a8a1-dd8ef7bede4a.mp4",
+        "role": "reference_video"
+      },
+      {
+        "url": "https://static-public-media.higgsfield.ai/ai-reels-presets/433c6050-35f7-4cdf-b71b-8039e3a96095.png",
+        "role": "character_image"
+      }
+    ],
+    "output_url": "https://static-public-media.higgsfield.ai/ai-reels-presets/1c1caa5e-cee3-488e-b328-9c276efb8d6b.mp4",
+    "source_url": "https://higgsfield.ai/shorts-studio",
+    "likes": 7040,
+    "views": 201289,
+    "metric_scope": "reference_social_video",
+    "title_source": "original",
+    "reference_source_url": "https://www.instagram.com/reels/DPjwiHqDAlG/",
+    "detail_api_url": "https://fnf-api-gw.higgsfield.ai/fnf-cms-api/ai-reels-presets/new-27-10-4-starting-a-clothing-brand",
+    "script": null
+  },
+  "folder": "C:\\Users\\张锦鹏\\Desktop\\AI视频平台爬虫结果汇总\\higgs爬虫结果\\Starting a Clothing Brand",
+  "downloads": [
+    {
+      "file": "C:\\Users\\张锦鹏\\Desktop\\AI视频平台爬虫结果汇总\\higgs爬虫结果\\Starting a Clothing Brand\\Input reference\\01_reference_video.mp4",
+      "url": "https://static-public-media.higgsfield.ai/ai-reels-presets/7c1ee4f3-e5af-4a27-a8a1-dd8ef7bede4a.mp4",
+      "bytes": 7902528,
+      "sha256": "f8c52f58357d8e0710bfe009b13b84cb23223f7078f5d8618ca18d1f50a8a1af",
+      "kind": "video"
+    },
+    {
+      "file": "C:\\Users\\张锦鹏\\Desktop\\AI视频平台爬虫结果汇总\\higgs爬虫结果\\Starting a Clothing Brand\\Input reference\\02_character_image.png",
+      "url": "https://static-public-media.higgsfield.ai/ai-reels-presets/433c6050-35f7-4cdf-b71b-8039e3a96095.png",
+      "bytes": 2622847,
+      "sha256": "be39173faba946ab946f7fa6bb398842f0ab570a79541d7b48eda0eaa04f6720",
+      "kind": "image"
+    },
+    {
+      "file": "C:\\Users\\张锦鹏\\Desktop\\AI视频平台爬虫结果汇总\\higgs爬虫结果\\Starting a Clothing Brand\\生成视频成品.mp4",
+      "url": "https://static-public-media.higgsfield.ai/ai-reels-presets/1c1caa5e-cee3-488e-b328-9c276efb8d6b.mp4",
+      "bytes": 21892035,
+      "sha256": "03596fe092f5eb73233b4e6a4e0f449974b8458640f6fb0f03ead699bc4ef4c6",
+      "kind": "video"
+    }
+  ]
+}

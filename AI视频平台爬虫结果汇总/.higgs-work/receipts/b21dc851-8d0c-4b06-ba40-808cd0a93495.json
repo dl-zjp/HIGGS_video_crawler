@@ -1,0 +1,34 @@
+{
+  "record": {
+    "id": "b21dc851-8d0c-4b06-ba40-808cd0a93495",
+    "publication_id": "206467dd-1155-4b0b-b12d-842a75e4c32f",
+    "title": "Red Supercar Reveal in Nighttime Smoke",
+    "title_source": "generated_description_from_prompt",
+    "kind": "video",
+    "prompt": "Rear view of a sleek red supercar (Lamborghini-style) shrouded in dramatic smoke and fog in a dark parking area at night. A single overhead spotlight illuminates the car from above. The car's red LED tail lights glow intensely through the haze. The butterfly doors slowly open upward as more smoke billows around the vehicle. The camera holds steady on a low rear angle, capturing the aggressive rear diffuser, exhaust, and wing silhouette. Moody automotive commercial lighting, wet reflective ground, volumetric fog, luxury car reveal aesthetic, cinematic 4K product shot.",
+    "prompt_source": "params.prompt",
+    "enhanced_prompt": null,
+    "input_references": [],
+    "input_reference_status": "No input reference URLs published in params.medias/reference_elements",
+    "input_note": "公开数据未提供可下载的 Input reference；未使用封面或成品帧替代。",
+    "output_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3AvFCf0aoS6DTSHhwoX3QgsDzIR/hf_20260331_203147_19ae6acb-3811-4522-b9ea-2edaf6c3f1ae.mp4",
+    "source_url": "https://higgsfield.ai/publications/206467dd-1155-4b0b-b12d-842a75e4c32f",
+    "source_api": "https://fnf-api-gw.higgsfield.ai/fnf/publications/community/approved",
+    "job_set_type": "seedance_2_0",
+    "likes": 317,
+    "views": 57982,
+    "metric_scope": "Higgsfield generated video publication",
+    "popularity_rank_in_video_pool": 39,
+    "original_prompt_excerpt": "Rear view of a sleek red supercar (Lamborghini-style) shrouded in dramatic smoke and fog in a dark p"
+  },
+  "folder": "C:\\Users\\张锦鹏\\Desktop\\AI视频平台爬虫结果汇总\\higgs爬虫结果\\Red Supercar Reveal in Nighttime Smoke",
+  "downloads": [
+    {
+      "file": "C:\\Users\\张锦鹏\\Desktop\\AI视频平台爬虫结果汇总\\higgs爬虫结果\\Red Supercar Reveal in Nighttime Smoke\\生成视频成品.mp4",
+      "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3AvFCf0aoS6DTSHhwoX3QgsDzIR/hf_20260331_203147_19ae6acb-3811-4522-b9ea-2edaf6c3f1ae.mp4",
+      "bytes": 8481178,
+      "sha256": "9f215cc6c0c0635d7d7cec28a2f2b33830c82c3587aeb244d68c771c67ed97e7",
+      "kind": "video"
+    }
+  ]
+}
